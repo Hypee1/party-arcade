@@ -1,0 +1,61 @@
+# testo;valore;unità (anno = scala lineare)
+Quanto è alta la Torre Eiffel, antenne comprese?;330;metri
+Quanto è alto il Burj Khalifa di Dubai?;828;metri
+Quanto è lungo il fiume Po?;652;km
+Quanto è lungo il Nilo?;6650;km
+Quanto è alto il Monte Bianco?;4806;metri
+Quanto è alto il Vesuvio?;1281;metri
+Quanto è profonda la Fossa delle Marianne?;10935;metri
+Quanto dista in media la Luna dalla Terra?;384400;km
+Quanto misura il diametro della Terra all'equatore?;12756;km
+A che velocità viaggia il suono nell'aria a 20 gradi?;1235;km/h
+Quante ossa ha un corpo umano adulto?;206;ossa
+Quanti cromosomi ha una cellula umana?;46;cromosomi
+Quanti tasti ha un pianoforte?;88;tasti
+Quanto è lunga una maratona, in metri?;42195;metri
+Quanti canti ha la Divina Commedia?;100;canti
+A che altezza da terra è il canestro da basket, in centimetri?;305;cm
+Quanto è larga una porta da calcio, in centimetri?;732;cm
+Quanto dura il film Titanic, in minuti?;195;minuti
+Quanto dura al cinema Il ritorno del re, in minuti?;201;minuti
+Quanti gradi ci sono sulla superficie del Sole?;5500;°C
+Quanti comuni ci sono in Italia?;7900;comuni
+Quanto è lungo il Canale di Suez?;193;km
+Quanto è lungo il Canale di Panama?;82;km
+Quanto dura la gravidanza di un'elefantessa, in giorni?;660;giorni
+Quanti episodi ha Friends?;236;episodi
+Quanti episodi ha Il Trono di Spade?;73;episodi
+Quanti episodi ha Breaking Bad?;62;episodi
+Quanti pezzi ha il Titanic LEGO?;9090;pezzi
+Qual è il record del mondo maschile di salto in alto, in centimetri?;245;cm
+Qual è il record del mondo maschile di salto in lungo, in centimetri?;895;cm
+Quanto è grande l'Italia?;302000;km²
+Quanto è grande il Lago di Garda?;370;km²
+Quanto è lunga l'autostrada A1 Milano-Napoli?;760;km
+Quanti giorni terrestri dura un anno su Marte?;687;giorni
+Quanti giorni terrestri dura un anno su Mercurio?;88;giorni
+A quanti gradi fonde l'oro?;1064;°C
+A quanti gradi fonde il ferro?;1538;°C
+Quanti milioni di anni fa si sono estinti i dinosauri?;66;milioni di anni
+Quanti milioni di PlayStation 2 sono state vendute?;160;milioni
+Quanti chilometri ci sono in linea d'aria tra Roma e New York?;6890;km
+Quanti chilometri ci sono in linea d'aria tra Milano e Roma?;477;km
+Quanto è lungo il Golden Gate Bridge?;2737;metri
+In che anno è affondato il Titanic?;1912;anno
+In che anno è caduto il Muro di Berlino?;1989;anno
+In che anno è uscito il primo iPhone?;2007;anno
+In che anno è nato YouTube?;2005;anno
+In che anno è stata fondata Google?;1998;anno
+In che anno è stata fondata la Juventus?;1897;anno
+In che anno è stata fondata l'Inter?;1908;anno
+In che anno è stata fondata la Nintendo?;1889;anno
+In che anno si è giocato il primo Mondiale di calcio?;1930;anno
+In che anno è nata Wikipedia?;2001;anno
+In che anno è stata scoperta la penicillina?;1928;anno
+In che anno è stata proclamata l'Unità d'Italia?;1861;anno
+In che anno è morto Napoleone?;1821;anno
+In che anno Michelangelo ha finito la volta della Cappella Sistina?;1512;anno
+In che anno è nato Leonardo da Vinci?;1452;anno
+In che anno è nato Instagram?;2010;anno
+In che anno è stata inaugurata la Torre Eiffel?;1889;anno
+In che anno Mozart è nato?;1756;anno

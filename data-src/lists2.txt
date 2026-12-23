@@ -1,0 +1,573 @@
+# Come lists.txt. In più: "=7 Nome, Altro~alias" mette più voci con la stessa popolarità su una riga.
+@ movie potter
+Harry Potter e la pietra filosofale~La pietra filosofale;2001;9
+Harry Potter e la camera dei segreti~La camera dei segreti;2002;7
+Harry Potter e il prigioniero di Azkaban~Il prigioniero di Azkaban;2004;8
+Harry Potter e il calice di fuoco~Il calice di fuoco;2005;7
+Harry Potter e l'Ordine della Fenice~L'Ordine della Fenice;2007;6
+Harry Potter e il principe mezzosangue~Il principe mezzosangue;2009;6
+Harry Potter e i Doni della Morte Parte 1~I Doni della Morte Parte 1~Harry Potter e i Doni della Morte;2010;5
+Harry Potter e i Doni della Morte Parte 2~I Doni della Morte Parte 2;2011;6
+Animali fantastici e dove trovarli~Animali fantastici;2016;5
+Animali fantastici I crimini di Grindelwald~I crimini di Grindelwald;2018;3
+Animali fantastici I segreti di Silente~I segreti di Silente;2022;2
+@ movie starwars
+Guerre stellari~Star Wars~Una nuova speranza;1977;9
+L'Impero colpisce ancora;1980;8
+Il ritorno dello Jedi;1983;7
+La minaccia fantasma;1999;7
+L'attacco dei cloni;2002;5
+La vendetta dei Sith;2005;7
+Il risveglio della Forza;2015;6
+Rogue One;2016;5
+Gli ultimi Jedi;2017;4
+Solo A Star Wars Story~Solo;2018;3
+L'ascesa di Skywalker;2019;4
+@ movie tarantino
+Le iene;1992;8
+Pulp Fiction;1994;9
+Jackie Brown;1997;4
+Kill Bill Volume 1~Kill Bill~Kill Bill 1;2003;9
+Kill Bill Volume 2~Kill Bill 2;2004;7
+Grindhouse A prova di morte~A prova di morte~Death Proof;2007;2
+Bastardi senza gloria;2009;8
+Django Unchained~Django;2012;8
+The Hateful Eight;2015;5
+C'era una volta a Hollywood~Once Upon a Time in Hollywood;2019;6
+@ movie kubrick
+Paura e desiderio;1953;1
+Il bacio dell'assassino;1955;1
+Rapina a mano armata;1956;2
+Orizzonti di gloria;1957;4
+Spartacus;1960;5
+Lolita;1962;5
+Il dottor Stranamore;1964;6
+2001 Odissea nello spazio~Odissea nello spazio;1968;9
+Arancia meccanica;1971;9
+Barry Lyndon;1975;5
+Shining~The Shining;1980;9
+Full Metal Jacket;1987;8
+Eyes Wide Shut;1999;7
+@ movie scorsese
+Chi sta bussando alla mia porta;1967;1
+America 1929 Sterminateli senza pietà~Sterminateli senza pietà;1972;1
+Mean Streets;1973;4
+Alice non abita più qui;1974;2
+Taxi Driver;1976;9
+New York, New York;1977;4
+Toro scatenato;1980;7
+Re per una notte;1982;3
+Fuori orario;1985;3
+Il colore dei soldi;1986;3
+L'ultima tentazione di Cristo;1988;4
+Quei bravi ragazzi~Goodfellas;1990;8
+Cape Fear Il promontorio della paura~Cape Fear;1991;5
+L'età dell'innocenza;1993;3
+Casinò;1995;7
+Kundun;1997;2
+Al di là della vita;1999;1
+Gangs of New York;2002;6
+The Aviator;2004;6
+The Departed Il bene e il male~The Departed;2006;7
+Shutter Island;2010;8
+Hugo Cabret;2011;5
+The Wolf of Wall Street;2013;9
+Silence;2016;3
+The Irishman;2019;6
+Killers of the Flower Moon;2023;5
+@ movie fantozzi
+Fantozzi;1975;9
+Il secondo tragico Fantozzi;1976;8
+Fantozzi contro tutti;1980;6
+Fantozzi subisce ancora;1983;5
+Superfantozzi;1986;5
+Fantozzi va in pensione;1988;4
+Fantozzi alla riscossa;1990;3
+Fantozzi in paradiso;1993;4
+Fantozzi Il ritorno;1996;3
+Fantozzi 2000 La clonazione~Fantozzi La clonazione;1999;2
+@ movie budterence
+Dio perdona io no;1967;4
+I quattro dell'Ave Maria;1968;4
+La collina degli stivali;1969;2
+Lo chiamavano Trinità;1970;9
+Continuavano a chiamarlo Trinità;1971;8
+Il corsaro nero;1971;1
+Più forte ragazzi;1972;5
+Altrimenti ci arrabbiamo;1974;9
+Porgi l'altra guancia;1974;5
+I due superpiedi quasi piatti;1977;6
+Pari e dispari;1978;6
+Io sto con gli ippopotami;1979;7
+Chi trova un amico trova un tesoro;1981;7
+Nati con la camicia;1983;6
+Non c'è due senza quattro;1984;6
+Miami Supercops~I poliziotti dell'ottava strada;1985;4
+Botte di Natale;1994;3
+@ movie aldogiovanni
+Tre uomini e una gamba;1997;9
+Così è la vita;1998;7
+Chiedimi se sono felice;2000;8
+La leggenda di Al, John e Jack;2002;5
+Tu la conosci Claudia?;2004;5
+Anplagghed al cinema~Anplagghed;2006;2
+Il cosmo sul comò;2008;4
+La banda dei Babbi Natale;2010;6
+Il ricco, il povero e il maggiordomo;2014;4
+Fuga da Reuma Park;2016;2
+Odio l'estate;2019;6
+Il grande giorno;2022;4
+@ movie hitchcock
+Rebecca La prima moglie~Rebecca;1940;5
+Il prigioniero di Amsterdam;1940;1
+Il signore e la signora Smith;1941;1
+Il sospetto;1941;3
+Sabotatori;1942;1
+L'ombra del dubbio;1943;2
+Prigionieri dell'oceano;1944;1
+Io ti salverò;1945;4
+Notorious L'amante perduta~Notorious;1946;5
+Il caso Paradine;1947;1
+Nodo alla gola;1948;4
+Il peccato di Lady Considine;1949;1
+Paura in palcoscenico;1950;1
+L'altro uomo~Delitto per delitto;1951;3
+Io confesso;1953;2
+Il delitto perfetto;1954;6
+La finestra sul cortile;1954;8
+Caccia al ladro;1955;6
+La congiura degli innocenti;1955;3
+L'uomo che sapeva troppo;1956;5
+Il ladro;1956;2
+La donna che visse due volte~Vertigo;1958;8
+Intrigo internazionale;1959;7
+Psyco~Psycho;1960;9
+Gli uccelli;1963;9
+Marnie;1964;4
+Il sipario strappato;1966;2
+Topaz;1969;2
+Frenzy;1972;3
+Complotto di famiglia;1976;2
+@ movie fellini
+Luci del varietà;1950;1
+Lo sceicco bianco;1952;4
+I vitelloni;1953;7
+La strada;1954;7
+Il bidone;1955;2
+Le notti di Cabiria;1957;5
+La dolce vita;1960;9
+8½~8 e mezzo~Otto e mezzo~8 1/2;1963;8
+Giulietta degli spiriti;1965;3
+Fellini Satyricon~Satyricon;1969;3
+I clowns;1970;2
+Roma;1972;5
+Amarcord;1973;9
+Il Casanova di Federico Fellini~Casanova;1976;3
+Prova d'orchestra;1978;2
+La città delle donne;1980;3
+E la nave va;1983;3
+Ginger e Fred;1986;4
+Intervista;1987;1
+La voce della luna;1990;3
+@ movie burton
+Pee-wee's Big Adventure~Pee-wee;1985;1
+Beetlejuice~Beetlejuice Spiritello porcello;1988;8
+Batman;1989;7
+Edward mani di forbice;1990;9
+Batman Il ritorno;1992;5
+Ed Wood;1994;4
+Mars Attacks!;1996;5
+Il mistero di Sleepy Hollow~Sleepy Hollow;1999;6
+Planet of the Apes Il pianeta delle scimmie~Il pianeta delle scimmie~Planet of the Apes;2001;3
+Big Fish;2003;6
+La fabbrica di cioccolato;2005;9
+La sposa cadavere;2005;8
+Sweeney Todd;2007;6
+Alice in Wonderland;2010;7
+Dark Shadows;2012;4
+Frankenweenie;2012;4
+Big Eyes;2014;3
+Miss Peregrine La casa dei ragazzi speciali~Miss Peregrine;2016;4
+Dumbo 2019~Dumbo;2019;3
+Beetlejuice Beetlejuice~Beetlejuice 2;2024;6
+@ athlete motogp
+Leslie Graham~Graham;1949;1
+Umberto Masetti~Masetti;1950;2
+Geoff Duke~Duke;1951;2
+John Surtees~Surtees;1956;4
+Libero Liberati~Liberati;1957;2
+Gary Hocking~Hocking;1961;1
+Mike Hailwood~Hailwood;1962;5
+Giacomo Agostini~Agostini;1966;8
+Phil Read~Read;1973;3
+Barry Sheene~Sheene;1976;4
+Kenny Roberts;1978;5
+Marco Lucchinelli~Lucchinelli;1981;4
+Franco Uncini~Uncini;1982;3
+Freddie Spencer~Spencer;1983;3
+Eddie Lawson~Lawson;1984;4
+Wayne Gardner~Gardner;1987;3
+Wayne Rainey~Rainey;1990;4
+Kevin Schwantz~Schwantz;1993;5
+Mick Doohan~Doohan;1994;6
+Àlex Crivillé~Criville;1999;4
+Kenny Roberts Junior~Kenny Roberts Jr;2000;3
+Valentino Rossi~Rossi;2001;9
+Nicky Hayden~Hayden;2006;6
+Casey Stoner~Stoner;2007;8
+Jorge Lorenzo~Lorenzo;2010;8
+Marc Márquez~Marquez;2013;9
+Joan Mir~Mir;2020;6
+Fabio Quartararo~Quartararo;2021;7
+Francesco Bagnaia~Bagnaia~Pecco Bagnaia;2022;9
+Jorge Martín~Martin;2024;7
+@ athlete tennisuomini
+=9 Jannik Sinner~Sinner, Novak Djokovic~Djokovic, Rafael Nadal~Nadal, Roger Federer~Federer, Carlos Alcaraz~Alcaraz
+=7 Andy Murray~Murray, Andre Agassi~Agassi, Pete Sampras~Sampras, Daniil Medvedev~Medvedev
+=6 Stan Wawrinka~Wawrinka, Andy Roddick~Roddick, Juan Martín del Potro~del Potro
+=5 Dominic Thiem~Thiem, Marin Čilić~Cilic, Lleyton Hewitt~Hewitt, Gustavo Kuerten~Kuerten~Guga
+=4 Marat Safin~Safin, Goran Ivanišević~Ivanisevic, Juan Carlos Ferrero~Ferrero
+=2 Gastón Gaudio~Gaudio, Albert Costa~Costa, Thomas Johansson~Johansson
+@ athlete tennisdonne
+=9 Serena Williams
+=8 Marija Šarapova~Maria Sharapova~Sharapova, Iga Świątek~Swiatek, Aryna Sabalenka~Sabalenka, Venus Williams, Francesca Schiavone~Schiavone, Flavia Pennetta~Pennetta
+=6 Coco Gauff~Gauff, Naomi Osaka~Osaka, Simona Halep~Halep, Emma Raducanu~Raducanu, Ashleigh Barty~Barty, Justine Henin~Henin
+=5 Kim Clijsters~Clijsters, Garbiñe Muguruza~Muguruza, Caroline Wozniacki~Wozniacki, Petra Kvitová~Kvitova, Viktoryja Azaranka~Azarenka~Victoria Azarenka, Ana Ivanović~Ivanovic, Angelique Kerber~Kerber, Elena Rybakina~Rybakina
+=4 Li Na, Amélie Mauresmo~Mauresmo, Lindsay Davenport~Davenport, Madison Keys~Keys, Jennifer Capriati~Capriati, Markéta Vondroušová~Vondrousova, Barbora Krejčíková~Krejcikova
+=3 Svetlana Kuznecova~Kuznetsova~Svetlana Kuznetsova, Mary Pierce~Pierce, Marion Bartoli~Bartoli, Jeļena Ostapenko~Ostapenko, Samantha Stosur~Stosur
+=2 Sloane Stephens~Stephens, Bianca Andreescu~Andreescu, Sofia Kenin~Kenin, Anastasija Myskina~Myskina
+@ team nfl
+=8 New England Patriots~Patriots~New England, Dallas Cowboys~Cowboys~Dallas, Kansas City Chiefs~Chiefs~Kansas City
+=7 New York Giants~Giants, Green Bay Packers~Packers~Green Bay, San Francisco 49ers~49ers~San Francisco, Chicago Bears~Bears~Chicago, Philadelphia Eagles~Eagles~Philadelphia
+=6 New York Jets~Jets, Los Angeles Rams~Rams, Miami Dolphins~Dolphins~Miami, Pittsburgh Steelers~Steelers~Pittsburgh, Seattle Seahawks~Seahawks~Seattle, Las Vegas Raiders~Raiders~Las Vegas, Tampa Bay Buccaneers~Buccaneers~Tampa Bay
+=5 Baltimore Ravens~Ravens~Baltimore, Denver Broncos~Broncos~Denver, Buffalo Bills~Bills~Buffalo, Minnesota Vikings~Vikings~Minnesota, Washington Commanders~Commanders~Washington
+=4 Detroit Lions~Lions~Detroit, New Orleans Saints~Saints~New Orleans, Atlanta Falcons~Falcons~Atlanta, Los Angeles Chargers~Chargers, Cincinnati Bengals~Bengals~Cincinnati, Indianapolis Colts~Colts~Indianapolis
+=3 Cleveland Browns~Browns~Cleveland, Carolina Panthers~Panthers~Carolina, Houston Texans~Texans~Houston, Arizona Cardinals~Cardinals~Arizona
+=2 Tennessee Titans~Titans~Tennessee, Jacksonville Jaguars~Jaguars~Jacksonville
+@ team seriea2526
+=9 Juventus, Inter, Milan, Napoli, Roma
+=7 Lazio, Atalanta, Fiorentina, Torino, Bologna
+=5 Genoa, Cagliari, Udinese, Hellas Verona~Verona, Como, Parma
+=3 Lecce, Sassuolo, Pisa, Cremonese
+@ game gta
+Grand Theft Auto~GTA;1997;6
+Grand Theft Auto 2~GTA 2;1999;4
+Grand Theft Auto III~GTA 3~GTA III;2001;7
+Grand Theft Auto Vice City~GTA Vice City~Vice City;2002;9
+Grand Theft Auto San Andreas~GTA San Andreas~San Andreas;2004;9
+Grand Theft Auto Advance~GTA Advance;2004;1
+Grand Theft Auto Liberty City Stories~GTA Liberty City Stories~Liberty City Stories;2005;5
+Grand Theft Auto Vice City Stories~GTA Vice City Stories~Vice City Stories;2006;3
+Grand Theft Auto IV~GTA IV~GTA 4;2008;7
+Grand Theft Auto Chinatown Wars~GTA Chinatown Wars~Chinatown Wars;2009;2
+Grand Theft Auto V~GTA V~GTA 5;2013;9
+@ game fromsoftware
+Demon's Souls;2009;5
+Dark Souls;2011;9
+Dark Souls II;2014;6
+Bloodborne;2015;8
+Dark Souls III;2016;7
+Sekiro Shadows Die Twice~Sekiro;2019;7
+Elden Ring;2022;9
+Elden Ring Nightreign~Nightreign;2025;4
+@ game metalgear
+Metal Gear;1987;4
+Metal Gear 2 Solid Snake;1990;1
+Metal Gear Solid;1998;9
+Metal Gear Solid 2 Sons of Liberty~Metal Gear Solid 2~Sons of Liberty;2001;7
+Metal Gear Solid 3 Snake Eater~Metal Gear Solid 3~Snake Eater;2004;8
+Metal Gear Solid Portable Ops~Portable Ops;2006;2
+Metal Gear Solid 4 Guns of the Patriots~Metal Gear Solid 4~Guns of the Patriots;2008;7
+Metal Gear Solid Peace Walker~Peace Walker;2010;4
+Metal Gear Rising Revengeance~Metal Gear Rising;2013;5
+Metal Gear Solid V Ground Zeroes~Ground Zeroes;2014;3
+Metal Gear Solid V The Phantom Pain~The Phantom Pain~Metal Gear Solid 5;2015;7
+@ character smash
+=9 Mario, Link, Pikachu, Donkey Kong~DK, Luigi, Sonic, Kirby, Yoshi
+=8 Peach, Bowser, Zelda, Samus, Pac-Man, Wario, Charizard, Mewtwo
+=7 Fox, Captain Falcon, Snake~Solid Snake, Cloud, Jigglypuff, Diddy Kong, Ganondorf, Lucario, Daisy, Steve
+=6 Mega Man, Ryu, Bowser Junior~Bowser Jr, Greninja, Fuffi~Isabelle, Ike, Marth, Falco, Meta Knight, King Dedede~Dedede, Sephiroth, Sora, King K. Rool~K Rool, Banjo e Kazooie~Banjo-Kazooie, Abitante~Villager, Toon Link, Link bambino~Young Link
+=5 Ness, Pit, Mr. Game & Watch~Mr Game and Watch, Rosalinda e Sfavillotto~Rosalinda, Ken, Simon~Simon Belmont, Joker, Inkling, Bayonetta, Kazuya, Terry~Terry Bogard, Pichu, Sheik, Ice Climbers, Squirtle, Ivysaur, Roy, Duck Hunt, Ridley
+=4 Olimar, Lucas, R.O.B.~ROB, Wolf, Little Mac, Shulk, Dr. Mario~Doctor Mario, Lucina, Incineroar, Pianta Piranha, Allenatrice di Wii Fit~Wii Fit, Samus Tuta Zero~Zero Suit Samus, Byleth, Pyra, Mythra, Min Min
+=3 Palutena, Robin, Corrin, Chrom, Richter~Richter Belmont, Eroe~Hero, Pit Oscuro, Samus Oscura~Dark Samus
+@ character lol
+=9 Teemo, Yasuo, Jinx, Lux, Garen, Ahri
+=8 Ashe, Vi, Ezreal, Master Yi, Lee Sin, Zed, Darius, Yone, Katarina, Blitzcrank, Thresh
+=7 Caitlyn, Ekko, Miss Fortune, Vayne, Draven, Jhin, Akali, Annie, Amumu, Yuumi, Morgana, Leona, Riven, Singed, Viktor, Heimerdinger, Veigar, Warwick
+=6 Alistar, Aatrox, Anivia, Brand, Cho'Gath, Diana, Dr. Mundo, Fiora, Fizz, Galio, Irelia, Janna, Jax, Kai'Sa, Kassadin, Kayle, Kayn, Kha'Zix, Lucian, Lulu, Malphite, Nami, Nasus, Pyke, Rammus, Sett, Shaco, Sivir, Sona, Soraka, Swain, Syndra, Tristana, Tryndamere, Twitch, Volibear, Zoe
+=5 Aurelion Sol, Camille, Cassiopeia, Corki, Evelynn, Fiddlesticks, Gangplank, Gnar, Gragas, Graves, Hecarim, Jarvan IV, Jayce, Kalista, Karma, Karthus, Kindred, Kog'Maw, LeBlanc, Lissandra, Malzahar, Mordekaiser, Nautilus, Nidalee, Nocturne, Nunu e Willump~Nunu, Orianna, Pantheon, Poppy, Qiyana, Rakan, Rengar, Renekton, Rumble, Ryze, Samira, Senna, Seraphine, Shen, Shyvana, Sion, Talon, Twisted Fate, Udyr, Urgot, Varus, Vladimir, Wukong, Xayah, Xerath, Xin Zhao, Ziggs, Zilean, Zyra
+=4 Akshan, Aphelios, Azir, Bardo~Bard, Bel'Veth, Braum, Briar, Elise, Gwen, Hwei, Illaoi, Ivern, Kennen, Kled, Lillia, Maokai, Milio, Naafiri, Neeko, Nilah, Olaf, Ornn, Quinn, Rek'Sai, Rell, Renata Glasc, Sejuani, Skarner, Smolder, Sylas, Tahm Kench, Taliyah, Taric, Trundle, Vel'Koz, Vex, Viego, Yorick, Zac, Zeri, K'Sante, Aurora, Ambessa, Mel
+@ character dragonball
+=9 Goku~Son Goku, Vegeta, Gohan~Son Gohan, Piccolo~Junior, Freezer~Frieza
+=8 Crilin~Krillin, Bulma, Majin Bu~Buu~Bu~Majin Buu, Cell, Trunks, Goten
+=7 Maestro Muten~Muten~Genio delle Tartarughe, Mr. Satan~Mister Satan, Videl, Chichi~Chi-Chi, Yamcha, Broly
+=6 Tensing~Tenshinhan, C-18~Numero 18~Androide 18, C-17~Numero 17~Androide 17, Radish~Raditz, Nappa, Beerus~Lord Beerus, Whis, Pan, Shenron~Drago Shenron
+=5 Gogeta, Vegeth~Vegito, Jiren, Bardak~Bardock, Dende, Hit, Gotenks, Olong
+=4 Riff~Jiaozi, Pual, Ginew~Capitano Ginew, C-16~Numero 16, Marron, Zamasu, Kaioh~Re Kaio, Popo, Zarbon, Dodoria, Dabra
+=2 Lunch, Recoome~Rikoom, Jeeth, Butter, Guldo, Cui, Karin, Champa, Vados
+@ character onepiece
+=9 Monkey D. Luffy~Luffy~Rufy~Rubber, Roronoa Zoro~Zoro, Nami, Sanji
+=8 Usopp, Chopper~Tony Tony Chopper, Nico Robin~Robin, Franky, Brook, Ace~Portuguese D. Ace, Shanks
+=7 Jinbe~Jinbei, Sabo, Trafalgar Law~Law, Boa Hancock~Hancock, Barbabianca~Edward Newgate, Barbanera~Marshall D. Teach~Teach, Kaido, Big Mom~Charlotte Linlin, Doflamingo~Donquijote Doflamingo, Crocodile, Mihawk~Drakul Mihawk, Bagy~Buggy
+=6 Gol D. Roger~Roger, Garp~Monkey D. Garp, Akainu~Sakazuki, Aokiji~Kuzan, Kizaru~Borsalino, Smoker, Rob Lucci~Lucci, Enel~Ener, Bibi~Nefertari Bibi~Vivi, Dragon~Monkey D. Dragon, Yamato, Arlong, Eustass Kid~Kid, Koby
+=5 Sengoku, Ivankov~Emporio Ivankov, Gecko Moria~Moria, Katakuri~Charlotte Katakuri, Orso Bartolomew~Kuma~Bartholomew Kuma, Marco, Silvers Rayleigh~Rayleigh, Magellan, Oden~Kozuki Oden, Tashigi, Hiluluk, Rebecca
+=3 Bon Clay~Mr. 2, Kaku, Kalifa, Jabura, Alvida, Kuro, Don Krieg, Zeff, Vergo, Caesar Clown, Pudding~Charlotte Pudding, Carrot, Perona, Cavendish, Bartolomeo, Hody Jones, Shirahoshi, Vegapunk, Bonney~Jewelry Bonney
+@ character naruto
+=9 Naruto Uzumaki~Naruto, Sasuke Uchiha~Sasuke, Sakura Haruno~Sakura, Kakashi Hatake~Kakashi, Itachi Uchiha~Itachi
+=8 Gaara, Jiraiya, Orochimaru, Hinata Hyuga~Hinata, Madara Uchiha~Madara, Rock Lee
+=7 Tsunade, Shikamaru Nara~Shikamaru, Pain~Nagato, Minato Namikaze~Minato, Obito Uchiha~Obito~Tobi, Neji Hyuga~Neji, Might Guy~Gai~Maestro Gai, Kurama
+=6 Choji Akimichi~Choji, Ino Yamanaka~Ino, Kiba Inuzuka~Kiba, Tenten, Deidara, Kisame Hoshigaki~Kisame, Temari, Iruka Umino~Iruka, Konohamaru, Sai, Killer Bee, Kabuto Yakushi~Kabuto, Zabuza Momochi~Zabuza, Haku
+=5 Kankuro, Shino Aburame~Shino, Asuma Sarutobi~Asuma, Kurenai, Sasori, Hidan, Kakuzu, Konan, Hiruzen Sarutobi~Hiruzen, Hashirama Senju~Hashirama, Tobirama Senju~Tobirama, Kushina Uzumaki~Kushina, Yamato, Akamaru, Kaguya, Zetsu, Karin
+=3 Suigetsu, Jugo, Shizune, Anko, Danzo, Shisui Uchiha~Shisui, Kimimaro, Tayuya, Jirobo, Sakon, Kidomaru, Rin, Ebisu, Gamabunta, Fugaku Uchiha~Fugaku
+@ character demonslayer
+=9 Tanjiro Kamado~Tanjiro, Nezuko Kamado~Nezuko, Zenitsu Agatsuma~Zenitsu, Inosuke Hashibira~Inosuke
+=8 Kyojuro Rengoku~Rengoku, Giyu Tomioka~Giyu~Tomioka, Muzan Kibutsuji~Muzan, Shinobu Kocho~Shinobu
+=6 Tengen Uzui~Uzui, Akaza, Mitsuri Kanroji~Mitsuri, Muichiro Tokito~Muichiro, Obanai Iguro~Obanai, Sanemi Shinazugawa~Sanemi, Gyomei Himejima~Gyomei, Kanao Tsuyuri~Kanao, Doma, Kokushibo
+=4 Sakonji Urokodaki~Urokodaki, Rui, Daki, Gyutaro, Genya Shinazugawa~Genya, Enmu, Gyokko, Hantengu, Sabito, Makomo, Tamayo, Yushiro, Yoriichi Tsugikuni~Yoriichi, Kanae Kocho~Kanae, Kagaya Ubuyashiki~Kagaya
+@ album pinkfloyd
+The Piper at the Gates of Dawn;1967;4
+A Saucerful of Secrets;1968;3
+More;1969;1
+Ummagumma;1969;3
+Atom Heart Mother;1970;5
+Meddle;1971;5
+Obscured by Clouds;1972;1
+The Dark Side of the Moon~Dark Side of the Moon;1973;9
+Wish You Were Here;1975;8
+Animals;1977;6
+The Wall;1979;9
+The Final Cut;1983;3
+A Momentary Lapse of Reason;1987;3
+The Division Bell;1994;5
+The Endless River;2014;2
+@ album queen
+Queen;1973;4
+Queen II;1974;3
+Sheer Heart Attack;1974;4
+A Night at the Opera;1975;9
+A Day at the Races;1976;5
+News of the World;1977;6
+Jazz;1978;4
+The Game;1980;4
+Flash Gordon;1980;2
+Hot Space;1982;2
+The Works;1984;4
+A Kind of Magic;1986;7
+The Miracle;1989;4
+Innuendo;1991;7
+Made in Heaven;1995;5
+@ album coldplay
+Parachutes;2000;7
+A Rush of Blood to the Head;2002;7
+X&Y~X e Y;2005;5
+Viva la Vida;2008;9
+Mylo Xyloto;2011;6
+Ghost Stories;2014;4
+A Head Full of Dreams;2015;6
+Everyday Life;2019;2
+Music of the Spheres;2021;5
+Moon Music;2024;3
+@ album taylor
+Taylor Swift;2006;4
+Fearless;2008;6
+Speak Now;2010;5
+Red;2012;7
+1989;2014;9
+Reputation;2017;7
+Lover;2019;8
+Folklore;2020;7
+Evermore;2020;5
+Midnights;2022;8
+The Tortured Poets Department;2024;6
+The Life of a Showgirl;2025;6
+@ album vasco
+Ma cosa vuoi che sia una canzone;1978;2
+Non siamo mica gli americani~Albachiara;1979;5
+Colpa d'Alfredo;1980;6
+Siamo solo noi;1981;9
+Vado al massimo;1982;7
+Bollicine;1983;8
+Cosa succede in città;1985;4
+C'è chi dice no;1987;7
+Liberi liberi;1989;5
+Gli spari sopra;1993;7
+Nessun pericolo per te;1996;4
+Canzoni per me;1998;3
+Stupido hotel;2001;4
+Buoni o cattivi;2004;7
+Il mondo che vorrei;2008;5
+Vivere o niente;2011;3
+Sono innocente;2014;3
+Siamo qui;2021;2
+@ album deandre
+Volume 1;1967;4
+Tutti morimmo a stento;1968;5
+Volume 3;1968;2
+La buona novella;1970;7
+Non al denaro non all'amore né al cielo;1971;7
+Storia di un impiegato;1973;6
+Canzoni;1974;2
+Volume 8;1975;3
+Rimini;1978;4
+Fabrizio De André~L'indiano;1981;4
+Crêuza de mä~Creuza de ma;1984;9
+Le nuvole;1990;5
+Anime salve;1996;7
+@ album metallica
+Kill 'Em All;1983;6
+Ride the Lightning;1984;7
+Master of Puppets;1986;9
+And Justice for All;1988;6
+Metallica~Black Album;1991;9
+Load;1996;4
+Reload;1997;3
+St. Anger~Saint Anger;2003;5
+Death Magnetic;2008;4
+Hardwired to Self-Destruct~Hardwired;2016;3
+72 Seasons;2023;2
+@ premier premier
+Alcide De Gasperi~De Gasperi;1945;8
+Giuseppe Pella~Pella;1953;2
+Amintore Fanfani~Fanfani;1954;5
+Mario Scelba~Scelba;1954;3
+Antonio Segni~Segni;1955;3
+Adone Zoli~Zoli;1957;1
+Fernando Tambroni~Tambroni;1960;2
+Giovanni Leone~Leone;1963;3
+Aldo Moro~Moro;1963;8
+Mariano Rumor~Rumor;1968;2
+Emilio Colombo~Colombo;1970;2
+Giulio Andreotti~Andreotti;1972;9
+Francesco Cossiga~Cossiga;1979;6
+Arnaldo Forlani~Forlani;1980;4
+Giovanni Spadolini~Spadolini;1981;5
+Bettino Craxi~Craxi;1983;9
+Giovanni Goria~Goria;1987;2
+Ciriaco De Mita~De Mita;1988;5
+Giuliano Amato~Amato;1992;5
+Carlo Azeglio Ciampi~Ciampi;1993;6
+Silvio Berlusconi~Berlusconi;1994;9
+Lamberto Dini~Dini;1995;4
+Romano Prodi~Prodi;1996;8
+Massimo D'Alema~D'Alema;1998;7
+Mario Monti~Monti;2011;8
+Enrico Letta~Letta;2013;7
+Matteo Renzi~Renzi;2014;9
+Paolo Gentiloni~Gentiloni;2016;7
+Giuseppe Conte~Conte;2018;9
+Mario Draghi~Draghi;2021;9
+Giorgia Meloni~Meloni;2022;9
+@ pope pope
+Pio VII;1800;3
+Leone XII;1823;1
+Pio VIII;1829;1
+Gregorio XVI;1831;2
+Pio IX;1846;6
+Leone XIII;1878;5
+Pio X;1903;4
+Benedetto XV;1914;4
+Pio XI;1922;4
+Pio XII;1939;6
+Giovanni XXIII~Papa Giovanni;1958;8
+Paolo VI;1963;7
+Giovanni Paolo I~Papa Luciani;1978;6
+Giovanni Paolo II~Wojtyla;1978;9
+Benedetto XVI~Ratzinger;2005;9
+Francesco~Papa Francesco~Bergoglio;2013;9
+Leone XIV~Prevost;2025;8
+@ nobel nobel
+Giosuè Carducci~Carducci;1906;7
+Camillo Golgi~Golgi;1906;5
+Ernesto Teodoro Moneta~Moneta;1907;1
+Guglielmo Marconi~Marconi;1909;8
+Grazia Deledda~Deledda;1926;8
+Luigi Pirandello~Pirandello;1934;9
+Enrico Fermi~Fermi;1938;9
+Daniel Bovet~Bovet;1957;1
+Salvatore Quasimodo~Quasimodo;1959;7
+Emilio Segrè~Segrè;1959;4
+Giulio Natta~Natta;1963;5
+Salvador Luria~Luria;1969;2
+Eugenio Montale~Montale;1975;8
+Renato Dulbecco~Dulbecco;1975;6
+Carlo Rubbia~Rubbia;1984;6
+Franco Modigliani~Modigliani;1985;5
+Rita Levi-Montalcini~Levi Montalcini~Montalcini;1986;9
+Dario Fo~Fo;1997;8
+Riccardo Giacconi~Giacconi;2002;2
+Mario Capecchi~Capecchi;2007;3
+Giorgio Parisi~Parisi;2021;7
+@ language ue
+=9 Italiano, Francese, Inglese, Spagnolo, Tedesco
+=7 Portoghese, Greco, Polacco, Olandese~Neerlandese~Nederlandese
+=5 Rumeno~Romeno, Svedese, Croato, Danese, Ungherese, Finlandese, Bulgaro
+=4 Ceco, Sloveno, Maltese, Slovacco
+=3 Lettone, Lituano, Estone
+=2 Irlandese~Gaelico irlandese~Gaelico
+@ region regione
+=9 Lombardia, Lazio, Sicilia, Toscana, Campania
+=8 Puglia, Sardegna, Veneto, Piemonte
+=7 Emilia-Romagna~Emilia Romagna~Emilia, Calabria, Liguria
+=5 Umbria, Abruzzo, Marche, Valle d'Aosta, Trentino-Alto Adige~Trentino, Friuli-Venezia Giulia~Friuli
+=3 Basilicata, Molise
+@ book king
+Carrie;1974;8
+Le notti di Salem;1975;5
+Shining~The Shining;1977;9
+L'ombra dello scorpione;1978;5
+La zona morta;1979;4
+L'incendiaria;1980;3
+Cujo;1981;5
+L'ultimo cavaliere~La torre nera;1982;6
+Christine La macchina infernale~Christine;1983;5
+Pet Sematary~Cimitero vivente;1983;7
+Il talismano;1984;2
+Gli occhi del drago;1984;2
+It;1986;9
+Misery~Misery non deve morire;1987;8
+Le creature del buio;1987;1
+La metà oscura;1989;3
+Cose preziose;1991;3
+Il gioco di Gerald;1992;5
+Dolores Claiborne;1992;3
+Insomnia;1994;3
+Rose Madder;1995;2
+Il miglio verde;1996;8
+Desperation;1996;3
+Mucchio d'ossa;1998;3
+La bambina che amava Tom Gordon;1999;2
+L'acchiappasogni;2001;4
+Buick 8;2002;2
+Cell;2006;3
+La storia di Lisey;2006;2
+Duma Key;2008;2
+The Dome~Under the Dome;2009;5
+22/11/'63~22 11 63;2011;7
+Joyland;2013;3
+Doctor Sleep;2013;6
+Mr. Mercedes;2014;5
+Revival;2014;3
+Chi perde paga;2015;2
+Fine turno;2016;2
+The Outsider;2018;5
+L'istituto;2019;5
+Later;2021;2
+Billy Summers;2021;4
+Fairy Tale;2022;4
+Holly;2023;4
+@ myth dio
+=9 Zeus, Poseidone, Ade, Atena, Afrodite, Apollo
+=8 Ares, Era, Hermes~Ermes, Artemide, Eros, Dioniso
+=6 Efesto, Demetra, Persefone, Crono, Nike, Pan, Gea~Gaia, Urano, Morfeo
+=4 Estia, Eolo, Elio~Helios, Selene, Rea, Ipno, Nemesi, Temi, Ebe, Tanato, Ecate, Prometeo
+=2 Eris, Anfitrite, Nereo, Oceano, Teti, Iride, Eos, Asclepio, Tritone
+@ myth eroe
+=9 Ercole~Eracle, Achille, Ulisse~Odisseo
+=8 Perseo, Teseo, Ettore, Paride, Orfeo, Edipo
+=6 Giasone, Agamennone, Enea, Icaro, Menelao, Patroclo, Aiace, Narciso
+=4 Bellerofonte, Dedalo, Diomede, Priamo, Telemaco, Castore, Polluce, Atteone, Oreste
+@ myth mostro
+=9 Medusa, Minotauro
+=8 Cerbero, Pegaso, Sirene, Polifemo, Idra di Lerna~Idra
+=6 Chimera, Sfinge, Centauri~Centauro, Ciclopi~Ciclope, Scilla, Cariddi, Arpie
+=4 Leone di Nemea, Tifone, Erinni, Gorgoni~Gorgone, Grifone, Pitone, Argo

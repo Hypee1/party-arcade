@@ -1,0 +1,13 @@
+# Dati
+
+I `.txt` si modificano a mano; `npm run data` li trasforma nei JSON usati dall'app.
+
+`upstream.json` è un estratto di dataset pubblici:
+- Stati: mledoze/countries (ODbL)
+- Popolazione degli Stati: World Bank, tramite datasets/population. Kosovo, Taiwan e Vaticano mancano e sono stime
+- Comuni: matteocontrini/comuni-json (censimento Istat 2011)
+- Pokémon: PokeAPI
+
+La popolarità (1-9) è una stima fatta a mano, pensata per un giocatore italiano.
+
+`lists.txt` e `lists2.txt` contengono le voci delle trivia, `party.txt` i mazzi dei party game. Le coppie dell'Impostore stanno in `src/data/impostor/pairs.json`.

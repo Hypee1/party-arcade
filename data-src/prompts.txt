@@ -1,0 +1,130 @@
+# id;pacchetto;testo;tipo;tag (con - davanti = escluso);opzioni
+# opzioni: anno=<frase con {t}> abilita Past/Future e Jetish, furba=<nomi separati da ~>, aperta, min/max=<campo>:<valore>
+stati;geografia;Uno Stato del mondo;country;;furba=Città del Vaticano~San Marino
+africa;geografia;Uno Stato africano;country;africa;furba=Madagascar
+asia;geografia;Uno Stato asiatico;country;asia;furba=Mongolia
+europa;geografia;Uno Stato europeo;country;europa;furba=San Marino~Liechtenstein
+americhe;geografia;Uno Stato delle Americhe;country;americhe;
+centronord;geografia;Uno Stato del Nord America, Centro America o Caraibi;country;centronord;
+sudamerica;geografia;Uno Stato del Sud America;country;sudamerica;furba=Suriname
+oceania;geografia;Uno Stato dell'Oceania;country;oceania;furba=Figi
+ue;geografia;Uno Stato dell'Unione Europea;country;ue;furba=Malta
+nato;geografia;Uno Stato della NATO;country;nato;furba=Islanda
+non-ue;geografia;Uno Stato europeo fuori dall'Unione Europea;country;europa -ue;furba=Svizzera
+senza-mare;geografia;Uno Stato senza sbocco sul mare;country;senza-mare;furba=Svizzera
+senza-confini;geografia;Uno Stato senza confini di terra;country;senza-confini;furba=Islanda
+confina-cina;geografia;Uno Stato che confina con la Cina;country;confina-cina;furba=Corea del Nord
+confina-russia;geografia;Uno Stato che confina con la Russia;country;confina-russia;furba=Norvegia
+grandi;geografia;Uno Stato con più di 50 milioni di abitanti;country;;min=population:50000000
+piccoli;geografia;Uno Stato con meno di un milione di abitanti;country;;max=population:1000000 furba=Città del Vaticano
+vasti;geografia;Uno Stato più grande di un milione di km²;country;;min=area:1000000 furba=Kazakistan
+tascabili;geografia;Uno Stato più piccolo di 1000 km²;country;;max=area:1000 furba=Città del Vaticano
+capitali-europa;geografia;Una capitale europea;capital;europa;furba=Vaduz~Reykjavik
+capitali-africa;geografia;Una capitale africana;capital;africa;furba=Ouagadougou
+capitali-asia;geografia;Una capitale asiatica;capital;asia;
+capitali-americhe;geografia;Una capitale delle Americhe;capital;americhe;
+capitali-ue;geografia;Una capitale dell'Unione Europea;capital;ue;
+capoluoghi;geografia;Un capoluogo di provincia italiano;city;capoluogo;furba=Campobasso
+capoluoghi-sud;geografia;Un capoluogo di provincia del Sud o delle isole;city;capoluogo sud;furba=Matera
+capoluoghi-nord;geografia;Un capoluogo di provincia del Nord;city;capoluogo nord;
+capoluoghi-centro;geografia;Un capoluogo di provincia del Centro;city;capoluogo centro;
+capoluoghi-lombardia;geografia;Un capoluogo di provincia della Lombardia;city;capoluogo lombardia;
+usa;geografia;Uno Stato degli USA;usstate;;anno=entrato negli USA verso il {t} furba=Alaska~Hawaii
+ottomila;geografia;Una montagna più alta di 8000 metri;mountain;ottomila;furba=K2
+pixar;cinema;Un film Pixar;movie;pixar;anno=uscito verso il {t} furba=Up
+disney;cinema;Un Classico Disney;movie;disney;anno=uscito verso il {t} furba=Taron e la pentola magica
+dreamworks;cinema;Un film d'animazione DreamWorks;movie;dreamworks;anno=uscito verso il {t} furba=Megamind
+bond;cinema;Un film ufficiale di James Bond;movie;bond;anno=uscito verso il {t} furba=Moonraker Operazione spazio
+mcu;cinema;Un film del Marvel Cinematic Universe;movie;mcu;anno=uscito verso il {t} furba=Eternals
+nolan;cinema;Un film di Christopher Nolan;movie;nolan;anno=uscito verso il {t} furba=Memento
+spielberg;cinema;Un film diretto da Steven Spielberg;movie;spielberg;anno=uscito verso il {t} furba=Duel
+oscar;cinema;Un vincitore dell'Oscar al miglior film;movie;oscar;anno=uscito verso il {t} furba=Parasite
+animazione;cinema;Un film Disney, Pixar, DreamWorks o Ghibli;movie;animazione;anno=uscito verso il {t}
+animazione-90;cinema;Un film Disney, Pixar, DreamWorks o Ghibli uscito prima del 2000;movie;animazione;max=year:1999
+animazione-10;cinema;Un film Disney, Pixar, DreamWorks o Ghibli uscito dal 2010 in poi;movie;animazione;min=year:2010
+f1;sport;Un campione del mondo di Formula 1;athlete;f1;anno=al primo titolo verso il {t} furba=Kimi Räikkönen
+pallone-doro;sport;Un vincitore del Pallone d'Oro maschile, fino al 2025;athlete;pallonedoro;anno=alla prima vittoria verso il {t} furba=George Weah
+nba;sport;Una squadra NBA;team;nba;furba=Utah Jazz
+champions;sport;Una squadra che ha vinto la Coppa dei Campioni o la Champions, fino al 2025;team;champions;anno=alla prima vittoria verso il {t} furba=Nottingham Forest
+scudetto;sport;Una squadra che ha vinto lo scudetto;team;scudetto;furba=Hellas Verona~Sampdoria
+olimpiadi-estive;sport;Una città che ha ospitato le Olimpiadi estive;city;estive;furba=Città del Messico
+olimpiadi-invernali;sport;Una città che ha ospitato le Olimpiadi invernali;city;invernali;furba=Sarajevo
+olimpiadi;sport;Una città che ha ospitato le Olimpiadi;city;olimpiadi;
+qatar;sport;Uno Stato con una nazionale ai Mondiali di Qatar 2022;country;qatar2022;furba=Qatar
+mario;gaming;Un gioco di piattaforme di Super Mario;game;mario;anno=uscito verso il {t} furba=Super Mario Sunshine
+zelda;gaming;Un gioco di The Legend of Zelda;game;zelda;anno=uscito verso il {t} furba=Majora's Mask
+pokemon-giochi;gaming;Un gioco della serie principale Pokémon;game;pokemongame;anno=uscito verso il {t} furba=Pokémon Cristallo
+final-fantasy;gaming;Un gioco di Final Fantasy;game;finalfantasy;anno=uscito verso il {t} furba=Final Fantasy X-2
+assassins;gaming;Un gioco principale di Assassin's Creed;game;assassinscreed;anno=uscito verso il {t} furba=Assassin's Creed Rogue
+cod;gaming;Un Call of Duty;game;callofduty;anno=uscito verso il {t} furba=Call of Duty Ghosts
+resident-evil;gaming;Un gioco principale di Resident Evil;game;residentevil;anno=uscito verso il {t} furba=Resident Evil Code Veronica
+goty;gaming;Un Gioco dell'Anno ai The Game Awards, fino al 2025;game;goty;anno=uscito verso il {t} furba=It Takes Two
+console;gaming;Una console per videogiochi;console;console;anno=uscita verso il {t} aperta furba=Sega Dreamcast
+console-vecchie;gaming;Una console uscita prima del 2000;console;console;max=year:1999 aperta
+pokemon;anime;Un Pokémon della prima generazione;pokemon;;furba=Ditto~Magikarp
+pokemon-acqua;anime;Un Pokémon di tipo Acqua della prima generazione;pokemon;acqua;furba=Magikarp
+pokemon-fuoco;anime;Un Pokémon di tipo Fuoco della prima generazione;pokemon;fuoco;
+pokemon-erba;anime;Un Pokémon di tipo Erba della prima generazione;pokemon;erba;
+pokemon-veleno;anime;Un Pokémon di tipo Veleno della prima generazione;pokemon;veleno;furba=Gengar
+pokemon-normale;anime;Un Pokémon di tipo Normale della prima generazione;pokemon;normale;furba=Ditto
+pokemon-volante;anime;Un Pokémon di tipo Volante della prima generazione;pokemon;volante;furba=Gyarados
+pokemon-psico;anime;Un Pokémon di tipo Psico della prima generazione;pokemon;psico;
+pokemon-coleottero;anime;Un Pokémon di tipo Coleottero della prima generazione;pokemon;coleottero;
+pokemon-terra;anime;Un Pokémon di tipo Terra della prima generazione;pokemon;terra;
+ghibli;anime;Un film dello Studio Ghibli o di Miyazaki dal 1984;movie;ghibli;anno=uscito verso il {t} furba=Porco Rosso
+anime;anime;Una serie anime;anime;serie;anno=uscita verso il {t} aperta
+anime-vecchi;anime;Una serie anime uscita prima del 2000;anime;serie;max=year:1999 aperta
+anime-nuovi;anime;Una serie anime uscita dal 2010 in poi;anime;serie;min=year:2010 aperta
+elementi;cultura;Un elemento chimico;element;;furba=Einsteinio
+presidenti-usa;cultura;Un presidente degli Stati Uniti;person;presidentiusa;anno=in carica dal {t} circa furba=Jimmy Carter
+quirinale;cultura;Un presidente della Repubblica italiana;person;quirinale;anno=eletto verso il {t} furba=Enrico De Nicola
+imperatori;cultura;Un imperatore romano;person;imperatori;anno=salito al potere verso il {t} furba=Romolo Augustolo aperta
+sanremo;cultura;Un vincitore di Sanremo dal 2000 al 2026;person;sanremo;anno=alla prima vittoria verso il {t} furba=Povia
+beatles;cultura;Un album dei Beatles;album;beatles;anno=uscito verso il {t} furba=Magical Mystery Tour
+verdi;cultura;Un'opera di Giuseppe Verdi;opera;verdi;anno=andata in scena verso il {t} furba=Falstaff
+shakespeare;cultura;Un'opera teatrale di Shakespeare;opera;shakespeare;furba=Re Lear
+potter;cinema;Un film di Harry Potter o Animali fantastici;movie;potter;anno=uscito verso il {t}
+star-wars;cinema;Un film di Star Wars per il cinema, senza cartoni;movie;starwars;anno=uscito verso il {t}
+tarantino;cinema;Un film diretto da Quentin Tarantino;movie;tarantino;anno=uscito verso il {t} furba=Jackie Brown
+kubrick;cinema;Un film di Stanley Kubrick;movie;kubrick;anno=uscito verso il {t}
+scorsese;cinema;Un film di Martin Scorsese, documentari esclusi;movie;scorsese;anno=uscito verso il {t}
+fantozzi;cinema;Un film di Fantozzi;movie;fantozzi;anno=uscito verso il {t}
+bud-terence;cinema;Un film con Bud Spencer e Terence Hill insieme;movie;budterence;anno=uscito verso il {t}
+aldo-giovanni;cinema;Un film di Aldo, Giovanni e Giacomo;movie;aldogiovanni;anno=uscito verso il {t}
+hitchcock;cinema;Un film di Alfred Hitchcock dal 1940 in poi;movie;hitchcock;anno=uscito verso il {t}
+fellini;cinema;Un film di Federico Fellini;movie;fellini;anno=uscito verso il {t}
+burton;cinema;Un film diretto da Tim Burton;movie;burton;anno=uscito verso il {t}
+motogp;sport;Un campione del mondo della classe regina del motomondiale, fino al 2024;athlete;motogp;anno=al primo titolo verso il {t}
+tennis-uomini;sport;Un vincitore di Slam in singolare maschile dal 2000 al 2025;athlete;tennisuomini;
+tennis-donne;sport;Una vincitrice di Slam in singolare femminile dal 2000 al 2025;athlete;tennisdonne;
+nfl;sport;Una squadra NFL;team;nfl;
+nba-est;sport;Una squadra NBA della Eastern Conference;team;nba est;
+nba-ovest;sport;Una squadra NBA della Western Conference;team;nba ovest;
+serie-a;sport;Una squadra della Serie A 2025-26;team;seriea2526;
+ospiti-mondiali;sport;Uno Stato che ha ospitato i Mondiali di calcio maschili, 2026 compreso;country;ospite-mondiali;furba=Cile~Svezia
+gta;gaming;Un gioco della serie Grand Theft Auto, fino al 2025;game;gta;anno=uscito verso il {t}
+fromsoftware;gaming;Un gioco FromSoftware in stile Souls;game;fromsoftware;anno=uscito verso il {t}
+metal-gear;gaming;Un gioco principale o spin-off di Metal Gear;game;metalgear;anno=uscito verso il {t} aperta
+smash;gaming;Un personaggio di Super Smash Bros. Ultimate;character;smash;aperta
+lol;gaming;Un campione di League of Legends;character;lol;aperta
+dragonball;anime;Un personaggio di Dragon Ball;character;dragonball;aperta
+onepiece;anime;Un personaggio di One Piece;character;onepiece;aperta
+naruto;anime;Un personaggio di Naruto;character;naruto;aperta
+demonslayer;anime;Un personaggio di Demon Slayer;character;demonslayer;aperta
+pink-floyd;cultura;Un album in studio dei Pink Floyd;album;pinkfloyd;anno=uscito verso il {t}
+queen;cultura;Un album in studio dei Queen;album;queen;anno=uscito verso il {t}
+coldplay;cultura;Un album dei Coldplay;album;coldplay;anno=uscito verso il {t}
+taylor-swift;cultura;Un album di Taylor Swift;album;taylor;anno=uscito verso il {t}
+vasco;cultura;Un album in studio di Vasco Rossi;album;vasco;anno=uscito verso il {t}
+de-andre;cultura;Un album di Fabrizio De André;album;deandre;anno=uscito verso il {t}
+metallica;cultura;Un album dei Metallica;album;metallica;anno=uscito verso il {t}
+premier;cultura;Un presidente del Consiglio della Repubblica italiana;premier;premier;anno=al primo governo verso il {t}
+papi;cultura;Un papa dal 1800 a oggi;pope;pope;anno=eletto verso il {t}
+nobel;cultura;Un italiano che ha vinto il Nobel;nobel;nobel;anno=premiato verso il {t}
+lingue-ue;cultura;Una lingua ufficiale dell'Unione Europea;language;ue;furba=Maltese
+regioni;geografia;Una regione italiana;region;regione;
+king;cultura;Un romanzo di Stephen King;book;king;anno=uscito verso il {t} aperta
+mito;cultura;Un dio, un eroe o un mostro della mitologia greca;myth;;aperta
+dei;cultura;Una divinità della mitologia greca;myth;dio;aperta
+mostri;cultura;Un mostro o una creatura della mitologia greca;myth;mostro;aperta
+eroi;cultura;Un eroe o un personaggio umano della mitologia greca;myth;eroe;aperta

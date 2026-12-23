@@ -1,0 +1,7 @@
+{
+  "appId": "app.partyarcade",
+  "appName": "Party Arcade",
+  "webDir": "dist",
+  "backgroundColor": "#17120f",
+  "plugins": { "SystemBars": { "style": "DARK" } }
+}

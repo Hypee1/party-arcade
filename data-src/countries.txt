@@ -1,0 +1,198 @@
+# ISO Nome~alias;popolarità 1-9;Capitale~alias
+AFG Afghanistan;6;Kabul
+AGO Angola;4;Luanda
+ALB Albania;7;Tirana
+AND Andorra;5;Andorra la Vella~Andorra
+ARE Emirati Arabi Uniti~Emirati Arabi~Emirati~EAU~UAE;6;Abu Dhabi
+ARG Argentina;9;Buenos Aires
+ARM Armenia;4;Erevan~Yerevan
+ATG Antigua e Barbuda~Antigua;1;Saint John's~St John's
+AUS Australia;9;Canberra
+AUT Austria;8;Vienna
+AZE Azerbaigian~Azerbaijan~Azerbaijian;4;Baku
+BDI Burundi;3;Gitega
+BEL Belgio;8;Bruxelles~Brussels
+BEN Benin;2;Porto-Novo
+BFA Burkina Faso~Burkina;4;Ouagadougou
+BGD Bangladesh;6;Dacca~Dhaka
+BGR Bulgaria;6;Sofia
+BHR Bahrein~Bahrain;4;Manama
+BHS Bahamas;5;Nassau
+BIH Bosnia ed Erzegovina~Bosnia~Bosnia Erzegovina;6;Sarajevo
+BLR Bielorussia~Belarus;5;Minsk
+BLZ Belize;3;Belmopan
+BOL Bolivia;6;Sucre~La Paz
+BRA Brasile;9;Brasilia
+BRB Barbados;3;Bridgetown
+BRN Brunei;2;Bandar Seri Begawan
+BTN Bhutan;3;Thimphu
+BWA Botswana;4;Gaborone
+CAF Repubblica Centrafricana~Centrafrica;3;Bangui
+CAN Canada;9;Ottawa
+CHE Svizzera;8;Berna
+CHL Cile;7;Santiago del Cile~Santiago
+CHN Cina;9;Pechino~Beijing
+CIV Costa d'Avorio;5;Yamoussoukro
+CMR Camerun~Cameroon;6;Yaoundé
+COD Repubblica Democratica del Congo~Congo Kinshasa~RD Congo~Congo;6;Kinshasa
+COG Repubblica del Congo~Congo Brazzaville~Congo;3;Brazzaville
+COL Colombia;8;Bogotà
+COM Comore~Isole Comore;1;Moroni
+CPV Capo Verde;4;Praia
+CRI Costa Rica;6;San José
+CUB Cuba;7;L'Avana~Havana
+CYP Cipro;6;Nicosia
+CZE Repubblica Ceca~Cechia;7;Praga
+DEU Germania;9;Berlino
+DJI Gibuti~Djibouti;2;Gibuti~Djibouti
+DMA Dominica;1;Roseau
+DNK Danimarca;8;Copenaghen~Copenhagen
+DOM Repubblica Dominicana~Santo Domingo;5;Santo Domingo
+DZA Algeria;7;Algeri
+ECU Ecuador;6;Quito
+EGY Egitto;9;Il Cairo~Cairo
+ERI Eritrea;5;Asmara
+ESP Spagna;9;Madrid
+EST Estonia;6;Tallinn
+ETH Etiopia;7;Addis Abeba~Addis Ababa
+FIN Finlandia;8;Helsinki
+FJI Figi~Fiji~Isole Figi;4;Suva
+FRA Francia;9;Parigi
+FSM Micronesia~Stati Federati di Micronesia;1;Palikir
+GAB Gabon;3;Libreville
+GBR Regno Unito~Gran Bretagna~UK~Inghilterra;9;Londra
+GEO Georgia;5;Tbilisi
+GHA Ghana;6;Accra
+GIN Guinea;4;Conakry
+GMB Gambia;3;Banjul
+GNB Guinea-Bissau;2;Bissau
+GNQ Guinea Equatoriale;2;Malabo~Ciudad de la Paz
+GRC Grecia;9;Atene
+GRD Grenada;1;Saint George's~St George's
+GTM Guatemala;5;Città del Guatemala~Guatemala City
+GUY Guyana;2;Georgetown
+HND Honduras;4;Tegucigalpa
+HRV Croazia;8;Zagabria
+HTI Haiti;5;Port-au-Prince
+HUN Ungheria;8;Budapest
+IDN Indonesia;7;Giacarta~Jakarta
+IND India;9;Nuova Delhi~New Delhi~Delhi
+IRL Irlanda;8;Dublino
+IRN Iran;8;Teheran
+IRQ Iraq;8;Baghdad~Bagdad
+ISL Islanda;7;Reykjavik
+ISR Israele;8;Gerusalemme~Tel Aviv
+ITA Italia;9;Roma
+JAM Giamaica;6;Kingston
+JOR Giordania;6;Amman
+JPN Giappone;9;Tokyo~Tokio
+KAZ Kazakistan~Kazakhstan;5;Astana
+KEN Kenya~Kenia;7;Nairobi
+KGZ Kirghizistan~Kirghisistan~Kirghizstan;2;Bishkek
+KHM Cambogia;5;Phnom Penh
+KIR Kiribati;1;Tarawa Sud~South Tarawa~Tarawa
+KNA Saint Kitts e Nevis;1;Basseterre
+KOR Corea del Sud~Sud Corea;8;Seul~Seoul
+KWT Kuwait;5;Al Kuwait~Kuwait City~Kuwait
+LAO Laos;4;Vientiane
+LBN Libano;6;Beirut
+LBR Liberia;4;Monrovia
+LBY Libia;7;Tripoli
+LCA Santa Lucia;1;Castries
+LIE Liechtenstein;5;Vaduz
+LKA Sri Lanka;6;Sri Jayawardenapura Kotte~Colombo
+LSO Lesotho;3;Maseru
+LTU Lituania;6;Vilnius
+LUX Lussemburgo;7;Lussemburgo
+LVA Lettonia;6;Riga
+MAR Marocco;9;Rabat
+MCO Principato di Monaco~Monaco~Montecarlo;6;Monaco~Principato di Monaco
+MDA Moldavia~Moldova;5;Chisinau
+MDG Madagascar;7;Antananarivo
+MDV Maldive;6;Malé
+MEX Messico;9;Città del Messico
+MHL Isole Marshall~Marshall;1;Majuro
+MKD Macedonia del Nord~Macedonia;5;Skopje
+MLI Mali;5;Bamako
+MLT Malta;7;La Valletta~Valletta
+MMR Birmania~Myanmar;5;Naypyidaw
+MNE Montenegro;6;Podgorica
+MNG Mongolia;6;Ulan Bator~Ulaanbaatar
+MOZ Mozambico;5;Maputo
+MRT Mauritania;3;Nouakchott
+MUS Mauritius;4;Port Louis
+MWI Malawi;3;Lilongwe
+MYS Malesia~Malaysia;5;Kuala Lumpur
+NAM Namibia;5;Windhoek
+NER Niger;5;Niamey
+NGA Nigeria;8;Abuja
+NIC Nicaragua;5;Managua
+NLD Paesi Bassi~Olanda;8;Amsterdam
+NOR Norvegia;8;Oslo
+NPL Nepal;6;Katmandu~Kathmandu
+NRU Nauru;1;Yaren
+NZL Nuova Zelanda;8;Wellington
+OMN Oman;4;Mascate~Muscat
+PAK Pakistan;7;Islamabad
+PAN Panama;5;Panama~Città di Panama
+PER Perù;7;Lima
+PHL Filippine;7;Manila
+PLW Palau;1;Ngerulmud
+PNG Papua Nuova Guinea;4;Port Moresby
+POL Polonia;8;Varsavia
+PRK Corea del Nord~Nord Corea;7;Pyongyang
+PRT Portogallo;9;Lisbona
+PRY Paraguay;5;Asunción
+PSE Palestina;7;Ramallah
+QAT Qatar;6;Doha
+ROU Romania;8;Bucarest
+RUS Russia;9;Mosca
+RWA Ruanda~Rwanda;4;Kigali
+SAU Arabia Saudita;7;Riad~Riyadh
+SDN Sudan;6;Khartum~Khartoum
+SEN Senegal;7;Dakar
+SGP Singapore;6;Singapore
+SLB Isole Salomone~Salomone;1;Honiara
+SLE Sierra Leone;4;Freetown
+SLV El Salvador~Salvador;4;San Salvador
+SMR San Marino;7;San Marino~Città di San Marino
+SOM Somalia;6;Mogadiscio
+SRB Serbia;7;Belgrado
+SSD Sudan del Sud~Sud Sudan;4;Giuba~Juba
+STP São Tomé e Príncipe~Sao Tome;1;São Tomé
+SUR Suriname;2;Paramaribo
+SVK Slovacchia;7;Bratislava
+SVN Slovenia;7;Lubiana
+SWE Svezia;9;Stoccolma
+SWZ Eswatini~Swaziland;2;Mbabane~Lobamba
+SYC Seychelles;4;Victoria
+SYR Siria;7;Damasco
+TCD Ciad;5;N'Djamena
+TGO Togo;4;Lomé
+THA Thailandia~Tailandia;7;Bangkok
+TJK Tagikistan;2;Dushanbe
+TKM Turkmenistan;3;Ashgabat
+TLS Timor Est;1;Dili
+TON Tonga;2;Nuku'alofa
+TTO Trinidad e Tobago;3;Port of Spain
+TUN Tunisia;8;Tunisi
+TUR Turchia;8;Ankara
+TUV Tuvalu;1;Funafuti
+TWN Taiwan;6;Taipei
+TZA Tanzania;6;Dodoma
+UGA Uganda;5;Kampala
+UKR Ucraina;8;Kiev~Kyiv
+UNK Kosovo;6;Pristina
+URY Uruguay;7;Montevideo
+USA Stati Uniti~Stati Uniti d'America~USA~America;9;Washington~Washington DC
+UZB Uzbekistan;3;Tashkent
+VAT Città del Vaticano~Vaticano;7;Città del Vaticano~Vaticano
+VCT Saint Vincent e Grenadine~Saint Vincent;1;Kingstown
+VEN Venezuela;8;Caracas
+VNM Vietnam;7;Hanoi
+VUT Vanuatu;1;Port Vila
+WSM Samoa;3;Apia
+YEM Yemen;5;San'a~Sanaa
+ZAF Sudafrica~Sud Africa;8;Pretoria~Città del Capo~Bloemfontein
+ZMB Zambia;4;Lusaka
+ZWE Zimbabwe;5;Harare

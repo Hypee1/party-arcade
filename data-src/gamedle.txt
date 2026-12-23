@@ -1,0 +1,179 @@
+# Titolo~alias;anno;generi;piattaforme;sviluppatore;voto (4=95+, 3=90-94, 2=80-89, 1=sotto 80);sei indizi separati da | dal più vago al più chiaro;emoji
+Super Mario Bros.;1985;Platform;Nintendo;Nintendo;3;funghi|principessa rapita|tubi verdi|lava|scorrimento laterale|idraulico;🍄🐢🏰👸
+Super Mario 64;1996;Platform;Nintendo;Nintendo;3;quadri|castello|stelle|3D pionieristico|cannone|idraulico;🖼️⭐🏰🐧
+Super Mario Odyssey;2017;Platform;Nintendo;Nintendo;4;matrimonio|cappello|viaggio|lune|New Donk City|idraulico;🎩🌙💍🗽
+Super Mario Galaxy;2007;Platform;Nintendo;Nintendo;4;gravità|orchestra|api|osservatorio|Rosalinda|idraulico;🪐🐝⭐🍄
+The Legend of Zelda Ocarina of Time~Ocarina of Time;1998;Avventura+Azione;Nintendo;Nintendo;4;cavalla|tempio|viaggio nel tempo|fatina|strumento musicale|Ganondorf;🎶⏳🧚🐴
+The Legend of Zelda Breath of the Wild~Breath of the Wild;2017;Avventura+Azione+Open world;Nintendo;Nintendo;4;cucina|risveglio|paravela|sacrari|armi che si rompono|Hyrule;🏔️🍳🪂🗡️
+Animal Crossing New Horizons~Animal Crossing;2020;Simulazione;Nintendo;Nintendo;3;debiti|fossili|pesca|isola|animali parlanti|Tom Nook;🏝️🦝🎣🏠
+Mario Kart 8 Deluxe~Mario Kart 8~Mario Kart;2017;Corse;Nintendo;Nintendo;3;amicizie rovinate|derapata|antigravità|banane|guscio blu|kart;🏎️🍌🐢🏆
+Super Smash Bros. Ultimate~Smash Bros;2018;Picchiaduro;Nintendo;Bandai Namco;3;crossover|percentuali|piattaforme|assist|"Ci sono tutti"|Nintendo contro tutti;👊🎮💥🌟
+Pokémon Rosso e Blu~Pokémon Rosso~Pokémon Blu;1996;GDR;Nintendo;Game Freak;2;scambio|erba alta|otto medaglie|professore|centocinquantuno|sfera;🔴🔵⚡🎒
+Metroid Prime;2002;Azione+Sparatutto;Nintendo;Retro Studios;4;pirati|scansione|solitudine|visore|Tallon IV|cacciatrice di taglie;👩‍🚀🔫🪐👾
+Donkey Kong Country;1994;Platform;Nintendo;Rare;2;barili|giungla|carrelli|coccodrilli|banane|gorilla;🦍🍌🛢️🐊
+GoldenEye 007;1997;Sparatutto;Nintendo;Rare;4;diga|split screen|satellite|spia|pistola d'oro|James Bond;🕵️🔫🛰️🍸
+Tetris;1984;Puzzle;PC+Nintendo;Alexey Pajitnov;2;Unione Sovietica|musica popolare|linee|velocità|blocchi che cadono|quattro quadratini;🧱⬇️🇷🇺🎵
+Pac-Man;1980;Arcade;Arcade;Namco;2;labirinto|ciliegie|pillole|fantasmi|sala giochi|giallo;🟡👻🍒🔵
+Space Invaders;1978;Arcade+Sparatutto;Arcade;Taito;2;monete|scudi|velocità crescente|righe|sala giochi|alieni che scendono;👾🔫⬇️🛸
+Street Fighter II;1991;Picchiaduro;Arcade+Nintendo+Sega;Capcom;3;giro del mondo|combo|sfere di energia|bonus con l'auto|Chun-Li|Hadouken;🥋👊🔥🌍
+Tekken 3;1997;Picchiaduro;Arcade+PlayStation;Namco;4;torneo|panda|combo 3D|Eddy Gordo|famiglia Mishima|Pugno di Ferro;👊🐼🥋⚡
+Mortal Kombat;1992;Picchiaduro;Arcade+Nintendo+Sega;Midway;2;torneo|attori digitalizzati|polemiche|ninja|Scorpion|Fatality;🐉🩸🥷❄️
+Sonic the Hedgehog;1991;Platform;Sega;Sega;2;anelli|loop|dottore|velocità|blu|riccio;🦔💨💍🔵
+Crash Bandicoot;1996;Platform;PlayStation;Naughty Dog;2;casse|isole|maschera|mele Wumpa|Cortex|marsupiale arancione;📦🍎🎭🏝️
+Spyro the Dragon~Spyro;1998;Platform;PlayStation;Insomniac;2;gemme|planata|uova|libellula|viola|draghetto;🐉💎🟣🔥
+Metal Gear Solid;1998;Stealth+Azione;PlayStation;Konami;3;Alaska|codec|gemelli|scatola di cartone|"!"|Snake;📦🐍❗🚬
+Metal Gear Solid 3 Snake Eater~Snake Eater;2004;Stealth+Azione;PlayStation;Konami;3;Guerra fredda|scala infinita|giungla|mimetica|The Boss|serpente;🐍🌿🪜🎖️
+Metal Gear Solid V The Phantom Pain~The Phantom Pain;2015;Stealth+Azione+Open world;PlayStation+Xbox+PC;Konami;3;ospedale|Afghanistan|palloni|base madre|cavallo|braccio rosso;🎈🐴🐍🦾
+Final Fantasy VII;1997;GDR;PlayStation;Square;3;ecologia|limiti|fiori|metropoli circolare|Sephiroth|spadone di Cloud;🗡️🌸☄️🏍️
+Final Fantasy X;2001;GDR;PlayStation;Square;3;pellegrinaggio|risata|spiaggia|Blitzball|Tidus|Yuna;🌊⚽🙏🗡️
+Kingdom Hearts;2002;GDR+Azione;PlayStation;Square;2;amicizia|oscurità|isola|porta|Topolino|spada a forma di chiave;🗝️🖤🐭🏝️
+Chrono Trigger;1995;GDR;Nintendo;Square;3;fiera|fine del mondo|robot|finali multipli|rana|viaggi nel tempo;⏳🐸🤖🗡️
+Dark Souls;2011;GDR+Azione;PlayStation+Xbox+PC;FromSoftware;2;falò|non morti|campane|difficoltà|Ornstein e Smough|"Sei morto";🔥💀🔔🛡️
+Bloodborne;2015;GDR+Azione;PlayStation;FromSoftware;3;luna|caccia|sangue|orrore cosmico|Yharnam|cacciatore;🩸🌕🐺🎩
+Elden Ring;2022;GDR+Azione+Open world;PlayStation+Xbox+PC;FromSoftware;4;grazia|cavallo spettrale|albero dorato|semidei|George R. R. Martin|Senzaluce;💍🌳🐴⚔️
+Sekiro Shadows Die Twice~Sekiro;2019;Azione;PlayStation+Xbox+PC;FromSoftware;3;resurrezione|rampino|parata|Giappone|braccio prostetico|lupo;🥷🐺🦾⚔️
+The Last of Us;2013;Azione+Avventura;PlayStation;Naughty Dog;4;chitarra|giraffe|contrabbando|funghi|padre e figlia|Joel ed Ellie;🍄🎸🦒👧
+The Last of Us Parte II;2020;Azione+Avventura;PlayStation;Naughty Dog;3;vendetta|Seattle|golf|chitarra|Abby|Ellie;🎸⛳🩸🍄
+Uncharted 2 Il covo dei ladri~Uncharted 2;2009;Azione+Avventura;PlayStation;Naughty Dog;4;treno|Himalaya|Marco Polo|tesori|Shambhala|Nathan Drake;🚂🏔️💎🧗
+God of War;2018;Azione+Avventura;PlayStation;Santa Monica;3;ceneri|padre e figlio|ascia|Midgar|"Ragazzo!"|Kratos;🪓👦❄️⚡
+Horizon Zero Dawn;2017;GDR+Azione+Open world;PlayStation+PC;Guerrilla;2;emarginata|arco|tribù|rovine del futuro|dinosauri robot|Aloy;🏹🤖🦖👩‍🦰
+Marvel's Spider-Man~Spider-Man;2018;Azione+Open world;PlayStation;Insomniac;2;foto|metropolitana|costumi|New York|ragnatele|Peter Parker;🕷️🕸️🏙️📸
+Shadow of the Colossus;2005;Avventura+Azione;PlayStation;Team Ico;3;silenzio|cavallo|ragazza addormentata|sedici|arrampicata|giganti;🗿🐴🏹👧
+Gran Turismo;1997;Corse+Simulazione;PlayStation;Polyphony;4;patenti|usato|replay|realismo|garage|auto vere;🏎️🔧🏁🪪
+Astro Bot;2024;Platform;PlayStation;Team Asobi;3;astronave rotta|controller|omaggi|robottini|Sony|gioco dell'anno 2024;🤖🎮🚀💙
+Silent Hill 2;2001;Horror;PlayStation;Konami;2;lettera|nebbia|radio|moglie morta|colpa|Testa a Piramide;🌫️📻🔺💌
+Resident Evil 4;2005;Horror+Azione;Nintendo+PlayStation;Capcom;4;Spagna|mercante|valigetta|figlia del presidente|motosega|Leon;🧟🪚💼👧
+Resident Evil 2;1998;Horror;PlayStation;Capcom;2;primo giorno di lavoro|commissariato|virus|due campagne|Raccoon City|Leon e Claire;🧟👮🧪🏛️
+Devil May Cry;2001;Azione;PlayStation;Capcom;3;stile|castello|combo|due pistole|demoni|Dante;😈🔫🗡️🍕
+Monster Hunter World;2018;GDR+Azione;PlayStation+Xbox+PC;Capcom;3;cuochi felini|affilare|ecosistema|armature|cooperativa|mostri giganti;🐉🗡️🐱🍖
+Halo Combat Evolved~Halo;2001;Sparatutto;Xbox;Bungie;4;anello|Covenant|intelligenza artificiale|visore|Cortana|Master Chief;💍👽🪖🔫
+Gears of War;2006;Sparatutto;Xbox;Epic Games;3;coperture|amicizia|sottosuolo|muscoli|Locuste|fucile con motosega;⚙️🪚🔫🧱
+Forza Horizon 5;2021;Corse+Open world;Xbox+PC;Playground Games;3;festival|stagioni|radio|vulcano|supercar|Messico;🏎️🌋🌵🎉
+Halo 3;2007;Sparatutto;Xbox;Bungie;3;finale di trilogia|Arca|teatro|Flood|"Finire la lotta"|Master Chief;3️⃣🪖💍👽
+Half-Life 2;2004;Sparatutto;PC;Valve;4;fisica|City 17|resistenza|piede di porco|pistola gravitazionale|Gordon Freeman;🔧🧲👓🦀
+Portal 2;2011;Puzzle;PC+PlayStation+Xbox;Valve;4;patate|test|laboratorio|robot|arma che apre buchi|GLaDOS;🔵🟠🍰🥔
+Counter-Strike~Counter Strike~CS;2000;Sparatutto;PC;Valve;2;economia|nata come mod|polvere|bomba|squadre|terroristi e antiterroristi;💣🔫🏜️💰
+Doom;1993;Sparatutto;PC;id Software;2;Marte|chiavi colorate|motosega|gira ovunque|inferno|demoni;😈🔫🔴🪚
+World of Warcraft~WoW;2004;GDR+Online;PC;Blizzard;3;gilde|abbonamento|cavalcature|Azeroth|incursioni|Orda e Alleanza;⚔️🐉🧝💳
+Diablo II;2000;GDR+Azione;PC;Blizzard;2;bottino|gemme|cubo|clic|Tristram|signore dell'inferno;😈💎🖱️🔥
+Overwatch;2016;Sparatutto+Online;PC+PlayStation+Xbox;Blizzard;3;eroi|carico|mosse finali|squadra|gorilla scienziato|Tracer;🦍🔫👥⚡
+League of Legends~LoL;2009;Strategia+Online;PC;Riot Games;1;tossicità|corsie|torri|evocatori|campioni|Arcane;🗡️🏰👥🌲
+StarCraft;1998;Strategia;PC;Blizzard;2;Corea|minerali|lancio rapido|spazio|Zerg|tre razze;🪐👽⛏️🇰🇷
+Age of Empires II~Age of Empires 2;1999;Strategia;PC;Ensemble Studios;3;pecore|legna|epoche|castelli|"Wololo"|civiltà medievali;🏰🐑🪓👑
+Civilization VI~Civilization 6;2016;Strategia;PC+Nintendo+PlayStation+Xbox;Firaxis;2;esagoni|meraviglie|"Ancora un turno"|Gandhi|scienza e cultura|dall'età della pietra allo spazio;🌍🏛️⏳🚀
+The Sims;2000;Simulazione;PC;Maxis;3;scale della piscina|lingua inventata|mutuo|bisogni|rombo verde|vita quotidiana;🏠💚🛁👨‍👩‍👧
+SimCity 2000;1993;Simulazione;PC;Maxis;2;tasse|acquedotto|isometrico|disastri|zone|sindaco;🏙️💸🌪️🏗️
+Minecraft;2011;Sandbox;PC+Xbox+PlayStation+Nintendo;Mojang;3;notte|letto|diamanti|Svezia|esplosioni verdi|cubetti;⛏️💎🟩💥
+Terraria;2011;Sandbox+Avventura;PC+PlayStation+Xbox+Nintendo;Re-Logic;2;2D|guida|scavo|boss|occhio gigante|pixel art;⛏️👁️🌳🟫
+Stardew Valley;2016;Simulazione;PC+PlayStation+Xbox+Nintendo;ConcernedApe;2;nonno|regali|pesca|un solo sviluppatore|matrimonio|fattoria;🐔🌾🎣👴
+Undertale;2015;GDR;PC+PlayStation+Nintendo;Toby Fox;3;pietà|determinazione|cane|colonna sonora|scheletri|Sans;💀❤️🌻🐶
+Hollow Knight;2017;Platform+Avventura;PC+Nintendo+PlayStation+Xbox;Team Cherry;2;panchine|regno caduto|mappa|insetti|chiodo|cavaliere vuoto;🪲🗡️🕳️🪑
+Celeste;2018;Platform;PC+Nintendo+PlayStation+Xbox;Maddy Makes Games;3;ansia|fragole|scatto|riflesso|Madeline|montagna;🏔️🍓💨👩‍🦰
+Cuphead;2017;Platform+Sparatutto;PC+Xbox;Studio MDHR;2;patto|dita a pistola|boss|jazz|anni Trenta|tazza;☕😈🎷🎲
+Hades;2020;Azione+GDR;PC+Nintendo;Supergiant;3;padre|doni|morire e riprovare|fuga|Olimpo|figlio del dio dei morti;🔥🏛️💀🐕
+Among Us;2018;Online;PC+Mobile+Nintendo;InnerSloth;2;riunione|condotti|astronave|sospetto|omini colorati|impostore;🚀🔪🧑‍🚀🤫
+Fall Guys;2020;Platform+Online;PC+PlayStation;Mediatonic;2;corona|porte finte|eliminazione|fagioli|sessanta concorrenti|giochi senza frontiere;👑🫘🚪🏃
+Fortnite;2017;Sparatutto+Online;PC+PlayStation+Xbox+Nintendo+Mobile;Epic Games;2;balletti|autobus volante|tempesta|costruzioni|collaborazioni|battle royale;🚌🏗️💃🌪️
+PUBG~PlayerUnknown's Battlegrounds;2017;Sparatutto+Online;PC+Xbox+PlayStation+Mobile;Krafton;2;cena|paracadute|padella|zona blu|cento giocatori|battle royale realistico;🍗🪂🍳🎯
+Grand Theft Auto San Andreas~GTA San Andreas;2004;Azione+Open world;PlayStation+PC+Xbox;Rockstar;4;palestra|bici|gang|treno|Grove Street|CJ;🏋️🚲🔫🟢
+Grand Theft Auto Vice City~GTA Vice City;2002;Azione+Open world;PlayStation+PC+Xbox;Rockstar;4;radio|camicie|neon|anni Ottanta|Miami|Tommy Vercetti;🌴🌆🎙️🔫
+Grand Theft Auto V~GTA V~GTA 5;2013;Azione+Open world;PlayStation+Xbox+PC;Rockstar;4;yoga|rapine|tre protagonisti|Los Santos|online infinito|Trevor;💰🚁🌴3️⃣
+Red Dead Redemption 2;2018;Azione+Open world;PlayStation+Xbox+PC;Rockstar;4;accampamento|tubercolosi|pesca|cavallo|banda di Dutch|Arthur Morgan;🤠🐴🔫🌅
+The Witcher 3 Wild Hunt~The Witcher 3;2015;GDR+Open world;PC+PlayStation+Xbox;CD Projekt;3;vasca da bagno|carte|contratti|Ciri|Gwent|Geralt;🐺🗡️🃏🛁
+Cyberpunk 2077;2020;GDR+Open world;PC+PlayStation+Xbox;CD Projekt;2;lancio disastroso|impianti|corporazioni|Keanu Reeves|Night City|V;🌃🦾🎸🤖
+The Elder Scrolls V Skyrim~Skyrim;2011;GDR+Open world;PC+PlayStation+Xbox;Bethesda;4;ginocchio|formaggio|carretto|giganti|urla|Sangue di Drago;🐉🏔️🏹🧀
+Fallout 3;2008;GDR+Open world;PC+PlayStation+Xbox;Bethesda;3;tappi|padre|radio|Washington|rifugio|deserto nucleare;☢️🐕📻🧢
+BioShock;2007;Sparatutto;PC+Xbox;Irrational Games;4;aereo|arte déco|"Per cortesia"|plasmidi|sorelline|città sottomarina;🌊💉👧🔧
+Mass Effect 2;2010;GDR+Azione;PC+Xbox;BioWare;4;reclutamento|scelte|missione suicida|astronave|Garrus|Shepard;🚀👽💙🔫
+Baldur's Gate 3;2023;GDR;PC+PlayStation+Xbox;Larian;4;dadi|orso|vampiro|parassita|romance|Dungeons & Dragons;🎲🧠🐻🧛
+Assassin's Creed II;2009;Azione+Open world;PlayStation+Xbox+PC;Ubisoft;3;piume|Leonardo da Vinci|Firenze|lama celata|cappuccio|Ezio Auditore;🪶🗡️🇮🇹🏛️
+Far Cry 3;2012;Sparatutto+Open world;PC+PlayStation+Xbox;Ubisoft;3;vacanza finita male|tatuaggi|avamposti|isola|"Definizione di follia"|Vaas;🏝️🔫🐅🤪
+Prince of Persia Le sabbie del tempo~Prince of Persia;2003;Azione+Platform;PlayStation+Xbox+PC+Nintendo;Ubisoft;3;pugnale|muri|palazzo|riavvolgere|clessidra|principe;⏳🗡️🤴🏜️
+Tomb Raider;1996;Avventura+Azione;PlayStation+PC+Sega;Core Design;3;maggiordomo|T-Rex|reliquie|doppie pistole|treccia|Lara Croft;🔫🏺🦖👩
+Batman Arkham City;2011;Azione+Open world;PlayStation+Xbox+PC;Rocksteady;4;prigione a cielo aperto|indovinelli|contrattacchi|planata|Joker|Cavaliere Oscuro;🦇🃏🌃❓
+Death Stranding;2019;Avventura;PlayStation+PC;Kojima Productions;2;pioggia|scale|neonato|connessione|consegne|Norman Reedus;📦👶🌧️🌉
+Rocket League;2015;Sport+Corse;PC+PlayStation+Xbox+Nintendo;Psyonix;2;turbo|arena|acrobazie|tre contro tre|pallone gigante|calcio con le macchine;🚗⚽🚀🥅
+FIFA 12;2011;Sport;PlayStation+Xbox+PC;EA Sports;3;licenze|carriera|telecronaca|pacchetti|Ultimate Team|calcio;⚽🏟️🃏📺
+Pro Evolution Soccer 6~PES 6;2006;Sport;PlayStation+PC+Xbox;Konami;2;nomi finti|Master League|serate sul divano|Castolo|Adriano|calcio;⚽🛋️👟🏆
+Guitar Hero III Legends of Rock~Guitar Hero;2007;Musicale;PlayStation+Xbox+Nintendo;Neversoft;2;periferica|note colorate|bis|Slash|Through the Fire and Flames|chitarra di plastica;🎸🔥🟢🔴
+Wii Sports;2006;Sport;Nintendo;Nintendo;1;lacciolo|nonni|televisori rotti|Mii|bowling|tennis in salotto;🎳🎾🥊📺
+Clair Obscur Expedition 33~Expedition 33;2025;GDR;PC+PlayStation+Xbox;Sandfall;3;Francia|numero|parata a turni|Gommage|pittrice|spedizione;🎨🔢🇫🇷⚔️
+Super Mario Bros. 3;1988;Platform;Nintendo;Nintendo;3;sipario|mappa del mondo|navi volanti|coda da procione|Bowserotti|idraulico;🍃🦝🚢🍄
+Super Mario World;1990;Platform;Nintendo;Nintendo;3;case fantasma|uscite segrete|piuma|isola dei dinosauri|Yoshi|idraulico;🦖🥚🪶👻
+The Legend of Zelda Majora's Mask~Majora's Mask;2000;Avventura+Azione;Nintendo;Nintendo;4;tre giorni|trasformazioni|orologio|luna che cade|maschera|Link;🎭🌕⏰🐺
+Luigi's Mansion;2001;Avventura;Nintendo;Nintendo;1;eredità sospetta|fifa|torcia|aspirapolvere|fantasmi|fratello in verde;👻🔦🟢🏚️
+Splatoon;2015;Sparatutto+Online;Nintendo;Nintendo;2;moda|tentacoli|territorio|colori|calamari|vernice;🦑🎨🔫🌈
+Pikmin;2001;Strategia;Nintendo;Nintendo;2;trenta giorni|astronave rotta|giardino|raccogliere pezzi|Olimar|esserini colorati;🌱🚀🐞🔴
+Fire Emblem Three Houses~Fire Emblem;2019;Strategia+GDR;Nintendo;Intelligent Systems;2;tè|professore|scuola|morte permanente|scacchiera|tre casate;🏫⚔️🦁☕
+Xenoblade Chronicles;2010;GDR+Open world;Nintendo;Monolith Soft;3;visioni|colonia|titani|accento inglese|Shulk|Monade;🗡️🔮🤖🗿
+Pokémon Oro e Argento~Pokémon Oro~Pokémon Argento;1999;GDR;Nintendo;Game Freak;2;notte e giorno|torre bruciata|telefono|due regioni|Johto|Ho-Oh e Lugia;🌙🥚🐦📞
+Pokémon GO;2016;Avventura;Mobile;Niantic;1;camminare|palestre|estate 2016|mappa|telefono|acchiapparli tutti;📱🚶⚡🗺️
+Banjo-Kazooie;1998;Platform;Nintendo;Rare;3;note musicali|strega|pezzi di puzzle|trasformazioni|zaino|orso e uccello;🐻🐦🧩🎵
+F-Zero GX;2003;Corse;Nintendo;Sega;2;turbo che costa vita|futuro|velocità folle|trenta piloti|hovercraft|Captain Falcon;🏎️⚡🦅🚀
+Tony Hawk's Pro Skater 2~Tony Hawk;2000;Sport;PlayStation+Nintendo+PC;Neversoft;4;due minuti|colonna sonora punk|scuola|manual|combo|skateboard;🛹🎸🏫⏱️
+Wipeout;1995;Corse;PlayStation+PC;Psygnosis;2;antigravità|musica techno|futuro|armi in pista|navicelle|Liverpool;🚀🏁🎧⚡
+MediEvil;1998;Azione+Avventura;PlayStation;SCE Cambridge;2;eroe per sbaglio|mascella mancante|calici|castello|scheletro|Sir Daniel Fortesque;💀⚔️🏰👁️
+Rayman Legends~Rayman;2013;Platform;PlayStation+Xbox+PC+Nintendo;Ubisoft;3;quadri|livelli musicali|sogni|cooperativa|Globox|niente braccia né gambe;🎨🎸👊🐸
+Ratchet & Clank~Ratchet e Clank;2002;Platform+Sparatutto;PlayStation;Insomniac;2;bulloni|pianeti|chiave inglese|armi assurde|robottino|Lombax;🔧🤖🚀🔩
+Jak and Daxter;2001;Platform+Open world;PlayStation;Naughty Dog;3;eco|sfere|isola|niente caricamenti|amico trasformato|lontra-donnola;🧝🦦🔵🏝️
+Heavy Rain;2010;Avventura;PlayStation;Quantic Dream;2;premi X per gridare|scelte|pioggia|padre disperato|quattro protagonisti|assassino dell'origami;🌧️🦢👨‍👦🔍
+Detroit Become Human;2018;Avventura;PlayStation+PC;Quantic Dream;1;diagrammi|scelte|LED sulla tempia|tre protagonisti|rivolta|androidi;🤖🔵🏙️✊
+Ghost of Tsushima;2020;Azione+Open world;PlayStation+PC;Sucker Punch;2;vento|haiku|onore|isola|mongoli|samurai;🌬️🗡️🦊🍁
+Ghost of Yōtei;2025;Azione+Open world;PlayStation;Sucker Punch;2;vendetta|lupo|shamisen|nord del Giappone|sei di Yōtei|Atsu;🏔️🐺🗡️🎶
+Returnal;2021;Sparatutto;PlayStation+PC;Housemarque;2;ciclo|casa nel bosco|pianeta alieno|proiettili ovunque|astronauta|Selene;👩‍🚀🔁👽🏚️
+Bayonetta;2009;Azione;PlayStation+Xbox;PlatinumGames;3;capelli|occhiali|schivata|angeli|pistole ai piedi|strega;👠🔫👓🧙‍♀️
+NieR Automata~Nier;2017;GDR+Azione;PlayStation+PC+Xbox;PlatinumGames;2;finali dalla A alla Z|luna park|cancellare il salvataggio|macchine|androidi|2B;🤖🗡️🎡🖤
+Persona 5;2016;GDR;PlayStation;Atlus;3;metropolitana|esami|curry|cuori|palazzi|ladri fantasma;🎭🃏🐈‍⬛🏫
+Persona 4;2008;GDR;PlayStation;Atlus;3;nebbia|pioggia a mezzanotte|provincia|televisori|omicidi|orsetto Teddie;📺🌧️🐻🔪
+Yakuza 0;2015;Azione;PlayStation+PC+Xbox;Ryu Ga Gotoku;2;karaoke|anni Ottanta|soldi che volano|minigiochi|Kamurocho|drago sulla schiena;🐉🎤💴👊
+Dragon Quest XI;2017;GDR;PlayStation+Nintendo+PC;Square Enix;3;albero del mondo|cavallo|turni|erede|Akira Toriyama|melme;🐉💧🌳⚔️
+Final Fantasy VI;1994;GDR;Nintendo;Square;3;opera|quattordici eroi|fine del mondo a metà|magitek|clown malvagio|Kefka;🎭🤡🦾🌍
+Final Fantasy IX;2000;GDR;PlayStation;Square;3;teatro|carte|maghetti neri|principessa in fuga|coda|Gidan e Vivi;🎭🧙🐒👸
+Castlevania Symphony of the Night~Castlevania;1997;Azione+Platform;PlayStation;Konami;3;castello capovolto|biblioteca|mostri|padre ingombrante|vampiri|Alucard;🦇🏰🧛🍗
+Mega Man 2;1988;Platform+Azione;Nintendo;Capcom;2;scegli l'ordine|musica memorabile|password|armi rubate|dottor Wily|robot blu;🤖🔵🔫⚙️
+Resident Evil 7~Resident Evil VII;2017;Horror;PlayStation+Xbox+PC;Capcom;2;videocassette|prima persona|Louisiana|cena in famiglia|muffa|famiglia Baker;🏚️🍽️📼🪚
+Resident Evil Village~Resident Evil 8;2021;Horror+Azione;PlayStation+Xbox+PC;Capcom;2;mercante grasso|bambina rapita|quattro signori|licantropi|castello|Lady Dimitrescu;🐺🏰🧛‍♀️👶
+Alan Wake 2;2023;Horror;PlayStation+Xbox+PC;Remedy;2;bacheca delle prove|musical|Finlandia|due protagonisti|torcia|scrittore;🔦✍️🌲☕
+Control;2019;Azione+Sparatutto;PlayStation+Xbox+PC;Remedy;2;burocrazia|edificio che cambia|telecinesi|custode finlandese|FBC|Jesse Faden;🏢🔻🧠📞
+Max Payne;2001;Sparatutto;PC+PlayStation+Xbox;Remedy;2;fumetto|antidolorifici|neve|New York|tempo rallentato|smorfia;💊❄️🔫🐌
+BioShock Infinite;2013;Sparatutto;PlayStation+Xbox+PC;Irrational Games;3;testa o croce|1912|corvi|rotaie aeree|città volante|Elizabeth;🎈☁️🪙👗
+Dishonored;2012;Stealth+Azione;PlayStation+Xbox+PC;Arkane;2;ratti|olio di balena|maschera|teletrasporto|imperatrice|Corvo;🐀🎭🐋🗡️
+Metro 2033;2010;Sparatutto+Horror;Xbox+PC;4A Games;2;maschera antigas|proiettili come soldi|romanzo|Mosca|sottoterra|Artyom;🚇☢️😷🔫
+S.T.A.L.K.E.R. Shadow of Chernobyl~Stalker;2007;Sparatutto+Open world;PC;GSC Game World;2;artefatti|contatore|anomalie|falò e chitarra|Zona|Černobyl';☢️🎸🏭🐕
+Fallout New Vegas;2010;GDR+Open world;PlayStation+Xbox+PC;Obsidian;2;corriere|sparo in testa|legione|casinò|deserto|Mr. House;🎰☢️🏜️📦
+The Elder Scrolls IV Oblivion~Oblivion;2006;GDR+Open world;Xbox+PC+PlayStation;Bethesda;3;armatura per cavalli|arena|dialoghi strambi|Cyrodiil|portali|guardia imperiale;🔥🐴🚪🛡️
+Starfield;2023;GDR+Open world;Xbox+PC;Bethesda;2;mille pianeti|astronavi da costruire|artefatti|Costellazione|caricamenti|spazio;🚀🪐⭐🔭
+Mass Effect 3;2012;GDR+Sparatutto;PlayStation+Xbox+PC;BioWare;3;finale contestato|tre colori|galassia|alleanze|Razziatori|Shepard;🚀👽🔴🔵
+Dragon Age Origins~Dragon Age;2009;GDR;PC+PlayStation+Xbox;BioWare;3;sei inizi diversi|accampamento|cane|prole oscura|arcidemone|Custodi Grigi;🐉🩸🐕⚔️
+Disco Elysium;2019;GDR;PC+PlayStation+Xbox;ZA/UM;3;cravatta parlante|sbronza|politica|pensieri|detective|Kim Kitsuragi;🕺🍾🔍👔
+Grim Fandango;1998;Avventura;PC;LucasArts;3;agenzia di viaggi|noir|treno|quattro anni|Giorno dei Morti|Manny Calavera;💀🚬🚂🌵
+The Secret of Monkey Island~Monkey Island;1990;Avventura;PC;Lucasfilm Games;2;pollo di gomma|insulti|grog|isola|pirati|Guybrush Threepwood;🏴‍☠️🐒🐔🍺
+Myst;1993;Avventura+Puzzle;PC;Cyan;2;silenzio|CD-ROM|leve|isola|libri|enigmi;📖🏝️⚙️🔵
+Worms Armageddon~Worms;1999;Strategia;PC+PlayStation+Nintendo;Team17;2;vento|vocine|pecora esplosiva|turni|bazooka|vermi;🪱💣🐑🚀
+Lemmings;1991;Puzzle;PC;DMA Design;2;percentuale|ombrello|scavare|in fila verso il vuoto|capelli verdi|roditori;🐹☂️⛏️💥
+RollerCoaster Tycoon;1999;Simulazione+Strategia;PC;Chris Sawyer;2;vomito|biglietti|panchine|clienti annegati|parco|montagne russe;🎢🎡🤢🎟️
+Warcraft III~Warcraft 3;2002;Strategia;PC;Blizzard;3;eroi|mappe amatoriali|non morti|principe che cade|Arthas|orchi e umani;👑❄️⚔️🧟
+Dota 2;2013;Strategia+Online;PC;Valve;3;corriere|premi milionari|nata da una mod|corsie|Roshan|Antico;⚔️🏰🐔💰
+Valorant;2020;Sparatutto+Online;PC;Riot Games;2;economia|agenti|muri|bomba|abilità|dai creatori di League of Legends;🎯💣🧱⚡
+Apex Legends;2019;Sparatutto+Online;PlayStation+Xbox+PC;Respawn;2;squadre da tre|ping|leggende|anello|Titanfall|battle royale;🪂🔫🦿🔴
+Titanfall 2;2016;Sparatutto;PlayStation+Xbox+PC;Respawn;2;corsa sui muri|viaggio nel tempo|"Fidati di me"|piloti|BT-7274|robot giganti;🤖👍🏃🔫
+Dead Space;2008;Horror+Sparatutto;PlayStation+Xbox+PC;Visceral;2;barra vitale sulla schiena|astronave|religione|smembrare|ingegnere|Isaac Clarke;🚀🔧🧟🩸
+Left 4 Dead 2;2009;Sparatutto;PC+Xbox;Valve;2;luna park|padella|cooperativa|Tank|strega che piange|zombie;🧟🍳🎡🔫
+Team Fortress 2;2007;Sparatutto+Online;PC+Xbox;Valve;3;cappelli|carrello|rosso contro blu|nove classi|panino|Heavy;🎩🔴🔵🥪
+Inside;2016;Platform+Puzzle;PlayStation+Xbox+PC+Nintendo;Playdead;2;maglione rosso|niente parole|controllo mentale|maiali|bambino in fuga|ammasso finale;👦🔴🌧️🐖
+Journey;2012;Avventura;PlayStation;thatgamecompany;3;compagno sconosciuto|canto|sciarpa|montagna|deserto|due ore;🏜️🧣🏔️🎵
+Outer Wilds;2019;Avventura+Open world;PlayStation+Xbox+PC+Nintendo;Mobius Digital;2;marshmallow|supernova|traduttore|22 minuti|banjo|sistema solare;🪐☀️🔁🪕
+Slay the Spire;2019;Strategia;PC+PlayStation+Xbox+Nintendo;Mega Crit;2;reliquie|falò|percorsi|torre|mazzo|carte;🃏🗼🔥💀
+Vampire Survivors;2022;Azione;PC+Xbox+Mobile;poncle;2;trenta minuti|pollo nei muri|un solo comando|orde|cinque euro|Italia;🧛🧄🦇🍗
+Balatro;2024;Strategia;PC+PlayStation+Xbox+Nintendo+Mobile;LocalThunk;3;moltiplicatore|jolly|cieca|tarocchi|fiches|poker;🃏🤡🎰♠️
+Ori and the Blind Forest~Ori;2015;Platform;Xbox+PC;Moon Studios;2;lacrime|albero|fuga dall'acqua|gufo|spirito|foresta;🌳🦉✨😢
+Sea of Thieves;2018;Avventura+Online;Xbox+PC;Rare;1;kraken|mappe|vomito|equipaggio|galeoni|pirati;🏴‍☠️🦑🗺️⛵
+It Takes Two;2021;Platform+Puzzle;PlayStation+Xbox+PC;Hazelight;2;libro parlante|solo in due|divorzio|bambole|elefantina|gioco dell'anno 2021;👫🧸💔📖
+Lethal Company;2023;Horror+Online;PC;Zeekerss;1;quota|lune|urla al microfono|rottami|azienda|mostri;🌕🔦📦👹
+Helldivers 2;2024;Sparatutto+Online;PlayStation+PC;Arrowhead;2;democrazia|fuoco amico|insetti|frecce da premere|Super Terra|capsule;🪖🐛🌍💥
+Flappy Bird;2013;Arcade;Mobile;Dong Nguyen;1;ritirato dal suo autore|Vietnam|un tocco|frustrazione|tubi|uccellino;🐦🟩👆😡
+Angry Birds;2009;Puzzle;Mobile;Rovio;2;tre stelle|Finlandia|uova rubate|fionda|maiali verdi|uccelli arrabbiati;🐦🐷🥚🎯
+Candy Crush Saga~Candy Crush;2012;Puzzle;Mobile;King;1;vite che si ricaricano|livelli infiniti|tris|zie|gelatina|caramelle;🍬🍭🍫💥
+Frogger;1981;Arcade;Arcade;Konami;1;tronchi|traffico|tempo|fiume|strada|rana;🐸🚗🪵🏠
+Donkey Kong;1981;Arcade+Platform;Arcade;Nintendo;1;cantiere|martello|scale|barili|Pauline|gorilla;🦍🛢️🔨🪜
+Pong;1972;Arcade+Sport;Arcade;Atari;1;due linee|bar|bianco e nero|rimbalzo|1972|tennis da tavolo;🏓⚪⬛🔲

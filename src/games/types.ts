@@ -1,0 +1,25 @@
+import type { ComponentType } from 'react';
+import type { GameResult } from '../core/storage/stats';
+import type { GameStorage } from '../core/storage/storage';
+
+export interface GameProps {
+  title: string;
+  storage: GameStorage;
+  rng: () => number;
+  onFinish: (r: GameResult) => void;
+  onExit: () => void;
+}
+
+/** Colori del gioco: sovrascrivono le variabili del tema, i componenti condivisi si adattano da soli. */
+export interface Theme { night: string; coal: string; ash: string; dust: string; hot: string; ember: string }
+
+export interface GameModule {
+  id: string;
+  section: 'party' | 'solo';
+  title: string;
+  tagline: string;
+  players?: { min: number; max: number };
+  modes: Record<string, string>;
+  theme: Theme;
+  load: () => Promise<{ default: ComponentType<GameProps> }>;
+}
