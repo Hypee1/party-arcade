@@ -1,4 +1,4 @@
-# Party Arcade 0.8.0
+# Party Arcade 0.8.1
 
 Quiz italiani e giochi da fare passandosi il telefono. Il mazzo principale funziona senza Gemini. La versione privata richiede l’accesso all’account del proprietario. La versione statica si può installare anche da Safari.
 

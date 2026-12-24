@@ -124,8 +124,8 @@ $ lancio-threads | https://about.fb.com/news/2023/07/introducing-threads-new-app
 $ calcolo-gioco | https://github.com/Hypee1/party-arcade | Party Arcade | dati indicati nella domanda | calcolo esatto | calcolo | - | - | calcolo mostrato dopo la risposta
 
 ## olimpiadi-estive | timeline | sport | olimpiadi | 2 | 22222 | wiki-giochi-olimpici-estivi
-Quale città ha ospitato {per prima|per ultima} le Olimpiadi estive?
-= Conta soltanto la prima edizione ospitata.
+Quale di queste città ha avuto la sua prima Olimpiade estiva {prima delle|dopo le} altre?
+= Conta la prima volta di ogni città, anche se poi le ha ospitate ancora.
 % evento=ospita le Olimpiadi; ambito=Olimpiadi estive dal 1896 al 2024, prima volta
 1896 Atene ~ Athens
 1900 Parigi ~ Paris
@@ -157,8 +157,8 @@ x Istanbul ~ Madrid, Buenos Aires :: Si è candidata, ma non le ha mai ospitate.
 @ Roma | Monaco > Monaco di Baviera | Torino > escluso | bicicletta
 
 ## olimpiadi-invernali | timeline | sport | olimpiadi | 3 | 21212 | wiki-giochi-olimpici-invernali
-Quale città ha ospitato {per prima|per ultima} le Olimpiadi invernali?
-= Conta soltanto la prima edizione ospitata.
+Quale di queste città ha avuto la sua prima Olimpiade invernale {prima delle|dopo le} altre?
+= Conta la prima volta di ogni città, anche se poi le ha ospitate ancora.
 % evento=ospita le Olimpiadi invernali; ambito=Olimpiadi invernali dal 1924 al 2026, prima volta
 1924 Chamonix-Mont-Blanc ~ Chamonix
 1928 Sankt Moritz ~ St. Moritz, Saint Moritz, San Moritz
@@ -187,8 +187,8 @@ x Roma ~ Parigi, Londra, Atene, Barcellona, Tokyo :: Quelle erano Olimpiadi esti
 @ Torino | Cortina > Cortina d'Ampezzo | Roma > escluso | pallone
 
 ## mondiali-ospiti | timeline | sport | mondiali | 2 | 22212 | wiki-campionato-mondiale-di-calcio
-Quale Paese ha organizzato {per primo|per ultimo} un Mondiale maschile di calcio?
-= Conta soltanto la prima edizione ospitata.
+Quale di questi Paesi ha ospitato il suo primo Mondiale maschile di calcio {prima degli|dopo gli} altri?
+= Conta la prima volta di ogni Paese, anche se poi ne ha ospitati altri.
 % evento=ospita i Mondiali; ambito=Mondiali maschili dal 1930 al 2026, prima volta
 1930 Uruguay
 1934 Italia
@@ -215,8 +215,8 @@ x Paesi Bassi ~ Olanda, Belgio, Cina, Turchia, Grecia :: Non li ha mai ospitati.
 @ Brasile | USA > Stati Uniti | Olanda > escluso | la barca
 
 ## mondiali-vincitori | timeline | sport | mondiali | 1 | 22212 | wiki-campionato-mondiale-di-calcio
-Quale nazionale ha vinto {per prima|per ultima} un Mondiale maschile di calcio?
-= Conta solo la prima vittoria.
+Quale di queste nazionali ha vinto il suo primo Mondiale maschile {prima delle|dopo le} altre?
+= Conta il primo titolo di ogni nazionale, anche se poi ne ha vinti altri.
 % evento=vince il primo Mondiale; ambito=Mondiali maschili dal 1930 al 2026, prima vittoria
 1930 Uruguay
 1934 Italia
@@ -490,8 +490,8 @@ x PlayStation ~ Nintendo Switch, Xbox, Wii, Super Mario, Pokémon :: Qui servono
 @ Barbie | Monopoli > Monopoly | scacchi > escluso | la grondaia
 
 ## vincitori-sanremo | timeline | spettacolo | sanremo | 2 | 22212 | wiki-albo-sanremo
-Chi ha vinto {per primo|per ultimo} il Festival di Sanremo?
-= Conta solo la prima vittoria.
+Chi di questi ha vinto il suo primo Festival di Sanremo {prima degli|dopo gli} altri?
+= Conta la prima vittoria di ognuno, anche se poi ha vinto ancora.
 % evento=vince Sanremo; ambito=gara principale dal 1951 al 2026, prima vittoria
 1951 Nilla Pizzi
 1953 Carla Boni
