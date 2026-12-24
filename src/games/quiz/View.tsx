@@ -17,6 +17,7 @@ import { GAMES } from '../registry';
 import type { GameProps } from '../types';
 import { FilterSheet, PackChips, profileLabel } from './Filters';
 import { GAME_OF, MODE_OF, PACE_LABEL, PACE_NOTE, RULES } from './games';
+import { Arbitro } from './Arbitro';
 import { Play } from './Play';
 import { Summary } from './Summary';
 
@@ -169,11 +170,11 @@ export default function Quiz({ id, title, onFinish, onExit, arg = '' }: GameProp
         <Vinyl className="w-24 shrink-0" />
         <h1 className="font-display text-[clamp(1.7rem,8.4vw,2.5rem)] leading-tight font-black">{title}</h1>
       </div>
-      {id === 'fuori-coro' && <div className="mt-6"><Segmented label="Tipo di domande" value={expert ? 'e' : 'i'} onChange={(v) => { setExpert(v === 'e'); setProblem(''); }} options={[{ value: 'i', label: 'Imprevisti' }, { value: 'e', label: 'Da intenditori' }]} /></div>}
+      {id === 'fuori-coro' && <div className="mt-6"><Segmented label="Tipo di domande" value={expert ? 'e' : 'i'} onChange={(v) => { setExpert(v === 'e'); setProblem(''); }} options={[{ value: 'i', label: 'Vita quotidiana' }, { value: 'e', label: 'Archivio' }]} /></div>}
       <ul className="mt-5 space-y-2 text-lg leading-snug text-dust">
-        {(mode === 'intenditori' ? ['Categorie vere: Stati, film, campioni, miti. Vale la risposta giusta che conoscono in pochi.', 'È il posto per chi sa le cose. Per una serata leggera meglio Imprevisti.'] : RULES[id]!).map((r) => <li key={r}>{r}</li>)}
+        {(mode === 'intenditori' ? ['Categorie vere: Stati, film, campioni, miti. Vale la risposta giusta che conoscono in pochi.', 'Sono le vecchie domande specialistiche, separate dal mazzo principale.'] : RULES[id]!).map((r) => <li key={r}>{r}</li>)}
       </ul>
-      {arg === 'vecchia-rotta' && <p className="mt-4 rounded-2xl bg-coal p-4 leading-snug">Il gioco che stava qui si è diviso in tre. La risposta più popolare è qui, la più insolita è in <a className="font-bold underline" href="#fuori-coro">Fuori coro</a>, le date sono in <a className="font-bold underline" href="#riavvolgi">Riavvolgi</a>.</p>}
+      {arg === 'vecchia-rotta' && <p className="mt-4 rounded-2xl bg-coal p-4 leading-snug">Il gioco che stava qui si è diviso in tre. La risposta più popolare è qui, la più insolita è in <a className="font-bold underline" href="#fuori-coro">La più rara</a>, le date sono in <a className="font-bold underline" href="#riavvolgi">Prima o dopo?</a>.</p>}
       {saved && <div className="mt-6"><Button tone="cream" onClick={() => resume(saved)}>Riprendi · {saved.run.index + 1} di {saved.run.rounds.length}</Button></div>}
       <section className="mt-7">
         <h2 className="mb-3 text-lg font-bold">Ritmo</h2>
@@ -192,6 +193,7 @@ export default function Quiz({ id, title, onFinish, onExit, arg = '' }: GameProp
         </button>
       )}
       <div className="mt-4"><Toggle label="Suoni" hint="Una nota quando arriva il biglietto." checked={sound} onChange={(v) => { setSoundOn(v); setSound(v); if (v) unlockAudio(); }} /></div>
+      {['mix','coro','fuori'].includes(mode) && <Arbitro />}
       {id === 'mix' && <CodeForm onCode={(code) => { setProblem(''); setSpecial({ kind: 'sfida', code }); }} />}
       {filters && <FilterSheet value={profile} onChange={(p) => { setProfile(p); saveProfile(p); setProblem(''); }} onClose={() => setFilters(false)} />}
       {offer && <Dialog title={`Ne restano ${offer.rounds.length}`} body="Con questi filtri non ci sono abbastanza domande diverse per una partita intera." confirm={offer.rounds.length === 1 ? 'Gioca un round' : `Gioca ${offer.rounds.length} round`} cancel="Cambia filtri" onConfirm={() => start(offer, true)} onCancel={() => { setOffer(null); if (mode !== 'intenditori') setFilters(true); }} />}

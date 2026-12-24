@@ -31,6 +31,9 @@ if (!Capacitor.isNativePlatform() && 'serviceWorker' in navigator) {
 // Chiede al telefono di non buttare via record e carte personali quando manca spazio.
 if (isInstalled()) navigator.storage?.persist?.().catch(() => {});
 
+if (import.meta.env.VITE_PRIVATE_SITE === 'true' && currentId()) {
+  void import('./core/quiz/judge').then(({refreshPrivateJudge}) => refreshPrivateJudge());
+}
 guardDoubleTaps(document);
 fitAboveKeyboard();
 startNavigation();

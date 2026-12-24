@@ -41,8 +41,8 @@ export function FilterSheet({ value, onChange, onClose }: { value: Profile; onCh
           <p className="mt-2 text-dust">Valgono per tutti i quiz, tranne la sfida del giorno. Il numero dice quante domande ci sono.</p>
           <h3 className="mt-6 mb-3 text-lg font-bold">Temi per tutti</h3>
           <div className="flex flex-wrap gap-2">{(Object.keys(THEMES) as ThemeId[]).map((t) => <Chip key={t} label={THEMES[t]} count={counts[`tema:${t}`]} on={!value.exclude.includes(t)} onClick={() => flip(t)} />)}</div>
-          <h3 className="mt-7 mb-1 text-lg font-bold">Pacchetti per appassionati</h3>
-          <p className="mb-3 text-dust">Spenti finché non li accendi tu. Se una domanda ne tocca due, servono tutti e due.</p>
+          <h3 className="mt-7 mb-1 text-lg font-bold">Archivio facoltativo</h3>
+          <p className="mb-3 text-dust">Domande delle vecchie edizioni, anche specialistiche. Entrano in partita solo se abiliti tutti i pacchetti richiesti.</p>
           <PackChips value={value.packs} counts={counts} onChange={(packs) => onChange({ ...value, packs })} />
           <div className="mt-6 space-y-2">
             {!isStandard(value) && <Button tone="quiet" onClick={() => onChange(EVERYONE)}>Torna a «Per tutti»</Button>}

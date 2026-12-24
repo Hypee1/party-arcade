@@ -43,6 +43,7 @@ export interface Outside { name: string; aliases?: string[]; why: string }
 export interface Vague { terms: string[]; options: string[] }
 
 interface Base {
+  choices?: boolean;
   id: string; v: number; text: string;
   /** Il gesto mentale: due domande della stessa famiglia non stanno nella stessa partita. */
   family: string;

@@ -25,6 +25,11 @@ export function stem(word: string): string {
   w = w.replace(/i$/, '');
   return w.length >= 2 ? w : word;
 }
+// Tolgo solo incipit di risposta. Non ritaglio un nome da una frase qualsiasi.
+export function spokenAnswer(raw: string): string {
+  const clean = raw.trim().replace(/^(?:(?:beh|boh|allora|mah|secondo me|per me|io (?:dico|direi|scelgo|penso|credo)|dico|mi viene in mente|la mia risposta [èe]|direi|penso|credo|forse|rispondo|potrebbe essere|mi sa che)(?:[,:.!?]\s*|\s+)){1,3}(?:(?:che |di )?(?:sia|[eè])\s+)?/iu, '').trim();
+  return clean || raw.trim();
+}
 const words = (text: string): string[] => normalize(text).split(' ').filter(Boolean);
 export const stems = (text: string): string[] => {
   const all = words(text);
@@ -69,6 +74,9 @@ function readSurvey(q: Survey, input: string): Reading {
   const exact = index.exact.get(query);
   if (exact) return result(exact, 'alias');
 
+  // Una radice uguale non basta: "porta" può essere un verbo, "letto" un oggetto.
+  if (q.id === 'mezzanotte-aprire' && /\b(?:porto|porti|porta|portare|portando|portano) (?:il|la|i|lo|le|gli|un|una)\b/.test(query)) return {status:'unknown'};
+  const content = words(input).filter((w) => !STOP.has(w));
   const search = (list: string[], how: 'alias' | 'fixed'): Reading | null => {
     const mine = new Set(list);
     const negated = words(input).some((w) => NEGATION.has(w));
@@ -80,7 +88,18 @@ function readSurvey(q: Survey, input: string): Reading {
     const most = Math.max(...hits.map((e) => e.set.size));
     const best = hits.filter((e) => e.set.size === most);
     const ids = [...new Set(best.map((e) => `${e.kind}|${e.id}`))];
-    if (ids.length === 1) return result(best[0]!, how);
+    if (ids.length === 1) {
+      const first = best[0]!;
+      if (first.kind === 'item' && most === 1 && mine.size > 1) {
+        const word = [...first.set][0]!;
+        // Nelle frasi lunghe una parola isolata può essere una coincidenza.
+        // Prima di assegnare punti si chiede conferma, senza presentarla come certa.
+        if (mine.size > 4 || (word === 'port' && /\b(?:porto|porti|porta|portare|portando|portano) (?:il|la|i|lo|le|gli|un|una)\b/.test(query))) return null;
+        const literal = content.some((w) => stem(w) === word && best.some((e) => words(e.text).includes(w)));
+        if (!literal || mine.size >= 3 || (word === 'port' && mine.size > 1)) return { status: 'ambiguous', options: [first.id] };
+      }
+      return result(first, how);
+    }
     const items = [...new Set(best.filter((e) => e.kind === 'item').map((e) => e.id))];
     if (items.length === 1 && !best.some((e) => e.kind === 'out')) return result(best.find((e) => e.kind === 'item')!, how);
     return items.length > 1 ? { status: 'ambiguous', options: items.slice(0, 4) } : result(best[0]!, how);
@@ -130,7 +149,24 @@ function readName(q: Exclude<Question, Survey | { type: 'estimate' }>, input: st
 }
 
 export function readAnswer(q: Exclude<Question, { type: 'estimate' }>, input: string, lexicon: readonly Lexeme[] = []): Reading {
-  return q.type === 'survey' ? readSurvey(q, input) : readName(q, input, lexicon);
+  const one = (text: string): Reading => q.type === 'survey' ? readSurvey(q, text) : readName(q, text, lexicon);
+  const original = normalize(input);
+  if (!original) return { status: 'unknown' };
+  if (q.type === 'survey' && indexOf(q).exact.has(original)) return one(input);
+  const clean = spokenAnswer(input);
+  const result = one(clean);
+  // Un nome composto o un modo di dire nel mazzo ha la precedenza su una congiunzione.
+  if (result.status === 'valid' && (result.how === 'exact' ||
+      q.items.find((i) => i.id === result.id)?.aliases?.some((a) => normalize(a) === normalize(clean)))) return result;
+  const parts = clean.split(/\s+(?:o|oppure|e)\s+|\s*[/;]\s*/iu).filter(Boolean);
+  if (parts.length > 1 && parts.length <= 4 && !words(clean).some((w) => NEGATION.has(w))) {
+    const matches = parts.map(one);
+    const ids = [...new Set(matches.flatMap((m) => m.status === 'valid' ? [m.id] : []))];
+    if (ids.length > 1) return { status: 'ambiguous', options: ids };
+    if (ids.length === 1 && matches.every((m) => m.status === 'valid')) return { status: 'valid', id: ids[0]!, how: 'alias' };
+    if (ids.length === 1 && /\s+(?:o|oppure)\s+|[/;]/iu.test(clean)) return { status: 'ambiguous', options: ids };
+  }
+  return result;
 }
 
 /** Due concetti che rispondono allo stesso testo: chi gioca ne troverebbe uno a caso. */

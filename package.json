@@ -1,11 +1,12 @@
 {
   "name": "party-arcade",
   "private": true,
-  "version": "0.7.0",
+  "version": "0.8.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
+    "build:private": "tsc --noEmit && node scripts/cloud.mjs",
     "preview": "vite preview",
     "test": "vitest run",
     "apk": "npm run build && cap sync android && cd android && ./gradlew assembleDebug",
@@ -15,8 +16,10 @@
     "quiz:audit": "node scripts/quiz/audit.mjs",
     "quiz:simula": "node scripts/quiz/simula.mjs",
     "quiz:prima": "node scripts/quiz/prima.mjs",
-    "quiz:genera": "node scripts/quiz/genera.mjs",
-    "quiz:revisiona": "node scripts/quiz/revisiona.mjs"
+    "quiz:genera": "node --env-file-if-exists=.env.server scripts/quiz/genera.mjs",
+    "quiz:revisiona": "node --env-file-if-exists=.env.server scripts/quiz/revisiona.mjs",
+    "start": "node --env-file-if-exists=.env.server server/start.mjs",
+    "codice": "node -e \"console.log('pa_'+require('node:crypto').randomBytes(24).toString('base64url'))\""
   },
   "dependencies": {
     "@capacitor/android": "^8.7.2",

@@ -5,7 +5,7 @@ export const MAX_POINTS = 100;
 const FLOOR = 10;
 
 export const BAND_NAMES: Record<Band, string> = {
-  5: 'La prima cosa che viene in mente', 4: 'Ci arrivano in molti', 3: 'Una buona idea', 2: 'Non ci pensa quasi nessuno', 1: 'Sorprendente, ma ci sta',
+  5: 'Molto comune', 4: 'Comune', 3: 'Intermedia', 2: 'Poco comune', 1: 'Insolita',
 };
 
 /** Posizione da 0 (il migliore) a 1 (il peggiore), con lo stesso posto per chi è a pari merito. */
@@ -35,6 +35,10 @@ export function pointsFor(q: Question, gesture: Gesture, answer: { id: string } 
   if (q.type === 'survey') { const band = (mine as { band: number }).band; return 20 * (gesture === 'coro' ? band : 6 - band); }
   if (q.type === 'category') { const s = gesture === 'coro' ? -1 : 1; return fromRank(rank(q.items.map((i) => s * i.weight), s * (mine as { weight: number }).weight)); }
   if (q.type === 'timeline') { const s = gesture === 'antico' ? 1 : -1; return fromRank(rank(q.items.map((i) => s * i.year), s * (mine as { year: number }).year)); }
+  if (q.choices) {
+    // Solo lo scarto assoluto conta, come promesso dal testo.
+    return fromRank(rank(q.items.map(i => Math.abs(i.value - q.target)), Math.abs((mine as {value:number}).value - q.target)));
+  }
   const best = Math.min(...q.items.map((i) => gap(q.scale, i.value, q.target)));
   return fromError((gap(q.scale, (mine as { value: number }).value, q.target) - best) / q.tolerance, FLOOR);
 }
@@ -48,6 +52,7 @@ export function alternatives(q: Question, gesture: Gesture, skip?: string): Item
   if (q.type === 'estimate') return [];
   const sorted = (q.items as Item[]).filter((i) => i.id !== skip)
     .map((i) => ({ i, p: pointsFor(q, gesture, { id: i.id }) })).sort((a, b) => b.p - a.p);
+  if (q.choices) return sorted.map(x => x.i);
   const first = sorted[0];
   if (!first) return [];
   const second = q.type === 'target' ? sorted[1] : sorted.find((x) => x.p < first.p) ?? sorted[1];

@@ -1,3 +1,4 @@
+import { dealOptions } from './choices.ts';
 import { shuffle, type Rng } from '../random.ts';
 import { seeded } from './rng.ts';
 import { allowed, expiredOn, GESTURES } from './rules.ts';
@@ -73,7 +74,7 @@ export function draw(deck: Pick<Deck, 'questions' | 'sources'>, r: Request): Dra
   for (let n = slots.length; n > 0; n--) {
     for (const { limits, relaxed } of steps) {
       const found = search(slots.slice(0, n), pools, limits, place, cost);
-      if (found) return { rounds: found.map((question, i) => ({ question, gesture: gestureFor(question, slots[i]!, r.profile, expired, rng) })), short: n < want, relaxed };
+      if (found) return { rounds: dealOptions(found.map((question, i) => ({ question, gesture: gestureFor(question, slots[i]!, r.profile, expired, rng) }))), short: n < want, relaxed };
     }
   }
   return { rounds: [], short: true, relaxed: [] };

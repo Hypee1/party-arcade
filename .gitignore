@@ -7,3 +7,11 @@ android/app/build
 android/local.properties
 *.apk
 *.keystore
+
+# Configurazione riservata e bozze
+.env
+.env.*
+!.env.server.example
+data-src/archivio/
+data-src/bozze/*.revisione.json
+.cloud-assets.json

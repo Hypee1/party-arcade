@@ -94,7 +94,7 @@ export function judge(d: Draft, sources: ReadonlyMap<string, Source>): string[] 
     ...defects(d.question, sources),
     ...(d.votes.length !== 5 || d.votes.some((v) => !(v >= 0 && v <= 2)) ? ['servono cinque voti da 0 a 2'] : d.votes.includes(0) || sum < 8 ? [`voto editoriale ${sum}/10`] : []),
     ...(d.question.type === 'estimate' ? (d.question.note ? [] : ['manca la nota']) : checkNames(d.question)),
-    ...(d.question.type === 'survey' ? d.question.items.filter((i) => !i.why).map((i) => `${i.name}: manca il perché`) : []),
+    // Le risposte semplici possono mostrare la fascia, senza una battuta riempitiva.
     ...checkProof(d),
   ];
 }

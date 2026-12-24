@@ -48,33 +48,33 @@ export const GAMES: GameModule[] = [
     load: () => import('./tribunale/View'),
   },
   {
-    id: 'tavolo', section: 'party', title: 'Il nostro tavolo', players: { min: 3, max: 12 },
-    tagline: 'Scrivete in segreto. Vince chi la pensa come gli altri.', modes: { classica: 'Classica' },
+    id: 'tavolo', section: 'party', title: 'Stessa idea', players: { min: 3, max: 12 },
+    tagline: 'Scrivete in segreto. Un punto per ogni amico che ha dato la tua risposta.', modes: { classica: 'Classica' },
     theme: { night: '#1c1a10', coal: '#2c2919', ash: '#464127', dust: '#c5bd98', hot: '#c9dc5a', ember: '#2a3000' },
     load: () => import('./tavolo/View'),
   },
   {
-    id: 'mix', section: 'quiz', title: 'Mix della sera', tagline: 'Sette domande, ogni volta un gesto diverso.', modes: {},
+    id: 'mix', section: 'quiz', title: 'Giro veloce', tagline: '7 domande diverse, una partita da 5 minuti.', modes: {},
     theme: { ...RADIO, hot: '#ffd467' }, load: () => import('./quiz/View'),
   },
   {
-    id: 'coro', section: 'quiz', title: 'Coro', tagline: 'Di\' la cosa che direbbero tutti.', modes: {},
+    id: 'coro', section: 'quiz', title: 'La più comune', tagline: 'Quale risposta viene in mente a tutti?', modes: {},
     theme: { ...RADIO, hot: '#ff7753' }, load: () => import('./quiz/View'),
   },
   {
-    id: 'fuori-coro', section: 'quiz', title: 'Fuori coro', tagline: 'Trova una risposta buona a cui non pensa nessuno.', modes: {},
+    id: 'fuori-coro', section: 'quiz', title: 'La più rara', tagline: 'Trova una risposta valida e originale.', modes: {},
     theme: { ...RADIO, hot: '#c2a6ff' }, load: () => import('./quiz/View'),
   },
   {
-    id: 'a-un-soffio', section: 'quiz', title: 'A un soffio', tagline: 'Un numero o un nome: vince chi ci va vicino.', modes: {},
+    id: 'a-un-soffio', section: 'quiz', title: 'A occhio', tagline: 'Fai una stima o scegli il valore più vicino.', modes: {},
     theme: { ...RADIO, hot: '#b9f08f' }, load: () => import('./quiz/View'),
   },
   {
-    id: 'riavvolgi', section: 'quiz', title: 'Riavvolgi', tagline: 'Il più antico o il più recente che ti viene in mente.', modes: {},
+    id: 'riavvolgi', section: 'quiz', title: 'Prima o dopo?', tagline: 'Quattro opzioni. Trova la prima o la più recente.', modes: {},
     theme: { ...RADIO, hot: '#f5a6bf' }, load: () => import('./quiz/View'),
   },
   {
-    id: 'gamedle', section: 'tema', title: 'Gioco Misterioso', tagline: 'Indovina il videogioco, un indizio alla volta.',
+    id: 'gamedle', section: 'tema', title: 'Indovina il gioco', tagline: 'Scopri il videogioco un indizio alla volta.',
     modes: { classic: 'Confronto', keywords: 'Indizi', emoji: 'Emoji' },
     theme: { night: '#101411', coal: '#1b221c', ash: '#2d382f', dust: '#a3b5a6', hot: '#a8f24b', ember: '#1c3300' },
     load: () => import('./gamedle/View'),

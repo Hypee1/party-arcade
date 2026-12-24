@@ -116,10 +116,16 @@ $ wiki-sms | https://it.wikipedia.org/w/index.php?oldid=153773905 | Wikipedia in
 $ wiki-traforo-del-monte-bianco | https://it.wikipedia.org/w/index.php?oldid=153737878 | Wikipedia in italiano, «Traforo del Monte Bianco» | lunghezza della galleria | 2026-12-08 | pagina | CC BY-SA 4.0 | - | -
 $ wiki-cubo-di-rubik | https://it.wikipedia.org/w/index.php?oldid=153292989 | Wikipedia in italiano, «Cubo di Rubik» | anno dell'invenzione | 2026-11-10 | pagina | CC BY-SA 4.0 | - | -
 $ wiki-penna-a-sfera | https://it.wikipedia.org/w/index.php?oldid=152472906 | Wikipedia in italiano, «Penna a sfera» | data del brevetto di Bíró | 2026-09-15 | pagina | CC BY-SA 4.0 | - | -
+$ lancio-signal | https://signal.org/blog/signal/ | Signal | primo lancio di signal | 2014 | pagina | - | - | anno di lancio
+$ lancio-viber | https://www.viber.com/en/about/ | Viber | primo lancio di viber | 2010 | ricerca | - | - | anno di lancio
+$ lancio-line | https://www.lycorp.co.jp/en/company/history/line | LY Corporation | primo lancio di line | 2011 | ricerca | - | - | anno di lancio
+$ lancio-wechat | https://www.tencent.com/products/weixin-wechat/ | Tencent | primo lancio di wechat | 2011 | ricerca | - | - | anno di lancio
+$ lancio-threads | https://about.fb.com/news/2023/07/introducing-threads-new-app-text-sharing/ | Meta | primo lancio di threads | 2023 | ricerca | - | - | anno di lancio
+$ calcolo-gioco | https://github.com/Hypee1/party-arcade | Party Arcade | dati indicati nella domanda | calcolo esatto | calcolo | - | - | calcolo mostrato dopo la risposta
 
 ## olimpiadi-estive | timeline | sport | olimpiadi | 2 | 22222 | wiki-giochi-olimpici-estivi
-Nomina una città che ha ospitato le Olimpiadi estive moderne.
-= Vale ogni città ospitante principale dal 1896 al 2024. Conta la prima edizione ospitata.
+Quale città ha ospitato {per prima|per ultima} le Olimpiadi estive?
+= Conta soltanto la prima edizione ospitata.
 % evento=ospita le Olimpiadi; ambito=Olimpiadi estive dal 1896 al 2024, prima volta
 1896 Atene ~ Athens
 1900 Parigi ~ Paris
@@ -151,8 +157,8 @@ x Istanbul ~ Madrid, Buenos Aires :: Si è candidata, ma non le ha mai ospitate.
 @ Roma | Monaco > Monaco di Baviera | Torino > escluso | bicicletta
 
 ## olimpiadi-invernali | timeline | sport | olimpiadi | 3 | 21212 | wiki-giochi-olimpici-invernali
-Nomina una città che ha ospitato le Olimpiadi invernali.
-= Vale ogni città ospitante dal 1924 al 2026. Conta la prima edizione ospitata.
+Quale città ha ospitato {per prima|per ultima} le Olimpiadi invernali?
+= Conta soltanto la prima edizione ospitata.
 % evento=ospita le Olimpiadi invernali; ambito=Olimpiadi invernali dal 1924 al 2026, prima volta
 1924 Chamonix-Mont-Blanc ~ Chamonix
 1928 Sankt Moritz ~ St. Moritz, Saint Moritz, San Moritz
@@ -181,8 +187,8 @@ x Roma ~ Parigi, Londra, Atene, Barcellona, Tokyo :: Quelle erano Olimpiadi esti
 @ Torino | Cortina > Cortina d'Ampezzo | Roma > escluso | pallone
 
 ## mondiali-ospiti | timeline | sport | mondiali | 2 | 22212 | wiki-campionato-mondiale-di-calcio
-Nomina un Paese che ha ospitato i Mondiali maschili di calcio.
-= Vale ogni Paese ospitante dal 1930 al 2026. Conta la prima volta.
+Quale Paese ha organizzato {per primo|per ultimo} un Mondiale maschile di calcio?
+= Conta soltanto la prima edizione ospitata.
 % evento=ospita i Mondiali; ambito=Mondiali maschili dal 1930 al 2026, prima volta
 1930 Uruguay
 1934 Italia
@@ -209,8 +215,8 @@ x Paesi Bassi ~ Olanda, Belgio, Cina, Turchia, Grecia :: Non li ha mai ospitati.
 @ Brasile | USA > Stati Uniti | Olanda > escluso | la barca
 
 ## mondiali-vincitori | timeline | sport | mondiali | 1 | 22212 | wiki-campionato-mondiale-di-calcio
-Nomina una nazionale che ha vinto i Mondiali maschili di calcio.
-= Valgono le nazionali campioni dal 1930 al 2026. Conta la prima vittoria.
+Quale nazionale ha vinto {per prima|per ultima} un Mondiale maschile di calcio?
+= Conta solo la prima vittoria.
 % evento=vince il primo Mondiale; ambito=Mondiali maschili dal 1930 al 2026, prima vittoria
 1930 Uruguay
 1934 Italia
@@ -226,8 +232,8 @@ x Portogallo ~ Croazia, Belgio, Ungheria, Svezia, Messico, Giappone, Marocco :: 
 @ Italia | Germania Ovest > Germania | Olanda > escluso | il tennis
 
 ## classici-disney | timeline | spettacolo | film-animazione | 1 | 22222 | wiki-classici-disney
-Nomina un lungometraggio animato Disney.
-= Valgono i Classici Disney, dal 1937 al 2025. I film Pixar e quelli con attori no.
+Quale film d'animazione Disney è uscito {per primo|per ultimo} al cinema?
+= Confronta le quattro opzioni in base all’anno.
 % evento=arriva al cinema; ambito=Classici Disney, anno della prima uscita
 1937 Biancaneve e i sette nani ~ Biancaneve
 1940 Pinocchio
@@ -290,8 +296,8 @@ x Shrek ~ Madagascar, Kung Fu Panda, L'era glaciale, Dragon Trainer, Cattivissim
 @ Il re leone | la carica dei 101 > La carica dei cento e uno | Shrek > escluso | la lavatrice
 
 ## film-pixar | timeline | spettacolo | film-animazione | 2 | 22212 | wiki-pixar-animation-studios
-Nomina un film d'animazione Pixar.
-= Valgono i lungometraggi Pixar usciti dal 1995 al 2026.
+Quale film Pixar è uscito {per primo|per ultimo} al cinema?
+= Confronta le quattro opzioni in base all’anno.
 % evento=arriva al cinema; ambito=lungometraggi Pixar, anno di uscita
 1995 Toy Story - Il mondo dei giocattoli ~ Toy Story, Toy Story 1
 1998 A Bug's Life - Megaminimondo ~ A Bug's Life, Megaminimondo, Bugs Life
@@ -330,8 +336,8 @@ x Shrek ~ Madagascar, Kung Fu Panda, L'era glaciale, Cattivissimo me, Dragon Tra
 @ Ratatouille | Nemo > Alla ricerca di Nemo | Frozen > escluso | il semaforo
 
 ## paesi-ue | timeline | storia | unione-europea | 2 | 22112 | bce-euro, ue-paesi
-Nomina un Paese dell'Unione europea.
-= Valgono i 27 Paesi membri a dicembre 2026. Conta l'anno di ingresso; per i fondatori il 1958.
+Quale Paese è entrato {per primo|per ultimo} nella comunità che oggi chiamiamo UE?
+= Confronta le quattro opzioni in base all’anno.
 % evento=entra nell'Unione; ambito=27 Paesi membri a dicembre 2026
 1958 Belgio
 1958 Francia
@@ -366,8 +372,8 @@ x Svizzera ~ Norvegia, Islanda, Turchia, Albania, Serbia, Ucraina, San Marino, M
 @ Italia | Olanda > Paesi Bassi | Svizzera > escluso | la bussola
 
 ## presidenti-repubblica | timeline | storia | presidenti | 2 | 22112 | wiki-presidenti-della-repubblica-italiana
-Nomina un presidente della Repubblica Italiana.
-= Valgono i dodici presidenti dal 1948 a dicembre 2026. Conta l'inizio del primo mandato.
+Chi ha iniziato {per primo|per ultimo} il mandato al Quirinale?
+= Conta solo il primo mandato.
 % evento=inizia il mandato; ambito=presidenti della Repubblica dal 1948 al 2026
 1948 Enrico De Nicola ~ De Nicola
 1948 Luigi Einaudi ~ Einaudi
@@ -386,8 +392,8 @@ x Silvio Berlusconi ~ Berlusconi, Romano Prodi, Prodi, Matteo Renzi, Renzi, Giul
 @ Pertini | Ciampi > Carlo Azeglio Ciampi | Berlusconi > escluso | una melanzana
 
 ## papi-dal-novecento | timeline | storia | papi | 2 | 22122 | wiki-lista-dei-papi
-Nomina un papa eletto dal 1900 in poi.
-= Valgono gli undici papi eletti dal 1900 a dicembre 2026. Conta l'anno di elezione.
+Chi è stato eletto papa {per primo|per ultimo}?
+= Confronta le quattro opzioni in base all’anno.
 % evento=diventa papa; ambito=papi eletti dal 1900 al 2026
 1903 Pio X
 1914 Benedetto XV
@@ -404,9 +410,9 @@ x Leone XIII ~ Pio IX, San Pietro, Alessandro VI, Giulio II :: È stato eletto p
 * Il 1978 ha visto tre papi in un anno: Paolo VI, Giovanni Paolo I e Giovanni Paolo II.
 @ Papa Francesco | Wojtyla > Giovanni Paolo II | Pio IX > escluso | il citofono
 
-## social-e-chat | timeline | tecnologia | social | 1 | 22222 | wiki-facebook, wiki-whatsapp, wiki-instagram, wiki-telegram, wiki-tiktok, wiki-snapchat, wiki-x-social-network, wiki-linkedin, wiki-myspace, wiki-skype, wiki-reddit, wiki-pinterest, wiki-discord, wiki-twitch, wiki-bereal, wiki-messenger-meta, wiki-youtube
-Nomina un social o un'app per messaggi.
-= Vale una voce di questo elenco di servizi noti. Conta l'anno del primo lancio, anche con un altro nome.
+## social-e-chat | timeline | tecnologia | social | 1 | 22222 | wiki-facebook, wiki-whatsapp, wiki-instagram, wiki-telegram, wiki-tiktok, wiki-snapchat, wiki-x-social-network, wiki-linkedin, wiki-myspace, wiki-skype, wiki-reddit, wiki-pinterest, wiki-discord, wiki-twitch, wiki-bereal, wiki-messenger-meta, wiki-youtube, lancio-signal, lancio-viber, lancio-line, lancio-wechat, lancio-threads
+Quale di queste piattaforme è stata lanciata {per prima|per ultima}?
+= Confronta le quattro opzioni in base all’anno.
 % evento=viene lanciato; ambito=anno del primo lancio al pubblico
 2003 LinkedIn ~ linked in
 2003 Myspace ~ my space
@@ -425,13 +431,18 @@ Nomina un social o un'app per messaggi.
 2015 Discord
 2016 TikTok ~ tik tok
 2020 BeReal ~ be real
+2010 Viber
+2011 LINE
+2011 WeChat ~ Weixin, we chat
+2014 Signal
+2023 Threads
 x Netflix ~ Spotify, Google, Amazon, Gmail, Prime Video :: Non è un social né un'app per messaggi.
 * Twitter ha compiuto diciassette anni prima di farsi chiamare X.
 @ WhatsApp | insta > Instagram | Netflix > escluso | il termosifone
 
 ## citta-con-metro | timeline | citta | metropolitane | 2 | 22212 | wiki-metropolitana-in-italia
-Nomina una città italiana con la metropolitana.
-= Valgono le sette città con una metropolitana a dicembre 2026. Conta l'apertura del primo tratto.
+Quale città italiana ha inaugurato {per prima|per ultima} la metropolitana?
+= Confronta le quattro opzioni in base all’anno.
 % evento=apre la metropolitana; ambito=città italiane con metropolitana a dicembre 2026
 1955 Roma
 1964 Milano
@@ -445,8 +456,8 @@ x Palermo ~ Bari, Firenze, Bologna, Venezia, Cagliari, Padova, Bergamo, Salerno,
 @ Milano | Turin > sconosciuto | Firenze > escluso | un pesce
 
 ## giocattoli-famosi | timeline | oggetti | giocattoli | 1 | 22222 | wiki-monopoly, wiki-subbuteo, wiki-cluedo, wiki-lego, wiki-barbie, wiki-cicciobello, wiki-l-allegro-chirurgo, wiki-twister-gioco, wiki-sapientino, wiki-hot-wheels, wiki-risiko, wiki-uno-gioco-di-carte, wiki-big-jim, wiki-forza-quattro, wiki-playmobil, wiki-indovina-chi, wiki-trivial-pursuit, wiki-pictionary, wiki-game-boy, wiki-polly-pocket, wiki-i-coloni-di-catan, wiki-tamagotchi, wiki-furby, wiki-dixit, wiki-dobble
-Nomina un gioco in scatola o un giocattolo famoso.
-= Vale una voce di questo elenco di marchi noti. Conta l'anno di uscita del primo modello, in qualunque Paese.
+Quale di questi giochi è arrivato {per primo|per ultimo} sul mercato?
+= Confronta le quattro opzioni in base all’anno.
 % evento=arriva nel mondo; ambito=marchi noti, primo anno di produzione o pubblicazione
 1935 Monopoly ~ Monopoli, Monòpoli
 1947 Subbuteo
@@ -479,8 +490,8 @@ x PlayStation ~ Nintendo Switch, Xbox, Wii, Super Mario, Pokémon :: Qui servono
 @ Barbie | Monopoli > Monopoly | scacchi > escluso | la grondaia
 
 ## vincitori-sanremo | timeline | spettacolo | sanremo | 2 | 22212 | wiki-albo-sanremo
-Nomina un cantante o un gruppo che ha vinto il Festival di Sanremo.
-= Vale chi ha vinto la gara principale dal 1951 al 2026, anche in coppia. Conta la prima vittoria.
+Chi ha vinto {per primo|per ultimo} il Festival di Sanremo?
+= Conta solo la prima vittoria.
 % evento=vince Sanremo; ambito=gara principale dal 1951 al 2026, prima vittoria
 1951 Nilla Pizzi
 1953 Carla Boni
@@ -570,8 +581,8 @@ x Vasco Rossi ~ Vasco, Zucchero, Lucio Battisti, Battisti, Mina, Renato Zero, Lu
 @ Måneskin | Modugno > Domenico Modugno | Vasco Rossi > escluso | il frullatore
 
 ## anno-dei-pianeti | target | natura | pianeti | 2 | 22222 | nasa-pianeti
-Su quale pianeta un anno dura circa 700 giorni terrestri?
-= Scrivi il nome di uno degli otto pianeti del Sistema solare.
+Su quale pianeta un anno si avvicina di più a 700 giorni terrestri?
+= Scegli il valore più vicino fra le quattro opzioni.
 % bersaglio=700; metrica=un giro intorno al Sole; unità=giorni; scala=log; tolleranza=3
 88 Mercurio
 224.7 Venere
@@ -587,8 +598,8 @@ x Luna ~ Sole, Cerere, Titano, Europa :: Non è un pianeta.
 @ Marte | pianeta Terra > Terra | Plutone > escluso | Milano
 
 ## diametro-dei-pianeti | target | natura | pianeti | 2 | 22212 | nasa-pianeti
-Quale pianeta ha un diametro di circa 50.000 km?
-= Scrivi il nome di uno degli otto pianeti del Sistema solare.
+Quale pianeta ha il diametro più vicino a 50.000 km?
+= Scegli il valore più vicino fra le quattro opzioni.
 % bersaglio=50000; metrica=diametro equatoriale; unità=km; scala=log; tolleranza=2.5
 4879 Mercurio
 12104 Venere
@@ -604,8 +615,8 @@ x Luna ~ Sole, Cerere, Titano, Europa :: Non è un pianeta.
 @ Nettuno | Terra > Terra | Luna > escluso | la panchina
 
 ## peso-monete | target | storia | monete | 2 | 22222 | bce-monete
-Quale moneta in euro pesa circa 7 grammi?
-= Scrivi una delle otto monete in euro, da 1 centesimo a 2 euro.
+Quale moneta in euro pesa più o meno 7 grammi?
+= Scegli il valore più vicino fra le quattro opzioni.
 % bersaglio=7; metrica=peso; unità=grammi; scala=linear; tolleranza=5.5
 2.3 1 centesimo ~ un centesimo, 1 cent, 0,01
 3.06 2 centesimi ~ due centesimi, 2 cent
@@ -620,8 +631,8 @@ x 5 euro ~ 10 euro, 20 euro, 50 euro, 100 euro :: È una banconota: si chiedeva 
 @ 1 euro | due euro > 2 euro | 5 euro > escluso | il cane
 
 ## regioni-superficie | target | viaggi | regioni | 2 | 22112 | wiki-regioni-d-italia
-Quale regione italiana è grande circa 10.000 km²?
-= Scrivi una delle venti regioni italiane.
+Quale regione italiana ha una superficie più vicina a 10.000 km²?
+= Scegli il valore più vicino fra le quattro opzioni.
 % bersaglio=10000; metrica=superficie; unità=km²; scala=log; tolleranza=1.6
 10829 Abruzzo
 10072 Basilicata
@@ -649,8 +660,8 @@ x Salento ~ Maremma, Cilento, Brianza :: È una zona, non una delle venti region
 @ Molise | Friuli > Friuli-Venezia Giulia | Roma > escluso | la caffettiera
 
 ## regioni-abitanti | target | citta | regioni | 2 | 22112 | wiki-regioni-d-italia
-Quale regione italiana ha circa un milione e mezzo di abitanti?
-= Scrivi una delle venti regioni italiane.
+Quale regione si avvicina di più a un milione e mezzo di abitanti?
+= Scegli il valore più vicino fra le quattro opzioni. Dati del 2026.
 % bersaglio=1500000; metrica=popolazione; unità=abitanti; scala=log; tolleranza=2.2
 1269118 Abruzzo
 530004 Basilicata
@@ -678,8 +689,8 @@ x Salento ~ Maremma, Cilento, Brianza :: È una zona, non una delle venti region
 @ Liguria | Trentino > Trentino-Alto Adige | Napoli > escluso | il tamburo
 
 ## citta-abitanti | target | citta | popolazione-citta | 2 | 22212 | wiki-comuni-d-italia-per-popolazione
-Quale città italiana ha circa 300.000 abitanti?
-= Vale un comune italiano con almeno centomila abitanti.
+Quale di queste città italiane ha una popolazione più vicina a 300.000 abitanti?
+= Scegli il valore più vicino fra le quattro opzioni. Dati del 2026.
 % bersaglio=300000; metrica=popolazione del comune; unità=abitanti; scala=log; tolleranza=2
 2744528 Roma
 1363713 Milano
@@ -731,8 +742,8 @@ x Pisa ~ Lecce, Siena, Lucca, Matera, Aosta, Asti, Como, Varese, Cremona, Pavia,
 @ Bari | Reggio nell'Emilia > Reggio Emilia | Pisa > escluso | il pinguino
 
 ## isole-superficie | target | viaggi | isole | 2 | 22212 | wiki-isole-italiane-per-superficie
-Quale isola italiana è grande circa 50 km²?
-= Vale un'isola italiana di almeno un km².
+Quale isola italiana ha una superficie più vicina a 50 km²?
+= Scegli il valore più vicino fra le quattro opzioni.
 % bersaglio=50; metrica=superficie; unità=km²; scala=log; tolleranza=3
 25426.2 Sicilia
 23812.6 Sardegna
@@ -793,8 +804,8 @@ x Corsica ~ Malta, Minorca, Creta, Corfù :: Non è italiana.
 @ Ischia | isola d'Elba > Elba | Corsica > escluso | la valigia
 
 ## giocatori-in-campo | target | sport | squadra-in-campo | 1 | 22222 | wiki-calcio-sport, wiki-pallacanestro, wiki-pallavolo, wiki-rugby-a-15, wiki-pallanuoto, wiki-pallamano, wiki-hockey-su-ghiaccio, wiki-baseball, wiki-football-americano, wiki-cricket, wiki-calcio-a-5, wiki-beach-volley, wiki-hockey-su-prato, wiki-rugby-a-7, wiki-softball, wiki-lacrosse, wiki-curling, wiki-calcio-a-7, wiki-pallacanestro-3x3
-In quale sport ogni squadra mette in campo circa 7 giocatori?
-= Vale uno sport di squadra di questo elenco. Si contano i titolari in campo, portiere compreso.
+In quale sport il numero di titolari per squadra si avvicina di più a sette?
+= Scegli il valore più vicino fra le quattro opzioni.
 % bersaglio=7; metrica=giocatori in campo; unità=giocatori; scala=linear; tolleranza=8
 11 Calcio ~ football, pallone
 5 Pallacanestro ~ basket, basketball
@@ -820,8 +831,8 @@ x Tennis ~ Padel, Ping pong, Pugilato, Boxe, Golf, Nuoto, Scacchi, Atletica, Sci
 @ Pallavolo | basket > Pallacanestro | tennis > escluso | la carbonara
 
 ## corde-strumenti | target | spettacolo | strumenti | 2 | 22212 | wiki-violino, wiki-chitarra, wiki-basso-elettrico, wiki-ukulele, wiki-arpa, wiki-mandolino, wiki-contrabbasso, wiki-viola-strumento-musicale, wiki-banjo, wiki-balalaica, wiki-lira-strumento-musicale
-Quale strumento musicale ha circa 6 corde?
-= Vale uno strumento a corde di questo elenco. Si contano le corde del modello più comune.
+Quale strumento, nella sua versione più comune, ha un numero di corde più vicino a sei?
+= Scegli il valore più vicino fra le quattro opzioni.
 % bersaglio=6; metrica=numero di corde; unità=corde; scala=log; tolleranza=2.2
 4 Violino
 6 Chitarra ~ chitarra classica, chitarra elettrica, chitarra acustica
@@ -841,8 +852,8 @@ x Batteria ~ Tromba, Flauto, Sassofono, Tamburo, Fisarmonica, Organo :: Niente c
 @ Chitarra | ukulele > Ukulele | tromba > escluso | il traghetto
 
 ## ricorrenze-calendario | target | amici | calendario | 2 | 22222 | calcolo-calendario
-Quale festa a data fissa cade circa 100 giorni dopo Capodanno?
-= Vale una ricorrenza italiana a data fissa di questo elenco. Si conta il giorno dell'anno, senza anni bisestili.
+Quale ricorrenza si festeggia più vicino al centesimo giorno dopo Capodanno?
+= Scegli il valore più vicino fra le quattro opzioni. Considera un anno di 365 giorni.
 % bersaglio=101; metrica=posizione nel calendario; unità=giorno dell'anno; scala=linear; tolleranza=200
 1 Capodanno ~ primo gennaio, 1 gennaio
 6 Epifania ~ Befana, 6 gennaio
@@ -870,8 +881,8 @@ x Pasqua ~ Pasquetta, Carnevale, Festa della mamma, Martedì grasso :: Cambia da
 @ 25 aprile | la befana > Epifania | Pasqua > escluso | il cavatappi
 
 ## paesi-ue-abitanti | target | storia | unione-europea | 3 | 22112 | banca-mondiale-popolazione
-Quale Paese dell'Unione europea ha circa 10 milioni di abitanti?
-= Valgono i 27 Paesi membri a dicembre 2026. Popolazione stimata del 2025.
+Quale Paese dell'UE si avvicina di più a dieci milioni di abitanti?
+= Scegli il valore più vicino fra le quattro opzioni. Popolazione stimata del 2025.
 % bersaglio=10000000; metrica=popolazione nel 2025; unità=abitanti; scala=log; tolleranza=2.2
 83491249 Germania ~ Germania Ovest
 68720337 Francia
@@ -906,183 +917,183 @@ x Svizzera ~ Norvegia, Islanda, Turchia, Albania, Serbia, Ucraina, San Marino ::
 @ Svezia | Repubblica Ceca > Cechia | Svizzera > escluso | la doccia
 
 ## euro-in-tasca | estimate | storia | euro | 1 | 22222 | bce-euro
-In che anno abbiamo iniziato a pagare in Italia con monete e banconote in euro?
+Da quale anno possiamo pagare in contanti con gli euro in Italia?
 = Scrivi l'anno in cui sono arrivati i contanti.
 % valore=2002; unità=anno; scala=linear; tolleranza=25
 ! Dal 1999 l'euro esisteva solo sui conti. Monete e banconote sono arrivate il primo gennaio 2002.
 @ 2002 | nel 2002 > 2002 | 1999 > 1999 | boh
 
 ## muro-di-berlino | estimate | storia | muri | 2 | 22112 | wiki-muro-di-berlino
-In che anno è caduto il Muro di Berlino?
+In che anno è caduto il muro che divideva Berlino?
 = Scrivi un anno, per esempio 1990.
 % valore=1989; unità=anno; scala=linear; tolleranza=35
 ! La notte del 9 novembre 1989, dopo ventotto anni in piedi.
 @ 1989 | nel 1989 > 1989 | 1986 > 1986 | boh
 
 ## primo-iphone | estimate | tecnologia | telefoni | 1 | 22222 | wiki-iphone-prima-generazione
-In che anno è arrivato nei negozi il primo iPhone?
+In che anno è stato messo in vendita il primo iPhone negli Stati Uniti?
 = Scrivi un anno, per esempio 1990.
 % valore=2007; unità=anno; scala=linear; tolleranza=20
 ! In vendita dal 29 giugno 2007. La fotocamera era da 2 megapixel.
 @ 2007 | nel 2007 > 2007 | 2004 > 2004 | boh
 
 ## prima-telefonata-cellulare | estimate | tecnologia | telefoni | 2 | 22222 | wiki-telefono-cellulare
-In che anno è stata fatta la prima telefonata da un cellulare?
+A quando risale la prima chiamata pubblica da un cellulare portatile?
 = Scrivi un anno, per esempio 1990.
 % valore=1973; unità=anno; scala=linear; tolleranza=40
-! Il 3 aprile 1973, con un telefono che pesava circa due chili.
+! La chiamata risale al 3 aprile 1973.
 @ 1973 | nel 1973 > 1973 | 1970 > 1970 | boh
 
 ## uomo-sulla-luna | estimate | natura | luna | 1 | 22122 | wiki-apollo-11
-In che anno l'uomo è atterrato sulla Luna per la prima volta?
+In che anno due astronauti hanno camminato sulla Luna per la prima volta?
 = Scrivi un anno, per esempio 1990.
 % valore=1969; unità=anno; scala=linear; tolleranza=30
 ! Il 20 luglio 1969. In Italia, per la differenza di fuso, il primo passo fu il 21.
 @ 1969 | nel 1969 > 1969 | 1966 > 1966 | boh
 
 ## primo-vasetto-nutella | estimate | cibo | marchi-cibo | 2 | 22222 | wiki-nutella
-In che anno è uscito dalla fabbrica il primo vasetto di Nutella?
+In che anno è uscito il primo vasetto con il nome Nutella?
 = Scrivi un anno, per esempio 1990.
 % valore=1964; unità=anno; scala=linear; tolleranza=35
 ! Il 20 aprile 1964, ad Alba. L'anno dopo era già in Germania.
 @ 1964 | nel 1964 > 1964 | 1961 > 1961 | boh
 
 ## nascita-della-moka | estimate | casa | cucina-oggetti | 2 | 22222 | wiki-moka
-In che anno è nata la moka per il caffè?
+In che anno è nata la moka di Bialetti?
 = Scrivi un anno, per esempio 1990.
 % valore=1933; unità=anno; scala=linear; tolleranza=45
-! La inventò Alfonso Bialetti nel 1933. Prima, al mattino, si soffriva di più.
+! Alfonso Bialetti inventò la moka nel 1933.
 @ 1933 | nel 1933 > 1933 | 1930 > 1930 | boh
 
 ## nascita-coca-cola | estimate | cibo | marchi-cibo | 2 | 22122 | wiki-coca-cola
-In che anno è nata la Coca-Cola?
+In che anno è stata servita la prima Coca-Cola?
 = Scrivi un anno, per esempio 1990.
 % valore=1886; unità=anno; scala=linear; tolleranza=60
 ! Nel 1886, ad Atlanta: la inventò un farmacista.
 @ 1886 | nel 1886 > 1886 | 1883 > 1883 | boh
 
 ## nascita-della-vespa | estimate | citta | mezzi | 2 | 22222 | wiki-piaggio-vespa
-In che anno è stata brevettata la Vespa?
+In che anno è stata brevettata la prima Vespa della Piaggio?
 = Scrivi un anno, per esempio 1990.
 % valore=1946; unità=anno; scala=linear; tolleranza=35
 ! Il 23 aprile 1946. La progettò un ingegnere che lavorava sugli elicotteri.
 @ 1946 | nel 1946 > 1946 | 1943 > 1943 | boh
 
 ## fiat-500 | estimate | citta | mezzi | 2 | 22222 | wiki-fiat-nuova-500
-In che anno è uscita la Fiat 500, quella piccola e tonda?
+In che anno è uscita la Fiat Nuova 500, quella del dopoguerra?
 = Si intende la Nuova 500, non la Topolino né quella del 2007. Scrivi un anno.
 % valore=1957; unità=anno; scala=linear; tolleranza=35
 ! A luglio 1957. Era lunga meno di tre metri.
 @ 1957 | nel 1957 > 1957 | 1954 > 1954 | boh
 
 ## primo-sanremo | estimate | spettacolo | sanremo | 2 | 22222 | wiki-festival-di-sanremo
-In che anno si è tenuto il primo Festival di Sanremo?
+In che anno si è svolta la prima edizione del Festival di Sanremo?
 = Scrivi un anno, per esempio 1990.
 % valore=1951; unità=anno; scala=linear; tolleranza=35
 ! Nel 1951, nel salone delle feste del Casinò.
 @ 1951 | nel 1951 > 1951 | 1948 > 1948 | boh
 
 ## autostrada-del-sole | estimate | viaggi | strade | 2 | 22112 | wiki-autostrada-a1-italia
-In che anno è stata completata l'Autostrada del Sole, da Milano a Napoli?
+In che anno è stata completata l'autostrada che collega Milano e Napoli?
 = Scrivi un anno, per esempio 1990.
 % valore=1964; unità=anno; scala=linear; tolleranza=30
 ! Il 4 ottobre 1964, dopo soli otto anni di lavori.
 @ 1964 | nel 1964 > 1964 | 1961 > 1961 | boh
 
 ## naufragio-titanic | estimate | viaggi | navi | 2 | 22122 | wiki-rms-titanic
-In che anno è affondato il Titanic?
+In che anno è affondato il Titanic durante il viaggio inaugurale?
 = Scrivi un anno, per esempio 1990.
 % valore=1912; unità=anno; scala=linear; tolleranza=35
 ! Il 15 aprile 1912, al primo viaggio.
 @ 1912 | nel 1912 > 1912 | 1909 > 1909 | boh
 
 ## lunghezza-maratona | estimate | sport | corsa | 2 | 22222 | world-athletics-maratona, wiki-maratona-atletica-leggera
-Quanti metri è lunga una maratona?
+Dalla partenza al traguardo, quanti metri corri in una maratona ufficiale?
 = Scrivi il numero in metri. Se preferisci i chilometri, aggiungi km.
 % valore=42195; unità=metri; scala=log; tolleranza=0.8
 ! 42 chilometri e 195 metri. Sono quei 195 metri a fare male.
 @ 42195 | 42,195 km > 42195 | 42.195 > 42195 | tanto
 
 ## altezza-torre-eiffel | estimate | viaggi | altezze | 2 | 22112 | wiki-torre-eiffel
-Quanti metri è alta la Torre Eiffel, antenna compresa?
+Contando anche l'antenna, quanti metri è alta la Torre Eiffel?
 = Scrivi il numero in metri.
 % valore=330; unità=metri; scala=log; tolleranza=1.1
 ! 330 metri con l'antenna: come un palazzo di circa cento piani.
 @ 330 | 330 metri > 330 | 0,33 km > 330 | altissima
 
 ## ossa-del-corpo | estimate | natura | corpo | 2 | 22112 | wiki-scheletro-anatomia-umana
-Quante ossa ha un adulto?
+Quante ossa ha di solito lo scheletro di un adulto?
 = Scrivi un numero.
 % valore=206; unità=ossa; scala=log; tolleranza=1.4
 ! Sono 206. Alla nascita sono circa 270: crescendo, alcune si uniscono.
 @ 206 | duecento > formato | 200 ossa > 200 | nessuna
 
 ## tasti-pianoforte | estimate | spettacolo | tastiere | 2 | 22112 | wiki-pianoforte
-Quanti tasti ha di solito un pianoforte, bianchi e neri insieme?
+Quanti tasti ci sono in tutto su un pianoforte standard?
 = Scrivi un numero.
 % valore=88; unità=tasti; scala=log; tolleranza=1.2
 ! Di solito 88: 52 bianchi e 36 neri.
 @ 88 | 88 tasti > 88 | 90 > 90 | do re mi
 
 ## altezza-canestro | estimate | sport | misure-campo | 2 | 22222 | wiki-pallacanestro
-A quanti centimetri da terra sta il canestro da basket?
+A quanti centimetri dal pavimento è fissato il ferro di un canestro regolamentare?
 = Scrivi il numero in centimetri. Se preferisci i metri, aggiungi m.
 % valore=305; unità=cm; scala=linear; tolleranza=160
 ! 305 centimetri: tre metri e cinque. Saltare aiuta, essere alti di più.
 @ 305 | 3,05 m > 305 | 300 cm > 300 | lontano
 
 ## distanza-della-luna | estimate | natura | luna | 2 | 22112 | nasa-pianeti
-Quanti chilometri ci sono in media tra la Terra e la Luna?
+Quanti chilometri dovresti percorrere, in media, per raggiungere la Luna dalla Terra?
 = Scrivi il numero in chilometri.
 % valore=384000; unità=km; scala=log; tolleranza=2
 ! In media 384 mila: circa trenta Terre in fila.
 @ 384000 | 384 mila > 384000 | 384.000 km > 384000 | vicina
 
 ## caratteri-sms | estimate | tecnologia | messaggi | 2 | 22212 | wiki-sms
-Quanti caratteri entravano in un singolo SMS?
+Quanti caratteri semplici puoi inviare in un SMS standard con codifica GSM a 7 bit?
 = Scrivi un numero.
 % valore=160; unità=caratteri; scala=log; tolleranza=1.3
-! 160, spazi compresi. Per questo si scriveva «cmq» e «xké».
+! Un SMS singolo può contenere 160 caratteri dell’alfabeto base. Alcuni simboli occupano più spazio.
 @ 160 | 160 caratteri > 160 | 140 > 140 | pochi
 
 ## traforo-monte-bianco | estimate | viaggi | strade | 2 | 22112 | wiki-traforo-del-monte-bianco
-Quanti metri è lungo il traforo del Monte Bianco?
+Quanti metri percorri per attraversare l'intero traforo del Monte Bianco?
 = Scrivi il numero in metri. Se preferisci i chilometri, aggiungi km.
 % valore=11611; unità=metri; scala=log; tolleranza=1.5
 ! 11.611 metri: undici chilometri e mezzo sotto la montagna.
 @ 11611 | 11,6 km > 11600 | 11.611 > 11611 | buio
 
 ## cubo-di-rubik | estimate | oggetti | giocattoli | 2 | 22212 | wiki-cubo-di-rubik
-In che anno è stato inventato il cubo di Rubik?
+In quale anno Ernő Rubik ha inventato il cubo che porta il suo nome?
 = Scrivi un anno, per esempio 1990.
 % valore=1974; unità=anno; scala=linear; tolleranza=30
 ! Nel 1974, da un professore ungherese di architettura. I negozi lo scoprirono qualche anno dopo.
 @ 1974 | nel 1974 > 1974 | 1971 > 1971 | boh
 
 ## penna-a-sfera | estimate | oggetti | scrivere | 2 | 22212 | wiki-penna-a-sfera
-In che anno il signor Bíró ha brevettato la sua penna a sfera?
+In che anno László Bíró ha brevettato la sua versione della penna a sfera?
 = Scrivi un anno, per esempio 1990.
 % valore=1938; unità=anno; scala=linear; tolleranza=45
 ! Il 15 giugno 1938. Sì, la biro si chiama così per lui.
 @ 1938 | nel 1938 > 1938 | 1935 > 1935 | boh
 
-## banconota-da-500 | estimate | storia | denaro-conti | 1 | 22212 | calcolo-calendario
-Quante monete da 2 euro servono per arrivare a 500 euro?
-= Scrivi un numero. Niente calcolatrice.
-% valore=250; unità=monete; scala=log; tolleranza=1.2
-! 250. Ognuna pesa 8,5 grammi: in tutto più di due chili in tasca.
-@ 250 | 250 monete > 250 | 200 > 200 | tante
+## salvadanaio | estimate | storia | salvadanaio | 1 | 22221 | calcolo-gioco
+Metti da parte 2 euro al giorno per un anno di 365 giorni. Quanti euro ritrovi nel salvadanaio?
+= Scrivi il numero di euro.
+% valore=730; unità=euro; scala=log; tolleranza=1.5
+! 365 giorni per 2 euro fanno 730 euro.
+@ 730 | 730 euro > 730 | 731 > 731 | tanti
 
-## minuti-in-una-settimana | estimate | lavoro | tempo-conti | 2 | 22212 | calcolo-calendario
-Quanti minuti ci sono in una settimana?
-= Scrivi un numero. A occhio, senza calcolatrice.
-% valore=10080; unità=minuti; scala=log; tolleranza=1.6
-! 10.080: sessanta minuti per ventiquattro ore per sette giorni.
-@ 10080 | 10 mila > 10000 | 168 ore > 10080 | sette
+## social-tempo | estimate | tecnologia | social-tempo | 1 | 22221 | calcolo-gioco
+Passi 45 minuti al giorno sui social. In quattro settimane, quante ore sono in tutto?
+= Scrivi il numero di ore.
+% valore=21; unità=ore; scala=log; tolleranza=1.5
+! 45 minuti per 28 giorni fanno 1.260 minuti, cioè 21 ore.
+@ 21 | 21 ore > 21 | 22 > 22 | tanti
 
-## secondi-in-un-giorno | estimate | lavoro | tempo-conti | 2 | 22212 | calcolo-calendario
-Quanti secondi dura un giorno intero?
-= Scrivi un numero. A occhio, senza calcolatrice.
-% valore=86400; unità=secondi; scala=log; tolleranza=1.8
-! 86.400: sessanta per sessanta per ventiquattro.
-@ 86400 | 86 mila > 86000 | 90.000 > 90000 | tanti
+## playlist-brani | estimate | spettacolo | playlist-brani | 1 | 22221 | calcolo-gioco
+Una playlist dura 90 minuti e ogni canzone dura 3 minuti. Quanti brani ascolti senza pause?
+= Scrivi il numero di brani.
+% valore=30; unità=brani; scala=log; tolleranza=1.5
+! 90 minuti divisi per 3 fanno 30 brani.
+@ 30 | 30 brani > 30 | 31 > 31 | tanti

@@ -55,14 +55,14 @@ export function Ticket({ picked: { question: q, gesture }, turn: t, sources, dec
     <article className="ticket text-night" aria-live="polite">
       <header className="flex items-start justify-between gap-4">
         <div className="min-w-0">
-          {t.read && t.input && <p className="text-dim">Hai scritto «{t.input}», ho letto</p>}
-          <h2 className="font-display text-2xl leading-tight font-black break-words">{title}</h2>
+          {t.read && t.input && <p className="text-dim">Risposta associata a «{title}»</p>}
+          <h2 className="font-display text-2xl leading-tight font-black break-words">{t.read && t.input ? t.input : title}</h2>
         </div>
         <p className="shrink-0 text-right"><span className="block font-display text-4xl leading-none font-black tabular-nums">{t.points}</span><span className="text-dim">su {t.max}</span></p>
       </header>
-      {why && <p className="mt-2 text-lg leading-snug">{why}</p>}
+      {why && (!level || mine?.why) && <p className="mt-2 text-lg leading-snug">{why}</p>}
       {level && (
-        <p className="mt-3 flex items-center gap-3"><Level value={level} /><span><span className="block font-semibold">{BAND_NAMES[level]}</span><span className="text-dim">Popolarità stimata</span></span></p>
+        <p className="mt-3 flex items-center gap-3"><Level value={level} /><span><span className="block font-semibold">{BAND_NAMES[level]}</span><span className="text-dim">Stima del gioco · {level}/5</span></span></p>
       )}
       {q.type === 'timeline' && best && <YearLine q={q} mine={mine} best={best} />}
       {q.type === 'target' && (
@@ -84,7 +84,7 @@ export function Ticket({ picked: { question: q, gesture }, turn: t, sources, dec
       <hr className="perforation" />
       {others.length > 0 && (
         <>
-          <h3 className="font-bold">{t.points === t.max ? 'Potevi dire anche' : 'Funzionavano anche'}</h3>
+          <h3 className="font-bold">{q.choices ? 'Le altre opzioni' : 'Altre risposte possibili'}</h3>
           <ul className="mt-1 divide-y divide-night/15">
             {others.map((i) => (
               <li key={i.id} className="flex items-baseline justify-between gap-3 py-2">
@@ -100,13 +100,12 @@ export function Ticket({ picked: { question: q, gesture }, turn: t, sources, dec
         <summary className="min-h-11 py-2 font-semibold">{q.sources.length ? 'Fonte e regola' : 'Come si valuta'}</summary>
         <p>{q.rule}</p>
         {q.type === 'timeline' && <p className="mt-2">Conta: {q.scope}.</p>}
-        {q.type === 'survey' && <p className="mt-2">Le fasce sono una stima di chi ha scritto la domanda, non un sondaggio.</p>}
+        {q.type === 'survey' && <p className="mt-2">I punti dipendono da una stima degli autori. Per giocare con le risposte vere dei tuoi amici scegli «Stessa idea».</p>}
         <ul className="mt-2 space-y-2">
-          {q.sources.slice(0, 4).map((id) => sources.find((s) => s.id === id)).filter((s) => s !== undefined).map((s) => (
+          {q.sources.map((id) => sources.find((s) => s.id === id)).filter((s) => s !== undefined).map((s) => (
             <li key={s.id}><a className="font-semibold underline" href={s.url} target="_blank" rel="noreferrer">{s.publisher}</a>: {s.read}. Dato: {s.dataDate}; {HOW[s.how]} {day(s.checked)}.{s.license && ` ${s.license}.`}</li>
           ))}
         </ul>
-        {q.sources.length > 4 && <p className="mt-2">E altre {q.sources.length - 4} pagine, elencate nel mazzo.</p>}
         {sent ? <p role="status" className="mt-3 font-semibold text-night">Segnata. La trovi in Statistiche, da copiare e mandare.</p> : (
           <button type="button" className="mt-3 min-h-11 rounded-xl border-2 border-night px-4 font-semibold text-night" onClick={() => { addReport({ question: q.id, text: q.text, input: t.input, deck, at: Date.now() }); setSent(true); }}>Non sono d'accordo: segnala</button>
         )}

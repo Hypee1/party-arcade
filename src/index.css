@@ -111,3 +111,19 @@
 .sheet[open] { animation: sheet 0.36s cubic-bezier(0.32, 0.72, 0, 1); }
 @keyframes sheet { from { transform: translateY(100%); } }
 @media (prefers-reduced-motion: reduce) { .sheet[open] { animation: none; } }
+
+.hero-disc::before {
+  content: ''; position: absolute; inset: 0; z-index: -2; pointer-events: none;
+  background: repeating-radial-gradient(circle at 85% 47%, transparent 0 15px, #6531141a 16px 17px, transparent 18px 26px);
+  mask-image: linear-gradient(90deg, transparent 32%, #000);
+}
+.game-tile { box-shadow: inset 0 -4px 0 #201c2417; transition: transform .18s ease; }
+.tile-meta { font-size: .75rem; font-weight: 750; letter-spacing: .06em; padding-top: .35rem; }
+.choice-row { display:flex; text-align:left; align-items:center; gap: .85rem; padding:.7rem 1rem; border-radius:1rem;
+  font-size:1.12rem; font-weight:650; min-height:3.75rem; background:var(--color-coal); border:2px solid var(--color-ash); }
+.choice-row > span { display:grid; place-items:center; min-width:2rem; height:2rem; border-radius:.7rem; color:var(--color-ember); background:var(--color-hot); font-weight:800; }
+.choice-row:is(:active,:focus-visible) { border-color:var(--color-hot); }
+.notes { max-height: 36dvh; overflow-y:auto; justify-content:safe flex-end; overflow-wrap:anywhere; }
+@media (hover:hover) { .game-tile:hover { transform:translateY(-3px); } .choice-row:hover { border-color:var(--color-hot); } }
+@media (max-width:375px) { .tile-meta { display:none; } .game-tile { padding: .8rem; } }
+@media (prefers-reduced-motion:reduce) { .game-tile { transition:none; transform:none !important; } }

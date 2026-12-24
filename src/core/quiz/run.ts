@@ -68,6 +68,7 @@ export function step(r: Run, a: Action): Run {
       return close({ outcome: 'valid', input: a.input, points, ...(a.itemId !== undefined && { itemId: a.itemId }), ...(a.value !== undefined && { value: a.value }), ...(a.read && { read: a.read }) });
     }
     case 'vouch':
+      if (r.phase === 'ask' && leftMs(r, a.now) <= 0) return close({ outcome: 'timeout', input: '', points: 0 });
       return r.phase === 'ask' ? close({ outcome: 'neutral', input: a.input, points: Math.min(NEUTRAL_POINTS, maxPoints(roundOf(r).question, roundOf(r).gesture)) }, { competitive: false }) : r;
     case 'pass':
       return r.phase === 'ask' || r.phase === 'check' ? close({ outcome: 'pass', input: '', points: 0 }) : r;
@@ -75,6 +76,7 @@ export function step(r: Run, a: Action): Run {
       return r.phase === 'ask' && leftMs(r, a.now) <= 0 ? close({ outcome: 'timeout', input: '', points: 0 }) : r;
     // Mentre si aspetta un server il tempo è fermo, e dopo riparte da dov'era.
     case 'check':
+      if (r.phase === 'ask' && leftMs(r, a.now) <= 0) return close({ outcome: 'timeout', input: '', points: 0 });
       return r.phase === 'ask' ? { ...stop(r, a.now), phase: 'check' } : r;
     case 'checked':
       return r.phase === 'check' ? { ...r, phase: 'ask', startedAt: a.now } : r;

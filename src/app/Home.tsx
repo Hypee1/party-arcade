@@ -1,3 +1,4 @@
+import { Configura } from '../games/quiz/Configura';
 import { useState } from 'react';
 import { romeDay } from '../core/quiz/select';
 import { loadDaily, loadProfile, loadSession, saveProfile } from '../core/quiz/store';
@@ -18,15 +19,15 @@ const halfDone = (g: GameModule) => g.section === 'party' && storageFor(g.id).ge
 
 function Tile({ g, wide = false }: { g: GameModule; wide?: boolean }) {
   return (
-    <a href={`#${g.id}`} className={`flex flex-col rounded-3xl p-4 transition-transform active:scale-[0.97] ${wide ? 'col-span-2 min-h-40' : 'min-h-48'}`} style={{ background: g.theme.hot, color: g.theme.ember }}>
-      <Mascot id={g.id} className="h-16 self-start" />
-      <span className="mt-auto pt-3 font-display text-[clamp(1rem,4.6vw,1.3rem)] leading-tight font-black">{g.title}</span>
+    <a href={`#${g.id}`} className={`game-tile flex min-w-0 flex-col rounded-3xl p-4 ${wide ? 'col-span-2 min-h-36' : 'min-h-44'}`} style={{ background: g.theme.hot, color: g.theme.ember }}>
+      <div className="flex items-start justify-between"><Mascot id={g.id} className="h-14 w-14" />{g.section === 'quiz' && <span className="tile-meta">{g.id === 'mix' ? 'MIX' : g.id === 'riavvolgi' ? 'DATE' : g.id === 'a-un-soffio' ? 'NUMERI' : 'PAROLE'}</span>}</div>
+      <span className="mt-auto pt-3 break-words font-display text-[clamp(1rem,4.15vw,1.32rem)] leading-tight font-black">{g.title}</span>
       <span className="mt-1 leading-snug font-medium">{g.tagline}</span>
       {g.players && <span className="mt-2 font-bold">{g.players.min}-{g.players.max} persone{halfDone(g) && ', una a metà'}</span>}
     </a>
   );
 }
-const GRID = 'grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-4';
+const GRID = 'grid grid-cols-2 gap-3 md:grid-cols-4';
 
 function Hero() {
   const session = loadSession();
@@ -35,10 +36,11 @@ function Hero() {
   const [title, body, action, href] = session && game
     ? [game.title, 'Ti aspetta dove l\'hai lasciata, con lo stesso tempo.', `Riprendi · ${session.run.index + 1} di ${session.run.rounds.length}`, `#${game.id}/riprendi`]
     : today ? ['Sfida del giorno: fatta', `${today.score} punti su ${today.max}. Domani ce n'è un'altra, intanto il mix è libero.`, 'Gioca un mix', '#mix']
-    : ['Sfida del giorno', '7 round, circa 5 minuti. Le stesse domande per tutti.', 'Gioca ora', '#mix/oggi'];
+    : ['Sfida del giorno', 'Sette domande per tutti. Quanto riesci a fare su 700?', 'Inizia la sfida', '#mix/oggi'];
   return (
-    <section className="relative overflow-hidden rounded-3xl bg-[#ffd467] p-5 text-[#201c24] md:p-8">
-      <Vinyl mood={today && !session ? 'felice' : 'calmo'} spin color="#ff7753" className="absolute -top-4 -right-8 h-40 md:h-64" />
+    <section className="hero-disc relative isolate overflow-hidden rounded-3xl bg-[#ffd467] p-5 text-[#201c24] md:p-8">
+      <Vinyl mood={today && !session ? 'felice' : 'calmo'} spin color="#ff7753" className="absolute -z-10 -right-5 top-2 w-[39%] max-w-64 md:-top-3 md:right-5" />
+      <p className="mb-2 text-sm font-bold uppercase tracking-widest">{session ? 'Partita in pausa' : new Intl.DateTimeFormat('it-IT',{weekday:'long',day:'numeric', month:'long',timeZone:'Europe/Rome'}).format(new Date())}</p>
       <h2 className="max-w-[62%] font-display text-[clamp(1.4rem,6.8vw,2.4rem)] leading-tight font-black">{title}</h2>
       <p className="mt-2 max-w-[62%] text-lg leading-snug font-medium">{body}</p>
       <a href={href} className="mt-5 grid min-h-14 place-items-center rounded-2xl bg-[#201c24] px-5 text-lg font-bold text-[#fff4d8] transition-transform active:scale-[0.98] md:max-w-xs">{action}</a>
@@ -56,27 +58,29 @@ export function Home() {
   const party = GAMES.filter((g) => g.section === 'party' && (!n || (g.players!.min <= n && n <= g.players!.max)));
   return (
     <main className="mx-auto min-h-dvh w-full max-w-lg px-4 pt-[calc(1rem+var(--sat))] pb-[calc(2rem+var(--sab))] md:max-w-3xl xl:max-w-6xl">
-      <header className="flex items-center justify-between gap-3 px-1">
+      <header className="flex flex-wrap items-center justify-between gap-2 px-1">
         <h1 className="font-display text-[clamp(1.35rem,6.6vw,2rem)] leading-none font-black tracking-tight">Party Arcade</h1>
-        <a href="#statistiche" className="grid min-h-11 place-items-center rounded-2xl bg-coal px-4 font-semibold">{streak > 1 ? `${streak} giorni di fila` : 'Statistiche'}</a>
+        <div className="flex flex-wrap items-center gap-2 max-sm:text-sm">{import.meta.env.VITE_PRIVATE_SITE==='true' && <Configura />}
+        <a href="#statistiche" className="grid min-h-11 place-items-center rounded-2xl bg-coal px-3 font-semibold">{streak > 1 ? `${streak} giorni di fila` : 'Statistiche'}</a>
+        </div>
       </header>
       <div className="my-4 md:max-w-md">
-        <Segmented label="Come giochi" value={side} onChange={(v) => { setSide(v); store.set('lato', v); }} options={[{ value: 'solo', label: 'Da solo' }, { value: 'gruppo', label: 'Con gli amici' }]} />
+        <Segmented label="Come giochi" value={side} onChange={(v) => { setSide(v); store.set('lato', v); }} options={[{ value: 'solo', label: 'Quiz' }, { value: 'gruppo', label: 'In compagnia' }]} />
       </div>
 
       {side === 'solo' ? (
         <>
           <Hero />
           <div className="mt-7 mb-3 flex items-center justify-between gap-3 px-1">
-            <h2 className="font-display text-xl font-bold">Quiz</h2>
-            <button type="button" onClick={() => setFilters(true)} className="min-h-11 rounded-2xl bg-coal px-4 text-left font-semibold">{profileLabel(profile)}</button>
+            <h2 className="font-display text-lg font-bold">Scegli il gioco</h2>
+            <button type="button" onClick={() => setFilters(true)} className="min-h-11 rounded-2xl bg-coal px-3 text-left font-semibold">{profileLabel(profile) === 'Per tutti' ? 'Filtri' : profileLabel(profile)}</button>
           </div>
           <div className={GRID}>
             {GAMES.filter((g) => g.section === 'quiz').map((g) => <Tile key={g.id} g={g} wide={g.id === 'mix'} />)}
             <a href="#fuori-coro/intenditori" className="flex min-h-48 flex-col rounded-3xl bg-coal p-4 transition-transform active:scale-[0.97]">
               <Mascot id="intenditori" className="h-16 self-start" />
-              <span className="mt-auto pt-3 font-display text-[clamp(1rem,4.6vw,1.3rem)] leading-tight font-black">Da intenditori</span>
-              <span className="mt-1 leading-snug font-medium text-dust">Stati, film, campioni e pacchetti da appassionati.</span>
+              <span className="mt-auto pt-3 break-words font-display text-[clamp(1rem,4.15vw,1.32rem)] leading-tight font-black">Archivio</span>
+              <span className="mt-1 leading-snug font-medium text-dust">Le vecchie sfide a tema, solo se le scegli.</span>
             </a>
             {GAMES.filter((g) => g.section === 'tema').map((g) => <Tile key={g.id} g={g} />)}
           </div>
