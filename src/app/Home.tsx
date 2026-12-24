@@ -60,7 +60,7 @@ export function Home() {
     <main className="mx-auto min-h-dvh w-full max-w-lg px-4 pt-[calc(1rem+var(--sat))] pb-[calc(2rem+var(--sab))] md:max-w-3xl xl:max-w-6xl">
       <header className="flex flex-wrap items-center justify-between gap-2 px-1">
         <h1 className="font-display text-[clamp(1.35rem,6.6vw,2rem)] leading-none font-black tracking-tight">Party Arcade</h1>
-        <div className="flex flex-wrap items-center gap-2 max-sm:text-sm">{import.meta.env.VITE_PRIVATE_SITE==='true' && <Configura />}
+        <div className="flex flex-wrap items-center gap-2 max-sm:text-sm"><Configura />
         <a href="#statistiche" className="grid min-h-11 place-items-center rounded-2xl bg-coal px-3 font-semibold">{streak > 1 ? `${streak} giorni di fila` : 'Statistiche'}</a>
         </div>
       </header>

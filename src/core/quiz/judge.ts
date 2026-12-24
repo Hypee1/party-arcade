@@ -13,6 +13,7 @@ export const JUDGE_TIMEOUT = 6500;
 let paired: Judge | null = null;
 export const currentJudge = () => paired;
 export function disconnectJudge() { paired = null; }
+export function attachJudge(judge: Judge) { paired = judge; }
 
 /** Solo l'origine compilata dal proprietario, oppure il server locale. Nessun URL dai link sfida. */
 export function judgeURL(configured: string, origin: string): string | null {
@@ -84,7 +85,7 @@ const privateJudge: Judge = {
   }
 };
 let revision = 0;
-export async function refreshPrivateJudge() {
+export async function refreshPrivateJudge(): Promise<{ ready: boolean; model: string } | null> {
   const n = ++revision;
   try {
     const r = await fetch('/api/gemini',{cache:'no-store',redirect:'error',signal:AbortSignal.timeout(4500)});

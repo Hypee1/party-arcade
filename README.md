@@ -1,4 +1,4 @@
-# Party Arcade 0.9.0
+# Party Arcade 0.10.0
 
 Quiz italiani e giochi da fare passandosi il telefono. Il mazzo principale funziona senza Gemini. La versione privata richiede l’accesso all’account del proprietario. La versione statica si può installare anche da Safari.
 
@@ -6,7 +6,7 @@ Quiz italiani e giochi da fare passandosi il telefono. Il mazzo principale funzi
 
 Con Node 24, esegui `npm ci` e poi `npm run dev`. Per avviare i test usa `npm test`. La build di GitHub Pages si ottiene con `npm run build` e si trova in `dist/`. Per Android, `npm run apk` richiede anche l’SDK.
 
-Per la versione con server e per sapere dove impostare una chiave, leggi la [guida a Gemini](docs/avvio.md). Il sito statico non contiene chiavi e non necessita di un server per giocare.
+Gemini è facoltativo: chi vuole incolla la propria chiave dal pulsante **Gemini** in Home. Per i dettagli e per la versione con server leggi la [guida a Gemini](docs/avvio.md). Il sito statico non contiene chiavi e non necessita di un server per giocare.
 
 ## Cosa si gioca
 

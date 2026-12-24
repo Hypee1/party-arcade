@@ -2,6 +2,16 @@
 
 Il gioco riconosce le risposte sul dispositivo. Il server può aiutare a interpretare una risposta libera quando il mazzo non la riconosce. Se il servizio è spento, la rete manca o Google non risponde, la partita prosegue con le regole locali. Il servizio non assegna punti e non genera classifiche di popolarità.
 
+## Sul sito pubblico, senza server
+
+Su GitHub Pages non gira nessun server. L'arbitro funziona dentro l'app, con gli stessi controlli di `server/giudice.ts`, e parla con Google direttamente dal telefono.
+
+1. In Home tocca **Gemini**, crea una chiave in [Google AI Studio](https://aistudio.google.com/apikey) e incollala.
+2. L'app chiede a Google quali modelli può usare quella chiave e sceglie il Flash-Lite stabile più recente.
+3. Da lì in poi l'arbitro si accende da solo a ogni apertura. Se la chiave è stata revocata il pulsante mostra **Gemini !**. Senza rete si gioca con le regole locali.
+
+La chiave resta in chiaro nella memoria del browser di quel telefono. Non finisce nel codice, nel sito, nei link o nella cache dell'app, ma la può leggere chi usa quel telefono sbloccato e qualunque altra pagina pubblicata sotto `hypee1.github.io`. Usa una chiave dedicata, senza altri servizi collegati, e se Google lo permette limitala al sito `https://hypee1.github.io/*`. Il tetto è di 60 verifiche al giorno per telefono. Valgono le condizioni di Google riportate qui sotto.
+
 ## Versione privata ospitata
 
 Apri il sito con l’account proprietario. Per il gioco personale puoi cominciare subito, lasciando Gemini spento. Non occorre tenere acceso il PC.

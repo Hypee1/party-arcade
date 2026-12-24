@@ -1,3 +1,4 @@
+import { hasKey } from './core/quiz/chiave';
 import { Capacitor } from '@capacitor/core';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
@@ -33,6 +34,10 @@ if (isInstalled()) navigator.storage?.persist?.().catch(() => {});
 
 if (import.meta.env.VITE_PRIVATE_SITE === 'true' && currentId()) {
   void import('./core/quiz/judge').then(({refreshPrivateJudge}) => refreshPrivateJudge());
+}
+// Chi ha messo la sua chiave su questo telefono trova l'arbitro già acceso a ogni apertura. Senza chiave non si scarica nulla.
+if (import.meta.env.VITE_PRIVATE_SITE !== 'true' && hasKey()) {
+  void import('./core/quiz/telefono').then(({ wake }) => wake()).catch(() => {});
 }
 guardDoubleTaps(document);
 fitAboveKeyboard();

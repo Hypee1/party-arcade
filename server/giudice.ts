@@ -2,7 +2,7 @@ import { canReview, checkReply, JUDGE_TIMEOUT, type JudgeReply } from '../src/co
 import { normalize } from '../src/core/matcher/normalize.ts';
 import { readAnswer } from '../src/core/quiz/match.ts';
 import type { Deck } from '../src/core/quiz/types.ts';
-import { judgeAsk, type Call } from '../scripts/quiz/gemini.ts';
+import { judgeAsk, type Call } from '../src/core/quiz/gemini.ts';
 
 /** Verifica autenticata, con limiti per giocatore e per processo. */
 export interface Options {

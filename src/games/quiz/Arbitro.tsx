@@ -4,7 +4,9 @@ import { connectJudge, currentJudge, disconnectJudge, judgeURL } from '../../cor
 import config from '../../data/giudice.json';
 
 export function Arbitro() {
-  return import.meta.env.VITE_PRIVATE_SITE === 'true' ? <div className="mt-4"><Configura /></div> : <Pair />;
+  // Il codice di gioco serve solo se c'è un server di Party Arcade: configurato, oppure avviato su questo computer.
+  const server = import.meta.env.VITE_REVIEW_ORIGIN || config.origin || location.port === '8787';
+  return import.meta.env.VITE_PRIVATE_SITE !== 'true' && server ? <Pair /> : <div className="mt-4"><Configura wide /></div>;
 }
 function Pair() {
   const [active, setActive] = useState(() => !!currentJudge());
