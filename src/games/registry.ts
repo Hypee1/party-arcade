@@ -1,5 +1,8 @@
 import type { GameModule } from './types';
 
+/** Il fondo comune dei quiz: cambia solo l'accento. */
+const RADIO = { night: '#201c24', coal: '#2e2833', ash: '#463d4d', dust: '#c3b7c9', ember: '#201c24' };
+
 /** Unico posto dove vivono nomi, descrizioni e colori: per ribattezzare un gioco basta cambiare qui. */
 export const GAMES: GameModule[] = [
   {
@@ -45,26 +48,46 @@ export const GAMES: GameModule[] = [
     load: () => import('./tribunale/View'),
   },
   {
-    id: 'krillion', section: 'solo', title: 'Krillion', tagline: 'Più rara è la risposta, più scendi.',
-    modes: { dive: 'Immersione', 'dive-hard': 'Immersione difficile', survival: 'Sopravvivenza' },
-    theme: { night: '#061327', coal: '#0d2140', ash: '#17335d', dust: '#8fb0d6', hot: '#5df5d2', ember: '#033329' },
-    load: () => import('./krillion/View'),
+    id: 'tavolo', section: 'party', title: 'Il nostro tavolo', players: { min: 3, max: 12 },
+    tagline: 'Scrivete in segreto. Vince chi la pensa come gli altri.', modes: { classica: 'Classica' },
+    theme: { night: '#1c1a10', coal: '#2c2919', ash: '#464127', dust: '#c5bd98', hot: '#c9dc5a', ember: '#2a3000' },
+    load: () => import('./tavolo/View'),
   },
   {
-    id: 'jetish', section: 'solo', title: 'Jetish', tagline: 'Stima bene e prendi quota.', modes: { volo: 'Volo' },
-    theme: { night: '#123a63', coal: '#1b4c7d', ash: '#2a6199', dust: '#b5d4ef', hot: '#ffc84a', ember: '#3d2700' },
-    load: () => import('./jetish/View'),
+    id: 'mix', section: 'quiz', title: 'Mix della sera', tagline: 'Sette domande, ogni volta un gesto diverso.', modes: {},
+    theme: { ...RADIO, hot: '#ffd467' }, load: () => import('./quiz/View'),
   },
   {
-    id: 'wonderhop', section: 'solo', title: 'Wonderhop', tagline: 'Quattro modi di avere ragione.',
-    modes: { sky: 'Sky', abyss: 'Abyss', past: 'Past', future: 'Future' },
-    theme: { night: '#21143f', coal: '#321f5c', ash: '#4a3182', dust: '#c1acec', hot: '#ff8df0', ember: '#430a3b' },
-    load: () => import('./wonderhop/View'),
+    id: 'coro', section: 'quiz', title: 'Coro', tagline: 'Di\' la cosa che direbbero tutti.', modes: {},
+    theme: { ...RADIO, hot: '#ff7753' }, load: () => import('./quiz/View'),
   },
   {
-    id: 'gamedle', section: 'solo', title: 'Gamedle', tagline: 'Indovina il videogioco, poi un altro, poi un altro.',
-    modes: { classic: 'Classic', keywords: 'Keywords', emoji: 'Emoji' },
+    id: 'fuori-coro', section: 'quiz', title: 'Fuori coro', tagline: 'Trova una risposta buona a cui non pensa nessuno.', modes: {},
+    theme: { ...RADIO, hot: '#c2a6ff' }, load: () => import('./quiz/View'),
+  },
+  {
+    id: 'a-un-soffio', section: 'quiz', title: 'A un soffio', tagline: 'Un numero o un nome: vince chi ci va vicino.', modes: {},
+    theme: { ...RADIO, hot: '#b9f08f' }, load: () => import('./quiz/View'),
+  },
+  {
+    id: 'riavvolgi', section: 'quiz', title: 'Riavvolgi', tagline: 'Il più antico o il più recente che ti viene in mente.', modes: {},
+    theme: { ...RADIO, hot: '#f5a6bf' }, load: () => import('./quiz/View'),
+  },
+  {
+    id: 'gamedle', section: 'tema', title: 'Gioco Misterioso', tagline: 'Indovina il videogioco, un indizio alla volta.',
+    modes: { classic: 'Confronto', keywords: 'Indizi', emoji: 'Emoji' },
     theme: { night: '#101411', coal: '#1b221c', ash: '#2d382f', dust: '#a3b5a6', hot: '#a8f24b', ember: '#1c3300' },
     load: () => import('./gamedle/View'),
   },
+];
+
+/** Le rotte di prima portano ancora da qualche parte: chi aveva un preferito non trova una pagina vuota. */
+export const ALIASES: Record<string, { to: string; arg?: string }> = {
+  krillion: { to: 'fuori-coro', arg: 'intenditori' }, wonderhop: { to: 'coro', arg: 'vecchia-rotta' }, jetish: { to: 'a-un-soffio' },
+};
+/** Partite fatte con le regole di prima: restano, ma non si confrontano con quelle nuove. */
+export const RETIRED: { id: string; title: string; unit: string; modes: Record<string, string> }[] = [
+  { id: 'krillion', title: 'Immersione', unit: ' m', modes: { dive: 'Normale', 'dive-hard': 'Difficile', survival: 'Sopravvivenza' } },
+  { id: 'jetish', title: 'Volo', unit: ' m', modes: { volo: 'Volo' } },
+  { id: 'wonderhop', title: 'Salti', unit: '', modes: { sky: 'La più popolare', abyss: 'La più insolita', past: 'La più vecchia', future: 'La più recente' } },
 ];

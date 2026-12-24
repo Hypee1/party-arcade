@@ -56,7 +56,7 @@ export default function Gamedle({ title, storage, rng, onFinish, onExit }: GameP
   return (
     <Screen key={`${mode}-${state.answer}`} top={<BackBar onExit={onExit} />} footer={status !== 'playing' && <Button autoFocus onClick={() => setState(fresh(mode))}>Prossimo gioco</Button>}>
       <h1 className="font-display text-3xl font-black">{title}</h1>
-      <div className="mt-4"><Segmented label="Modalità" value={mode} onChange={change} options={[{ value: 'classic', label: 'Classic' }, { value: 'keywords', label: 'Keywords' }, { value: 'emoji', label: 'Emoji' }]} /></div>
+      <div className="mt-4"><Segmented label="Modalità" value={mode} onChange={change} options={[{ value: 'classic', label: 'Confronto' }, { value: 'keywords', label: 'Indizi' }, { value: 'emoji', label: 'Emoji' }]} /></div>
 
       {status === 'playing' ? (
         <>

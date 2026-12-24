@@ -32,21 +32,26 @@ export function PartySetup({ title, rules, min, max, canResume, onResume, onStar
     return r.length < min ? [...r, ...Array<string>(min - r.length).fill('')] : r;
   });
   const [error, setError] = useState<string | null>(null);
-  const start = () => {
+  const [asking, setAsking] = useState(false);
+  const start = (sure = false) => {
     const e = rosterError(players, min, max);
     setError(e);
-    if (!e) onStart(cleanNames(players));
+    if (e) return;
+    // Una partita a metà non si butta via senza dirlo.
+    if (canResume && !sure) setAsking(true);
+    else onStart(cleanNames(players));
   };
   return (
     <Screen
       top={<BackBar onExit={onExit} />}
-      footer={<>{error && <p role="alert" className="font-semibold text-hot">{error}</p>}<Button onClick={start}>Inizia</Button></>}
+      footer={<>{error && <p role="alert" className="font-semibold text-hot">{error}</p>}<Button onClick={() => start()}>Inizia</Button></>}
     >
       <h1 className="font-display text-3xl leading-tight font-black">{title}</h1>
       {canResume && <div className="mt-5"><Button tone="cream" onClick={onResume}>Riprendi la partita interrotta</Button></div>}
       <ul className="mt-4 space-y-2 text-dust">{rules.map((r) => <li key={r}>{r}</li>)}</ul>
       {children}
       <PlayerList players={players} min={min} max={max} onChange={(p) => { setPlayers(p); saveRoster(p); setError(null); }} />
+      {asking && <Dialog title="C'è una partita a metà" body="Se ne inizi un'altra, quella si perde." confirm="Inizia la nuova" cancel="Riprendi quella" onConfirm={() => start(true)} onCancel={() => { setAsking(false); onResume(); }} />}
     </Screen>
   );
 }

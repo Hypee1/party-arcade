@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { BackBar } from '../../core/party/party';
 import { PlayerList } from '../../core/party/roster';
-import { Button, Screen, Segmented, Toggle } from '../../core/ui/ui';
+import { Button, Dialog, Screen, Segmented, Toggle } from '../../core/ui/ui';
 import { CATEGORIES, MAX_PLAYERS, MIN_FOR_TWO_IMPOSTORS, MIN_PLAYERS, TEXT_UNIT, validate, type Pair, type Settings } from './logic';
 
 const UNITS = [
@@ -42,6 +42,7 @@ export function Setup({ title, settings, onChange, pool, custom, onCustom, canRe
   canResume: boolean; onResume: () => void; onStart: () => void; onExit: () => void;
 }) {
   const [error, setError] = useState<string | null>(null);
+  const [asking, setAsking] = useState(false);
   const set = (patch: Partial<Settings>) => { setError(null); onChange({ ...settings, ...patch }); };
   const { players, categories } = settings;
   const two = players.length >= MIN_FOR_TWO_IMPOSTORS;
@@ -51,7 +52,7 @@ export function Setup({ title, settings, onChange, pool, custom, onCustom, canRe
       top={<BackBar onExit={onExit} />}
       footer={<>
         {error && <p role="alert" className="font-semibold text-hot">{error}</p>}
-        <Button onClick={() => { const e = validate(settings, pool); if (e) setError(e); else onStart(); }}>Inizia</Button>
+        <Button onClick={() => { const e = validate(settings, pool); if (e) setError(e); else if (canResume) setAsking(true); else onStart(); }}>Inizia</Button>
       </>}
     >
       <h1 className="font-display text-3xl leading-tight font-black">{title}</h1>
@@ -108,6 +109,7 @@ export function Setup({ title, settings, onChange, pool, custom, onCustom, canRe
           if (!p.length) set({ categories: categories.filter((c) => c !== 'nostre') });
         }} />
       </details>
+      {asking && <Dialog title="C'è una partita a metà" body="Se ne inizi un'altra, quella si perde." confirm="Inizia la nuova" cancel="Riprendi quella" onConfirm={onStart} onCancel={() => { setAsking(false); onResume(); }} />}
     </Screen>
   );
 }

@@ -1,0 +1,86 @@
+// Dati giusti ma domande fiacche: meno di 8 voti su 10. Restano qui finché qualcuno non le riscrive meglio.
+
+## contante-euro | timeline | storia | unione-europea | 3 | 21112 | bce-euro
+Nomina un Paese dell'Unione europea che usa l'euro.
+= Valgono i 21 Paesi UE con l'euro a dicembre 2026. Conta l'anno in cui sono arrivate monete e banconote.
+% evento=paga in contanti con l'euro; ambito=Paesi UE con l'euro a dicembre 2026
+2002 Austria
+2002 Belgio
+2002 Finlandia
+2002 Francia
+2002 Germania ~ Germania Ovest
+2002 Grecia
+2002 Irlanda
+2002 Italia
+2002 Lussemburgo
+2002 Paesi Bassi ~ Olanda
+2002 Portogallo
+2002 Spagna
+2007 Slovenia
+2008 Cipro
+2008 Malta
+2009 Slovacchia
+2011 Estonia
+2014 Lettonia
+2015 Lituania
+2023 Croazia
+2026 Bulgaria
+x Svezia ~ Danimarca, Polonia, Ungheria, Cechia, Repubblica Ceca, Romania :: È nell'Unione, ma usa ancora la sua moneta.
+x Regno Unito ~ Svizzera, Inghilterra, Norvegia :: Non è nell'Unione europea.
+x Vaticano ~ San Marino, Monaco, Andorra, Montenegro, Kosovo :: Usa l'euro, ma non fa parte dell'Unione europea.
+* La Bulgaria ha salutato il lev il primo gennaio 2026.
+@ Spagna | Olanda > Paesi Bassi | Svezia > escluso | il martello
+
+## fiumi-lunghezza | target | natura | fiumi | 3 | 21112 | wiki-fiumi-d-italia
+Quale fiume italiano è lungo circa 250 km?
+= Vale uno dei fiumi principali d'Italia, lungo almeno 115 km.
+% bersaglio=250; metrica=lunghezza; unità=km; scala=log; tolleranza=1.2
+652 Po
+410 Adige
+405 Tevere
+313 Adda
+280 Oglio
+276 Tanaro
+248 Ticino
+241 Arno
+231 Piave
+212 Reno
+203 Sarca-Mincio ~ Mincio, Sarca
+175 Volturno
+174 Brenta
+172 Secchia
+170 Tagliamento
+160 Ombrone
+160 Chiese
+168 Dora Baltea
+158 Liri-Garigliano ~ Garigliano, Liri
+153 Bormida
+152 Aterno-Pescara ~ Pescara, Aterno
+152 Tirso
+149 Basento
+148 Panaro
+147 Tartaro-Canalbianco-Po di Levante ~ Tartaro
+144 Imera meridionale o Salso ~ Salso, Imera
+140 Agogna
+139 Sesia
+136 Isonzo
+136 Agri
+134 Ofanto
+131 Olona
+130 Lambro
+127 Flumendosa
+126 Savio
+126 Taro
+126 Serchio
+124 Serio
+123 Riu Mannu di Berchidda - Coghinas ~ Coghinas
+122 Sangro
+121 Metauro
+120 Bradano
+120 Trebbia
+118 Bacchiglione
+117 Scrivia
+116 Nera
+x Nilo ~ Danubio, Reno tedesco, Senna, Tamigi, Rodano :: Non è un fiume italiano.
+* Il Tevere e l'Adige sono lunghi quasi uguale: cinque chilometri di differenza.
+@ Arno | Mincio > Sarca-Mincio | Senna > escluso | la forchetta

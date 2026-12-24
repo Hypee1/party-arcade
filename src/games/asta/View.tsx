@@ -1,36 +1,40 @@
 import { useEffect, useMemo, useState, type FormEvent } from 'react';
 import { createMatcher } from '../../core/matcher/match';
 import { GameBar, Pass, PartySetup, SAVED_NOTE, Scoreboard, useSession } from '../../core/party/party';
-import { createLocalProvider } from '../../core/questions/local';
-import { PACKS, type Entity, type ResolvedPrompt } from '../../core/questions/types';
+import type { Entity, Prompt, ResolvedPrompt } from '../../core/questions/types';
+import { matches, packsOf, type Entities } from '../../core/quiz/legacy';
+import type { PackId } from '../../core/quiz/types';
 import { Face } from '../../core/ui/Face';
 import { Button, Screen, Toggle } from '../../core/ui/ui';
 import { TimeBar, useClock } from '../../core/ui/useClock';
-import { lowerFirst } from '../../core/trivia/TriviaRun';
 import type { GameProps } from '../types';
 import { inRace, maxBid, mustBid, reduce, safe, secondsFor, start, type Action, type State } from './logic';
 
-type Lot = { prompt: ResolvedPrompt; lexicon: Entity[] };
-const ALL = PACKS.map((p) => p.id);
+type Lot = { prompt: ResolvedPrompt; lexicon: Entity[]; packs: PackId[] };
+/** Le categorie che si propongono a chiunque. Il resto si accende a parte. */
+const COMMON: PackId[] = ['geografia', 'cinema', 'sport', 'cultura'];
+const lowerFirst = (t: string) => t[0]!.toLowerCase() + t.slice(1);
+
+async function loadLots(): Promise<Map<string, Lot>> {
+  const [e, p] = await Promise.all([import('../../data/entities.json'), import('../../data/prompts.json')]);
+  const entities = e.default as unknown as Entities;
+  // Gli elenchi aperti restano fuori: qui non c'è tempo per discutere se una risposta valeva.
+  return new Map((p.default as Prompt[]).filter((x) => !x.open).flatMap((x): [string, Lot][] => {
+    const answers = entities[x.kind].filter((i) => matches(i, x.where));
+    return answers.length >= 10 ? [[x.id, { prompt: { ...x, answers }, lexicon: entities[x.kind], packs: packsOf(x) }]] : [];
+  }));
+}
 
 export default function Asta({ title, storage, rng, onFinish, onExit }: GameProps) {
   const { state: s, save, canResume, resume } = useSession<State>(storage, safe);
-  const provider = useMemo(() => createLocalProvider(rng), [rng]);
   const [voice, setVoice] = useState(() => storage.get('voce', false));
+  const [fans, setFans] = useState(() => storage.get('appassionati', false));
   const [lots, setLots] = useState<Map<string, Lot> | null>(null);
-  useEffect(() => {
-    let on = true;
-    void provider.getPrompts({ packs: ALL, count: 1000, recentIds: [] }).then(async (all) => {
-      // Gli elenchi aperti restano fuori: qui non c'è tempo per discutere se una risposta valeva.
-      const list = await Promise.all(all.filter((p) => !p.open && p.answers.length >= 10).map(async (prompt) => [prompt.id, { prompt, lexicon: await provider.lexicon(prompt.kind) }] as const));
-      if (on) setLots(new Map(list));
-    });
-    return () => { on = false; };
-  }, [provider]);
+  useEffect(() => { let on = true; void loadLots().then((l) => { if (on) setLots(l); }); return () => { on = false; }; }, []);
   if (!lots) return null;
 
   const draw = () => {
-    const ids = [...lots.keys()];
+    const ids = [...lots].filter(([, l]) => fans || l.packs.every((k) => COMMON.includes(k))).map(([id]) => id);
     const used = storage.get<string[]>('used', []);
     const fresh = ids.filter((i) => !used.includes(i));
     const from = fresh.length ? fresh : ids;
@@ -41,7 +45,8 @@ export default function Asta({ title, storage, rng, onFinish, onExit }: GameProp
   if (!s) {
     return <PartySetup title={title} min={2} max={12} canResume={canResume} onResume={resume} onExit={onExit} onStart={(p) => save(start(p, draw(), voice))}
       rules={['Esce una categoria. Il telefono gira: ognuno rilancia su quante ne sa dire, oppure lascia.', 'Chi promette di più riprende il telefono e le scrive prima che scada il tempo.', 'Ce la fa: guadagna tanti punti quante ne ha promesse. Fallisce: li perde.']}>
-      <div className="mt-6"><Toggle label="Asta a voce" hint="Rilanciate urlando, col telefono al centro. Poi si segna chi ha vinto." checked={voice} onChange={(v) => { setVoice(v); storage.set('voce', v); }} /></div>
+      <div className="mt-6"><Toggle label="Asta a voce" hint="Rilanciate urlando, col telefono al centro. Poi si segna chi ha vinto." checked={voice} onChange={(v) => { setVoice(v); storage.set('voce', v); }} />
+        <Toggle label="Anche per appassionati" hint="Pokémon, anime, videogiochi, dischi, registi e giochi di lettere." checked={fans} onChange={(v) => { setFans(v); storage.set('appassionati', v); }} /></div>
     </PartySetup>;
   }
   const send = (a: Action) => save(reduce(s, a));

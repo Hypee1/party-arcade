@@ -1,6 +1,6 @@
-import type { Entity } from '../questions/types';
-import { editDistance } from './distance';
-import { digitsOf, normalize } from './normalize';
+import type { Entity } from '../questions/types.ts';
+import { editDistance } from './distance.ts';
+import { digitsOf, normalize } from './normalize.ts';
 
 export type MatchResult =
   | { status: 'exact' | 'fuzzy'; id: string }

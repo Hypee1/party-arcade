@@ -1,7 +1,7 @@
 {
   "name": "party-arcade",
   "private": true,
-  "version": "0.6.0",
+  "version": "0.7.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -9,7 +9,14 @@
     "preview": "vite preview",
     "test": "vitest run",
     "apk": "npm run build && cap sync android && cd android && ./gradlew assembleDebug",
-    "data": "node scripts/build-data.mjs"
+    "data": "node scripts/build-data.mjs && node scripts/quiz/costruisci.mjs",
+    "quiz:mazzo": "node scripts/quiz/costruisci.mjs",
+    "quiz:ripristina": "node scripts/quiz/costruisci.mjs --ripristina",
+    "quiz:audit": "node scripts/quiz/audit.mjs",
+    "quiz:simula": "node scripts/quiz/simula.mjs",
+    "quiz:prima": "node scripts/quiz/prima.mjs",
+    "quiz:genera": "node scripts/quiz/genera.mjs",
+    "quiz:revisiona": "node scripts/quiz/revisiona.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^8.7.2",

@@ -1,0 +1,1088 @@
+// Dati verificabili: linee del tempo, bersagli e stime. Come si scrivono è spiegato in docs/quiz.md
+//   $ id | indirizzo | editore | che cosa è stato letto | data del dato | pagina, ricerca o calcolo | licenza | scade il | trasformazione
+//   ## id | tipo | tema | famiglia | difficoltà | voti | fonti          % parametri
+//   valore Nome ~ altri modi di dirlo         x Nome ~ altri :: perché non vale        ! nota della rivelazione
+// Ogni numero viene dalla pagina indicata, controllata il 2026-12-24. Niente dati a memoria.
+
+$ wiki-giochi-olimpici-estivi | https://it.wikipedia.org/w/index.php?oldid=153384620 | Wikipedia in italiano, «Giochi olimpici estivi» | città ospitante di ogni edizione | 2026-11-15 | pagina | CC BY-SA 4.0 | - | per ogni città si usa la prima edizione ospitata
+$ wiki-giochi-olimpici-invernali | https://it.wikipedia.org/w/index.php?oldid=153916234 | Wikipedia in italiano, «Giochi olimpici invernali» | città ospitante di ogni edizione | 2026-12-21 | pagina | CC BY-SA 4.0 | - | per ogni città si usa la prima edizione ospitata
+$ wiki-campionato-mondiale-di-calcio | https://it.wikipedia.org/w/index.php?oldid=153877535 | Wikipedia in italiano, «Campionato mondiale di calcio» | Paese ospitante e vincitore di ogni edizione | 2026-12-18 | pagina | CC BY-SA 4.0 | - | per ogni Paese si usa la prima volta
+$ wiki-classici-disney | https://it.wikipedia.org/w/index.php?oldid=153893756 | Wikipedia in italiano, «Classici Disney» | anno di ogni lungometraggio | 2026-12-19 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-pixar-animation-studios | https://it.wikipedia.org/w/index.php?oldid=153906320 | Wikipedia in italiano, «Pixar Animation Studios» | anno di ogni lungometraggio | 2026-12-20 | pagina | CC BY-SA 4.0 | - | -
+$ ue-paesi | https://european-union.europa.eu/principles-countries-history/eu-countries_it | Unione europea | anno di adesione dei Paesi (i primi venti in elenco, confrontati con la BCE) | 2026 | pagina | - | 2028-01-01 | -
+$ bce-euro | https://www.ecb.europa.eu/euro/intro/html/index.it.html | Banca centrale europea | anno di adesione all'UE e di arrivo del contante in euro, Paese per Paese | 2026-01-01 | pagina | - | 2028-01-01 | per i sei fondatori si usa il 1958, anno di entrata in vigore indicato dal portale UE
+$ wiki-presidenti-della-repubblica-italiana | https://it.wikipedia.org/w/index.php?oldid=153194857 | Wikipedia in italiano, «Presidenti della Repubblica Italiana» | data di inizio del mandato | 2026-11-03 | pagina | CC BY-SA 4.0 | - | anno di inizio del primo mandato come presidente
+$ wiki-lista-dei-papi | https://it.wikipedia.org/w/index.php?oldid=153939069 | Wikipedia in italiano, «Lista dei papi» | data di inizio di ogni pontificato | 2026-12-22 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-facebook | https://it.wikipedia.org/w/index.php?oldid=153541148 | Wikipedia in italiano, «Facebook» | data di lancio | 2026-11-25 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-whatsapp | https://it.wikipedia.org/w/index.php?oldid=153737225 | Wikipedia in italiano, «WhatsApp» | data di lancio | 2026-12-08 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-instagram | https://it.wikipedia.org/w/index.php?oldid=153738574 | Wikipedia in italiano, «Instagram» | data di lancio | 2026-12-08 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-telegram | https://it.wikipedia.org/w/index.php?oldid=150708063 | Wikipedia in italiano, «Telegram» | data di lancio | 2026-05-15 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-tiktok | https://it.wikipedia.org/w/index.php?oldid=153799527 | Wikipedia in italiano, «TikTok» | data di lancio | 2026-12-12 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-snapchat | https://it.wikipedia.org/w/index.php?oldid=153701473 | Wikipedia in italiano, «Snapchat» | data di lancio | 2026-12-06 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-x-social-network | https://it.wikipedia.org/w/index.php?oldid=153928936 | Wikipedia in italiano, «X (social network)» | data di lancio | 2026-12-21 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-linkedin | https://it.wikipedia.org/w/index.php?oldid=153728649 | Wikipedia in italiano, «LinkedIn» | data di lancio | 2026-12-08 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-myspace | https://it.wikipedia.org/w/index.php?oldid=153722032 | Wikipedia in italiano, «Myspace» | data di lancio | 2026-12-07 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-skype | https://it.wikipedia.org/w/index.php?oldid=152798495 | Wikipedia in italiano, «Skype» | data di lancio | 2026-10-07 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-reddit | https://it.wikipedia.org/w/index.php?oldid=153944600 | Wikipedia in italiano, «Reddit» | data di lancio | 2026-12-22 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-pinterest | https://it.wikipedia.org/w/index.php?oldid=153770005 | Wikipedia in italiano, «Pinterest» | data di lancio | 2026-12-11 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-discord | https://it.wikipedia.org/w/index.php?oldid=153142475 | Wikipedia in italiano, «Discord» | data di lancio | 2026-10-30 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-twitch | https://it.wikipedia.org/w/index.php?oldid=153737182 | Wikipedia in italiano, «Twitch» | data di lancio | 2026-12-08 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-bereal | https://it.wikipedia.org/w/index.php?oldid=153756113 | Wikipedia in italiano, «BeReal» | data di lancio | 2026-12-10 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-messenger-meta | https://it.wikipedia.org/w/index.php?oldid=149052062 | Wikipedia in italiano, «Messenger (Meta)» | data di lancio | 2026-01-23 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-youtube | https://it.wikipedia.org/w/index.php?oldid=153493473 | Wikipedia in italiano, «YouTube» | data di lancio | 2026-11-22 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-metropolitana-in-italia | https://it.wikipedia.org/w/index.php?oldid=153261421 | Wikipedia in italiano, «Metropolitana in Italia» | anno di apertura del primo tratto, città per città | 2026-11-08 | pagina | CC BY-SA 4.0 | 2028-01-01 | -
+$ wiki-monopoly | https://it.wikipedia.org/w/index.php?oldid=153668228 | Wikipedia in italiano, «Monopoly» | anno di uscita o di invenzione | 2026-12-04 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-subbuteo | https://it.wikipedia.org/w/index.php?oldid=152229892 | Wikipedia in italiano, «Subbuteo» | anno di uscita o di invenzione | 2026-08-28 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-cluedo | https://it.wikipedia.org/w/index.php?oldid=153301019 | Wikipedia in italiano, «Cluedo» | anno di uscita o di invenzione | 2026-11-10 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-lego | https://it.wikipedia.org/w/index.php?oldid=152932997 | Wikipedia in italiano, «LEGO» | anno di uscita o di invenzione | 2026-10-16 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-barbie | https://it.wikipedia.org/w/index.php?oldid=152642833 | Wikipedia in italiano, «Barbie» | anno di uscita o di invenzione | 2026-09-27 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-cicciobello | https://it.wikipedia.org/w/index.php?oldid=153521754 | Wikipedia in italiano, «Cicciobello» | anno di uscita o di invenzione | 2026-11-24 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-l-allegro-chirurgo | https://it.wikipedia.org/w/index.php?oldid=152634110 | Wikipedia in italiano, «L'allegro chirurgo» | anno di uscita o di invenzione | 2026-09-27 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-twister-gioco | https://it.wikipedia.org/w/index.php?oldid=153765215 | Wikipedia in italiano, «Twister (gioco)» | anno di uscita o di invenzione | 2026-12-10 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-sapientino | https://it.wikipedia.org/w/index.php?oldid=152740390 | Wikipedia in italiano, «Sapientino» | anno di uscita o di invenzione | 2026-10-03 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-hot-wheels | https://it.wikipedia.org/w/index.php?oldid=151970664 | Wikipedia in italiano, «Hot Wheels» | anno di uscita o di invenzione | 2026-08-10 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-risiko | https://it.wikipedia.org/w/index.php?oldid=152211003 | Wikipedia in italiano, «RisiKo!» | anno di uscita o di invenzione | 2026-08-27 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-uno-gioco-di-carte | https://it.wikipedia.org/w/index.php?oldid=153046870 | Wikipedia in italiano, «UNO (gioco di carte)» | anno di uscita o di invenzione | 2026-10-24 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-big-jim | https://it.wikipedia.org/w/index.php?oldid=151907323 | Wikipedia in italiano, «Big Jim» | anno di uscita o di invenzione | 2026-08-04 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-forza-quattro | https://it.wikipedia.org/w/index.php?oldid=138112763 | Wikipedia in italiano, «Forza quattro» | anno di uscita o di invenzione | 2024-02-29 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-playmobil | https://it.wikipedia.org/w/index.php?oldid=153590097 | Wikipedia in italiano, «Playmobil» | anno di uscita o di invenzione | 2026-11-28 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-indovina-chi | https://it.wikipedia.org/w/index.php?oldid=152654114 | Wikipedia in italiano, «Indovina Chi?» | anno di uscita o di invenzione | 2026-09-28 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-trivial-pursuit | https://it.wikipedia.org/w/index.php?oldid=153553579 | Wikipedia in italiano, «Trivial Pursuit» | anno di uscita o di invenzione | 2026-11-26 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-pictionary | https://it.wikipedia.org/w/index.php?oldid=153893306 | Wikipedia in italiano, «Pictionary» | anno di uscita o di invenzione | 2026-12-19 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-game-boy | https://it.wikipedia.org/w/index.php?oldid=153287827 | Wikipedia in italiano, «Game Boy» | anno di uscita o di invenzione | 2026-11-09 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-polly-pocket | https://it.wikipedia.org/w/index.php?oldid=151811184 | Wikipedia in italiano, «Polly Pocket» | anno di uscita o di invenzione | 2026-07-28 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-i-coloni-di-catan | https://it.wikipedia.org/w/index.php?oldid=152070464 | Wikipedia in italiano, «I coloni di Catan» | anno di uscita o di invenzione | 2026-08-17 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-tamagotchi | https://it.wikipedia.org/w/index.php?oldid=153649668 | Wikipedia in italiano, «Tamagotchi» | anno di uscita o di invenzione | 2026-12-02 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-furby | https://it.wikipedia.org/w/index.php?oldid=152809433 | Wikipedia in italiano, «Furby» | anno di uscita o di invenzione | 2026-10-07 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-dixit | https://it.wikipedia.org/w/index.php?oldid=151934016 | Wikipedia in italiano, «Dixit» | anno di uscita o di invenzione | 2026-08-06 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-dobble | https://it.wikipedia.org/w/index.php?oldid=150980896 | Wikipedia in italiano, «Dobble» | anno di uscita o di invenzione | 2026-06-04 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-albo-sanremo | https://it.wikipedia.org/w/index.php?oldid=153849958 | Wikipedia in italiano, «Albo d'oro del Festival di Sanremo» | vincitori di ogni edizione | 2026-12-16 | pagina | CC BY-SA 4.0 | - | per ogni artista la prima vittoria, anche in coppia
+$ nasa-pianeti | https://nssdc.gsfc.nasa.gov/planetary/factsheet/ | NASA, NSSDC | diametro, periodo orbitale e distanza dal Sole di ogni pianeta | 2025 | pagina | Pubblico dominio | - | -
+$ bce-monete | https://www.ecb.europa.eu/euro/coins/common/html/index.en.html | Banca centrale europea | peso di ogni moneta in euro | 2026 | pagina | - | - | -
+$ wiki-regioni-d-italia | https://it.wikipedia.org/w/index.php?oldid=153921576 | Wikipedia in italiano, «Regioni d'Italia» | superficie e popolazione di ogni regione | 2026-12-21 | pagina | CC BY-SA 4.0 | 2028-01-01 | -
+$ wiki-comuni-d-italia-per-popolazione | https://it.wikipedia.org/w/index.php?oldid=153308924 | Wikipedia in italiano, «Comuni d'Italia per popolazione» | abitanti dei comuni sopra i centomila | 2026-11-10 | pagina | CC BY-SA 4.0 | 2028-01-01 | -
+$ wiki-isole-italiane-per-superficie | https://it.wikipedia.org/w/index.php?oldid=153636902 | Wikipedia in italiano, «Isole italiane per superficie» | superficie di ogni isola | 2026-12-01 | pagina | CC BY-SA 4.0 | - | solo isole di mare con più di 2 km², tolti i territori di laguna e di foce
+$ wiki-fiumi-d-italia | https://it.wikipedia.org/w/index.php?oldid=153725990 | Wikipedia in italiano, «Fiumi d'Italia» | lunghezza dei fiumi principali | 2026-12-07 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-calcio-sport | https://it.wikipedia.org/w/index.php?oldid=153807601 | Wikipedia in italiano, «Calcio (sport)» | giocatori in campo per squadra | 2026-12-13 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-pallacanestro | https://it.wikipedia.org/w/index.php?oldid=153674841 | Wikipedia in italiano, «Pallacanestro» | giocatori in campo per squadra | 2026-12-04 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-pallavolo | https://it.wikipedia.org/w/index.php?oldid=153956063 | Wikipedia in italiano, «Pallavolo» | giocatori in campo per squadra | 2026-12-23 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-rugby-a-15 | https://it.wikipedia.org/w/index.php?oldid=149309845 | Wikipedia in italiano, «Rugby a 15» | giocatori in campo per squadra | 2026-02-09 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-pallanuoto | https://it.wikipedia.org/w/index.php?oldid=153634575 | Wikipedia in italiano, «Pallanuoto» | giocatori in campo per squadra | 2026-12-01 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-pallamano | https://it.wikipedia.org/w/index.php?oldid=153306933 | Wikipedia in italiano, «Pallamano» | giocatori in campo per squadra | 2026-11-10 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-hockey-su-ghiaccio | https://it.wikipedia.org/w/index.php?oldid=153917237 | Wikipedia in italiano, «Hockey su ghiaccio» | giocatori in campo per squadra | 2026-12-21 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-baseball | https://it.wikipedia.org/w/index.php?oldid=152987569 | Wikipedia in italiano, «Baseball» | giocatori in campo per squadra | 2026-10-20 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-football-americano | https://it.wikipedia.org/w/index.php?oldid=153189263 | Wikipedia in italiano, «Football americano» | giocatori in campo per squadra | 2026-11-03 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-cricket | https://it.wikipedia.org/w/index.php?oldid=153459770 | Wikipedia in italiano, «Cricket» | giocatori in campo per squadra | 2026-11-20 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-calcio-a-5 | https://it.wikipedia.org/w/index.php?oldid=153754878 | Wikipedia in italiano, «Calcio a 5» | giocatori in campo per squadra | 2026-12-09 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-beach-volley | https://it.wikipedia.org/w/index.php?oldid=150815101 | Wikipedia in italiano, «Beach volley» | giocatori in campo per squadra | 2026-05-23 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-hockey-su-prato | https://it.wikipedia.org/w/index.php?oldid=153883586 | Wikipedia in italiano, «Hockey su prato» | giocatori in campo per squadra | 2026-12-18 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-rugby-a-7 | https://it.wikipedia.org/w/index.php?oldid=143576258 | Wikipedia in italiano, «Rugby a 7» | giocatori in campo per squadra | 2025-02-13 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-softball | https://it.wikipedia.org/w/index.php?oldid=153905543 | Wikipedia in italiano, «Softball» | giocatori in campo per squadra | 2026-12-20 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-lacrosse | https://it.wikipedia.org/w/index.php?oldid=148635931 | Wikipedia in italiano, «Lacrosse» | giocatori in campo per squadra | 2025-12-25 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-curling | https://it.wikipedia.org/w/index.php?oldid=153670982 | Wikipedia in italiano, «Curling» | giocatori in campo per squadra | 2026-12-04 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-calcio-a-7 | https://it.wikipedia.org/w/index.php?oldid=152671638 | Wikipedia in italiano, «Calcio a 7» | giocatori in campo per squadra | 2026-09-29 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-pallacanestro-3x3 | https://it.wikipedia.org/w/index.php?oldid=149701568 | Wikipedia in italiano, «Pallacanestro 3x3» | giocatori in campo per squadra | 2026-03-06 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-violino | https://it.wikipedia.org/w/index.php?oldid=153312986 | Wikipedia in italiano, «Violino» | numero di corde del modello più comune | 2026-11-11 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-chitarra | https://it.wikipedia.org/w/index.php?oldid=152017139 | Wikipedia in italiano, «Chitarra» | numero di corde del modello più comune | 2026-08-13 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-basso-elettrico | https://it.wikipedia.org/w/index.php?oldid=153286781 | Wikipedia in italiano, «Basso elettrico» | numero di corde del modello più comune | 2026-11-09 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-ukulele | https://it.wikipedia.org/w/index.php?oldid=150850468 | Wikipedia in italiano, «Ukulele» | numero di corde del modello più comune | 2026-05-26 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-arpa | https://it.wikipedia.org/w/index.php?oldid=153488478 | Wikipedia in italiano, «Arpa» | numero di corde del modello più comune | 2026-11-22 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-mandolino | https://it.wikipedia.org/w/index.php?oldid=153040348 | Wikipedia in italiano, «Mandolino» | numero di corde del modello più comune | 2026-10-24 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-contrabbasso | https://it.wikipedia.org/w/index.php?oldid=151547881 | Wikipedia in italiano, «Contrabbasso» | numero di corde del modello più comune | 2026-07-11 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-viola-strumento-musicale | https://it.wikipedia.org/w/index.php?oldid=152807589 | Wikipedia in italiano, «Viola (strumento musicale)» | numero di corde del modello più comune | 2026-10-07 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-banjo | https://it.wikipedia.org/w/index.php?oldid=152384671 | Wikipedia in italiano, «Banjo» | numero di corde del modello più comune | 2026-09-08 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-balalaica | https://it.wikipedia.org/w/index.php?oldid=151862691 | Wikipedia in italiano, «Balalaica» | numero di corde del modello più comune | 2026-08-01 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-lira-strumento-musicale | https://it.wikipedia.org/w/index.php?oldid=151270646 | Wikipedia in italiano, «Lira (strumento musicale)» | numero di corde del modello più comune | 2026-06-24 | pagina | CC BY-SA 4.0 | - | -
+$ calcolo-calendario | https://github.com/Hypee1/party-arcade | Party Arcade | posizione nel calendario di ricorrenze a data fissa | anno di 365 giorni | calcolo | - | - | giorno progressivo dell'anno in un anno non bisestile
+$ banca-mondiale-popolazione | https://raw.githubusercontent.com/datasets/population/main/data/population.csv | Banca Mondiale, World Development Indicators | popolazione totale (SP.POP.TOTL) | 2025 | pagina | CC BY 4.0 | 2028-01-01 | -
+$ wiki-muro-di-berlino | https://it.wikipedia.org/w/index.php?oldid=153625909 | Wikipedia in italiano, «Muro di Berlino» | data della caduta | 2026-12-01 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-iphone-prima-generazione | https://it.wikipedia.org/w/index.php?oldid=153458669 | Wikipedia in italiano, «IPhone (prima generazione)» | data di messa in vendita | 2026-11-20 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-telefono-cellulare | https://it.wikipedia.org/w/index.php?oldid=153940363 | Wikipedia in italiano, «Telefono cellulare» | data della prima chiamata | 2026-12-22 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-apollo-11 | https://it.wikipedia.org/w/index.php?oldid=151797130 | Wikipedia in italiano, «Apollo 11» | data dell'allunaggio | 2026-07-27 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-nutella | https://it.wikipedia.org/w/index.php?oldid=153707319 | Wikipedia in italiano, «Nutella» | data del primo vasetto | 2026-12-06 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-moka | https://it.wikipedia.org/w/index.php?oldid=152737493 | Wikipedia in italiano, «Moka» | anno di inizio produzione | 2026-10-03 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-coca-cola | https://it.wikipedia.org/w/index.php?oldid=153869517 | Wikipedia in italiano, «Coca-Cola» | anno di creazione | 2026-12-17 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-piaggio-vespa | https://it.wikipedia.org/w/index.php?oldid=153562205 | Wikipedia in italiano, «Piaggio Vespa» | data del brevetto | 2026-11-27 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-fiat-nuova-500 | https://it.wikipedia.org/w/index.php?oldid=153874424 | Wikipedia in italiano, «Fiat Nuova 500» | inizio della produzione | 2026-12-18 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-festival-di-sanremo | https://it.wikipedia.org/w/index.php?oldid=153927233 | Wikipedia in italiano, «Festival di Sanremo» | anno della prima edizione | 2026-12-21 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-autostrada-a1-italia | https://it.wikipedia.org/w/index.php?oldid=153866997 | Wikipedia in italiano, «Autostrada A1 (Italia)» | data di completamento | 2026-12-17 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-rms-titanic | https://it.wikipedia.org/w/index.php?oldid=153925492 | Wikipedia in italiano, «RMS Titanic» | data del naufragio | 2026-12-21 | pagina | CC BY-SA 4.0 | - | -
+$ world-athletics-maratona | https://worldathletics.org/disciplines/middle-long-distance/marathon | World Athletics | distanza della maratona | 2026 | ricerca | - | - | -
+$ wiki-maratona-atletica-leggera | https://it.wikipedia.org/w/index.php?oldid=153867573 | Wikipedia in italiano, «Maratona (atletica leggera)» | distanza della gara | 2026-12-17 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-torre-eiffel | https://it.wikipedia.org/w/index.php?oldid=153836202 | Wikipedia in italiano, «Torre Eiffel» | altezza con l'antenna | 2026-12-15 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-scheletro-anatomia-umana | https://it.wikipedia.org/w/index.php?oldid=153280116 | Wikipedia in italiano, «Scheletro (anatomia umana)» | numero di ossa di un adulto | 2026-11-09 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-pianoforte | https://it.wikipedia.org/w/index.php?oldid=153884476 | Wikipedia in italiano, «Pianoforte» | numero di tasti | 2026-12-18 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-sms | https://it.wikipedia.org/w/index.php?oldid=153773905 | Wikipedia in italiano, «SMS» | lunghezza massima di un messaggio | 2026-12-11 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-traforo-del-monte-bianco | https://it.wikipedia.org/w/index.php?oldid=153737878 | Wikipedia in italiano, «Traforo del Monte Bianco» | lunghezza della galleria | 2026-12-08 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-cubo-di-rubik | https://it.wikipedia.org/w/index.php?oldid=153292989 | Wikipedia in italiano, «Cubo di Rubik» | anno dell'invenzione | 2026-11-10 | pagina | CC BY-SA 4.0 | - | -
+$ wiki-penna-a-sfera | https://it.wikipedia.org/w/index.php?oldid=152472906 | Wikipedia in italiano, «Penna a sfera» | data del brevetto di Bíró | 2026-09-15 | pagina | CC BY-SA 4.0 | - | -
+
+## olimpiadi-estive | timeline | sport | olimpiadi | 2 | 22222 | wiki-giochi-olimpici-estivi
+Nomina una città che ha ospitato le Olimpiadi estive moderne.
+= Vale ogni città ospitante principale dal 1896 al 2024. Conta la prima edizione ospitata.
+% evento=ospita le Olimpiadi; ambito=Olimpiadi estive dal 1896 al 2024, prima volta
+1896 Atene ~ Athens
+1900 Parigi ~ Paris
+1904 Saint Louis ~ St. Louis, St Louis
+1908 Londra ~ London
+1912 Stoccolma ~ Stockholm
+1920 Anversa ~ Antwerpen, Antwerp
+1928 Amsterdam
+1932 Los Angeles ~ LA, L.A.
+1936 Berlino
+1952 Helsinki
+1956 Melbourne
+1960 Roma
+1964 Tokyo
+1968 Città del Messico ~ Mexico City
+1972 Monaco di Baviera ~ Monaco, München
+1976 Montréal ~ Montreal
+1980 Mosca ~ Moscow
+1988 Seul ~ Seoul
+1992 Barcellona ~ Barcelona
+1996 Atlanta
+2000 Sydney
+2008 Pechino ~ Beijing
+2016 Rio de Janeiro ~ Rio
+x Torino ~ Cortina, Milano, Innsbruck, Vancouver, Sarajevo, Calgary, Lillehammer, Nagano :: Quelle erano Olimpiadi invernali.
+x Brisbane :: Le ospiterà nel 2032: per ora non conta.
+x Istanbul ~ Madrid, Buenos Aires :: Si è candidata, ma non le ha mai ospitate.
+* Atene 1896 e Atene 2004: centootto anni per tornare a casa.
+@ Roma | Monaco > Monaco di Baviera | Torino > escluso | bicicletta
+
+## olimpiadi-invernali | timeline | sport | olimpiadi | 3 | 21212 | wiki-giochi-olimpici-invernali
+Nomina una città che ha ospitato le Olimpiadi invernali.
+= Vale ogni città ospitante dal 1924 al 2026. Conta la prima edizione ospitata.
+% evento=ospita le Olimpiadi invernali; ambito=Olimpiadi invernali dal 1924 al 2026, prima volta
+1924 Chamonix-Mont-Blanc ~ Chamonix
+1928 Sankt Moritz ~ St. Moritz, Saint Moritz, San Moritz
+1932 Lake Placid
+1936 Garmisch-Partenkirchen ~ Garmisch
+1952 Oslo
+1956 Cortina d'Ampezzo ~ Cortina
+1960 Squaw Valley ~ Palisades Tahoe
+1964 Innsbruck
+1968 Grenoble
+1972 Sapporo
+1984 Sarajevo
+1988 Calgary
+1992 Albertville
+1994 Lillehammer
+1998 Nagano
+2002 Salt Lake City
+2006 Torino ~ Turin
+2010 Vancouver
+2014 Soči ~ Sochi, Soci
+2018 Pyeongchang ~ Pyongchang
+2022 Pechino ~ Beijing
+2026 Milano ~ Milano Cortina, Milan
+x Roma ~ Parigi, Londra, Atene, Barcellona, Tokyo :: Quelle erano Olimpiadi estive.
+* Cortina le ha ospitate nel 1956 e di nuovo nel 2026, settant'anni dopo.
+@ Torino | Cortina > Cortina d'Ampezzo | Roma > escluso | pallone
+
+## mondiali-ospiti | timeline | sport | mondiali | 2 | 22212 | wiki-campionato-mondiale-di-calcio
+Nomina un Paese che ha ospitato i Mondiali maschili di calcio.
+= Vale ogni Paese ospitante dal 1930 al 2026. Conta la prima volta.
+% evento=ospita i Mondiali; ambito=Mondiali maschili dal 1930 al 2026, prima volta
+1930 Uruguay
+1934 Italia
+1938 Francia
+1950 Brasile
+1954 Svizzera
+1958 Svezia
+1962 Cile
+1966 Inghilterra ~ Regno Unito, Gran Bretagna
+1970 Messico
+1974 Germania ~ Germania Ovest
+1978 Argentina
+1982 Spagna
+1994 Stati Uniti ~ USA, America, Stati Uniti d'America
+2002 Giappone
+2002 Corea del Sud ~ Corea
+2010 Sudafrica ~ Sud Africa
+2018 Russia
+2022 Qatar
+2026 Canada
+x Marocco ~ Portogallo, Arabia Saudita :: Li ospiterà in futuro: per ora non conta.
+x Paesi Bassi ~ Olanda, Belgio, Cina, Turchia, Grecia :: Non li ha mai ospitati.
+* L'Italia ha vinto sia il primo Mondiale giocato in casa, nel 1934, sia il primo in Francia, nel 1938.
+@ Brasile | USA > Stati Uniti | Olanda > escluso | la barca
+
+## mondiali-vincitori | timeline | sport | mondiali | 1 | 22212 | wiki-campionato-mondiale-di-calcio
+Nomina una nazionale che ha vinto i Mondiali maschili di calcio.
+= Valgono le nazionali campioni dal 1930 al 2026. Conta la prima vittoria.
+% evento=vince il primo Mondiale; ambito=Mondiali maschili dal 1930 al 2026, prima vittoria
+1930 Uruguay
+1934 Italia
+1954 Germania ~ Germania Ovest
+1958 Brasile
+1966 Inghilterra ~ Regno Unito, Gran Bretagna
+1978 Argentina
+1998 Francia
+2010 Spagna
+x Paesi Bassi ~ Olanda :: Tre finali giocate, tre finali perse.
+x Portogallo ~ Croazia, Belgio, Ungheria, Svezia, Messico, Giappone, Marocco :: Non ne ha ancora vinto uno.
+* In quasi un secolo di Mondiali hanno vinto soltanto otto nazionali.
+@ Italia | Germania Ovest > Germania | Olanda > escluso | il tennis
+
+## classici-disney | timeline | spettacolo | film-animazione | 1 | 22222 | wiki-classici-disney
+Nomina un lungometraggio animato Disney.
+= Valgono i Classici Disney, dal 1937 al 2025. I film Pixar e quelli con attori no.
+% evento=arriva al cinema; ambito=Classici Disney, anno della prima uscita
+1937 Biancaneve e i sette nani ~ Biancaneve
+1940 Pinocchio
+1940 Fantasia
+1941 Dumbo - L'elefante volante ~ Dumbo
+1942 Bambi
+1944 I tre caballeros
+1950 Cenerentola
+1951 Alice nel Paese delle Meraviglie ~ Alice
+1953 Le avventure di Peter Pan ~ Peter Pan
+1955 Lilli e il vagabondo
+1959 La bella addormentata nel bosco ~ La bella addormentata
+1961 La carica dei cento e uno ~ La carica dei 101, 101, Dalmata
+1963 La spada nella roccia
+1967 Il libro della giungla
+1970 Gli Aristogatti
+1973 Robin Hood
+1977 Le avventure di Winnie the Pooh ~ Winnie the Pooh
+1977 Le avventure di Bianca e Bernie ~ Bianca e Bernie
+1981 Red e Toby nemiciamici ~ Red e Toby
+1985 Taron e la pentola magica ~ Taron
+1986 Basil l'investigatopo ~ Basil
+1988 Oliver & Company ~ Oliver
+1989 La sirenetta
+1991 La bella e la bestia
+1992 Aladdin
+1994 Il re leone
+1995 Pocahontas
+1996 Il gobbo di Notre Dame
+1997 Hercules
+1998 Mulan
+1999 Tarzan
+2000 Le follie dell'imperatore
+2001 Atlantis - L'impero perduto ~ Atlantis
+2002 Lilo & Stitch ~ Lilo e Stitch, Stitch
+2002 Il pianeta del tesoro
+2003 Koda, fratello orso ~ Koda
+2004 Mucche alla riscossa
+2005 Chicken Little - Amici per le penne ~ Chicken Little
+2007 I Robinson - Una famiglia spaziale ~ I Robinson
+2008 Bolt - Un eroe a quattro zampe ~ Bolt
+2009 La principessa e il ranocchio
+2010 Rapunzel - L'intreccio della torre ~ Rapunzel
+2012 Ralph Spaccatutto ~ Ralph
+2013 Frozen - Il regno di ghiaccio ~ Frozen
+2014 Big Hero 6
+2016 Zootropolis
+2016 Oceania
+2018 Ralph spacca Internet ~ Ralph 2
+2019 Frozen II - Il segreto di Arendelle ~ Frozen 2, Frozen II
+2021 Raya e l'ultimo drago ~ Raya
+2021 Encanto
+2022 Strange World - Un mondo misterioso ~ Strange World
+2023 Wish
+2024 Oceania 2
+2025 Zootropolis 2
+x Toy Story ~ Nemo, Alla ricerca di Nemo, Cars, Ratatouille, Up, Coco, Inside Out, Gli Incredibili, Monsters & Co, WALL-E, Luca, Soul :: È un film Pixar: distribuito da Disney, ma fuori da questo elenco.
+x Shrek ~ Madagascar, Kung Fu Panda, L'era glaciale, Dragon Trainer, Cattivissimo me, Anastasia :: Non è un film Disney d'animazione.
+* Biancaneve uscì nel 1937: chi la vide al cinema da bambino oggi ha più di novant'anni.
+@ Il re leone | la carica dei 101 > La carica dei cento e uno | Shrek > escluso | la lavatrice
+
+## film-pixar | timeline | spettacolo | film-animazione | 2 | 22212 | wiki-pixar-animation-studios
+Nomina un film d'animazione Pixar.
+= Valgono i lungometraggi Pixar usciti dal 1995 al 2026.
+% evento=arriva al cinema; ambito=lungometraggi Pixar, anno di uscita
+1995 Toy Story - Il mondo dei giocattoli ~ Toy Story, Toy Story 1
+1998 A Bug's Life - Megaminimondo ~ A Bug's Life, Megaminimondo, Bugs Life
+1999 Toy Story 2 - Woody e Buzz alla riscossa ~ Toy Story 2
+2001 Monsters & Co. ~ Monsters, Monsters e Co
+2003 Alla ricerca di Nemo ~ Nemo
+2004 Gli Incredibili - Una "normale" famiglia di supereroi ~ Gli Incredibili
+2006 Cars - Motori ruggenti ~ Cars
+2007 Ratatouille
+2008 WALL•E ~ WALL-E, Walle
+2009 Up
+2010 Toy Story 3 - La grande fuga ~ Toy Story 3
+2011 Cars 2
+2012 Ribelle - The Brave ~ Ribelle, Brave
+2013 Monsters University
+2015 Inside Out
+2015 Il viaggio di Arlo ~ Arlo
+2016 Alla ricerca di Dory ~ Dory
+2017 Cars 3
+2017 Coco
+2018 Gli Incredibili 2
+2019 Toy Story 4
+2020 Onward - Oltre la magia ~ Onward
+2020 Soul
+2021 Luca
+2022 Red
+2022 Lightyear - La vera storia di Buzz ~ Lightyear
+2023 Elemental
+2024 Inside Out 2
+2025 Elio
+2026 Jumpers - Un salto tra gli animali ~ Jumpers
+2026 Toy Story 5
+x Frozen ~ Il re leone, Oceania, Rapunzel, Zootropolis, Encanto, Big Hero 6, Ralph Spaccatutto, La sirenetta, Aladdin :: È un Classico Disney, non un film Pixar.
+x Shrek ~ Madagascar, Kung Fu Panda, L'era glaciale, Cattivissimo me, Dragon Trainer :: Lo ha fatto un altro studio.
+* Toy Story è del 1995: Woody lavora da più di trent'anni.
+@ Ratatouille | Nemo > Alla ricerca di Nemo | Frozen > escluso | il semaforo
+
+## paesi-ue | timeline | storia | unione-europea | 2 | 22112 | bce-euro, ue-paesi
+Nomina un Paese dell'Unione europea.
+= Valgono i 27 Paesi membri a dicembre 2026. Conta l'anno di ingresso; per i fondatori il 1958.
+% evento=entra nell'Unione; ambito=27 Paesi membri a dicembre 2026
+1958 Belgio
+1958 Francia
+1958 Germania ~ Germania Ovest
+1958 Italia
+1958 Lussemburgo
+1958 Paesi Bassi ~ Olanda
+1973 Danimarca
+1973 Irlanda
+1981 Grecia
+1986 Portogallo
+1986 Spagna
+1995 Austria
+1995 Finlandia
+1995 Svezia
+2004 Cechia ~ Repubblica Ceca
+2004 Cipro
+2004 Estonia
+2004 Lettonia
+2004 Lituania
+2004 Malta
+2004 Polonia
+2004 Slovacchia
+2004 Slovenia
+2004 Ungheria
+2007 Bulgaria
+2007 Romania
+2013 Croazia
+x Regno Unito ~ Inghilterra, Gran Bretagna :: È uscito nel 2020: qui valgono i Paesi membri a dicembre 2026.
+x Svizzera ~ Norvegia, Islanda, Turchia, Albania, Serbia, Ucraina, San Marino, Monaco, Montenegro, Bosnia :: Sta in Europa, ma non nell'Unione europea.
+* Nel 2004 ne entrarono dieci in un colpo solo.
+@ Italia | Olanda > Paesi Bassi | Svizzera > escluso | la bussola
+
+## presidenti-repubblica | timeline | storia | presidenti | 2 | 22112 | wiki-presidenti-della-repubblica-italiana
+Nomina un presidente della Repubblica Italiana.
+= Valgono i dodici presidenti dal 1948 a dicembre 2026. Conta l'inizio del primo mandato.
+% evento=inizia il mandato; ambito=presidenti della Repubblica dal 1948 al 2026
+1948 Enrico De Nicola ~ De Nicola
+1948 Luigi Einaudi ~ Einaudi
+1955 Giovanni Gronchi ~ Gronchi
+1962 Antonio Segni ~ Segni
+1964 Giuseppe Saragat ~ Saragat
+1971 Giovanni Leone ~ Leone
+1978 Sandro Pertini ~ Pertini
+1985 Francesco Cossiga ~ Cossiga
+1992 Oscar Luigi Scalfaro ~ Scalfaro
+1999 Carlo Azeglio Ciampi ~ Ciampi
+2006 Giorgio Napolitano ~ Napolitano
+2015 Sergio Mattarella ~ Mattarella
+x Silvio Berlusconi ~ Berlusconi, Romano Prodi, Prodi, Matteo Renzi, Renzi, Giulio Andreotti, Andreotti, Bettino Craxi, Craxi, Aldo Moro, Moro, Alcide De Gasperi, De Gasperi, Giorgia Meloni, Meloni, Mario Draghi, Draghi, Giuseppe Conte, Conte :: È stato presidente del Consiglio, non della Repubblica.
+* De Nicola nel 1948 fu il primo a portare il titolo, dopo quasi due anni da «capo provvisorio».
+@ Pertini | Ciampi > Carlo Azeglio Ciampi | Berlusconi > escluso | una melanzana
+
+## papi-dal-novecento | timeline | storia | papi | 2 | 22122 | wiki-lista-dei-papi
+Nomina un papa eletto dal 1900 in poi.
+= Valgono gli undici papi eletti dal 1900 a dicembre 2026. Conta l'anno di elezione.
+% evento=diventa papa; ambito=papi eletti dal 1900 al 2026
+1903 Pio X
+1914 Benedetto XV
+1922 Pio XI
+1939 Pio XII ~ Pacelli
+1958 Giovanni XXIII ~ Papa buono, Roncalli, Papa Giovanni
+1963 Paolo VI ~ Montini
+1978 Giovanni Paolo I ~ Luciani, Papa Luciani
+1978 Giovanni Paolo II ~ Wojtyla, Karol Wojtyla, Papa Giovanni Paolo II
+2005 Benedetto XVI ~ Ratzinger, Papa Ratzinger
+2013 Francesco ~ Papa Francesco, Bergoglio
+2025 Leone XIV ~ Prevost, Papa Leone, Leone
+x Leone XIII ~ Pio IX, San Pietro, Alessandro VI, Giulio II :: È stato eletto prima del 1900.
+* Il 1978 ha visto tre papi in un anno: Paolo VI, Giovanni Paolo I e Giovanni Paolo II.
+@ Papa Francesco | Wojtyla > Giovanni Paolo II | Pio IX > escluso | il citofono
+
+## social-e-chat | timeline | tecnologia | social | 1 | 22222 | wiki-facebook, wiki-whatsapp, wiki-instagram, wiki-telegram, wiki-tiktok, wiki-snapchat, wiki-x-social-network, wiki-linkedin, wiki-myspace, wiki-skype, wiki-reddit, wiki-pinterest, wiki-discord, wiki-twitch, wiki-bereal, wiki-messenger-meta, wiki-youtube
+Nomina un social o un'app per messaggi.
+= Vale una voce di questo elenco di servizi noti. Conta l'anno del primo lancio, anche con un altro nome.
+% evento=viene lanciato; ambito=anno del primo lancio al pubblico
+2003 LinkedIn ~ linked in
+2003 Myspace ~ my space
+2003 Skype
+2004 Facebook
+2005 Reddit
+2005 YouTube ~ you tube
+2006 Twitter ~ X, Ics
+2009 WhatsApp ~ whats app, wapp
+2010 Instagram ~ insta
+2010 Pinterest
+2011 Snapchat ~ snap
+2011 Twitch
+2011 Messenger
+2013 Telegram
+2015 Discord
+2016 TikTok ~ tik tok
+2020 BeReal ~ be real
+x Netflix ~ Spotify, Google, Amazon, Gmail, Prime Video :: Non è un social né un'app per messaggi.
+* Twitter ha compiuto diciassette anni prima di farsi chiamare X.
+@ WhatsApp | insta > Instagram | Netflix > escluso | il termosifone
+
+## citta-con-metro | timeline | citta | metropolitane | 2 | 22212 | wiki-metropolitana-in-italia
+Nomina una città italiana con la metropolitana.
+= Valgono le sette città con una metropolitana a dicembre 2026. Conta l'apertura del primo tratto.
+% evento=apre la metropolitana; ambito=città italiane con metropolitana a dicembre 2026
+1955 Roma
+1964 Milano
+1990 Genova
+1993 Napoli
+1999 Catania
+2006 Torino
+2013 Brescia
+x Palermo ~ Bari, Firenze, Bologna, Venezia, Cagliari, Padova, Bergamo, Salerno, Perugia, Pisa :: Ha treni, tram o navette, ma non è nell'elenco delle metropolitane vere e proprie.
+* Brescia ha circa duecentomila abitanti e una metropolitana che si guida da sola.
+@ Milano | Turin > sconosciuto | Firenze > escluso | un pesce
+
+## giocattoli-famosi | timeline | oggetti | giocattoli | 1 | 22222 | wiki-monopoly, wiki-subbuteo, wiki-cluedo, wiki-lego, wiki-barbie, wiki-cicciobello, wiki-l-allegro-chirurgo, wiki-twister-gioco, wiki-sapientino, wiki-hot-wheels, wiki-risiko, wiki-uno-gioco-di-carte, wiki-big-jim, wiki-forza-quattro, wiki-playmobil, wiki-indovina-chi, wiki-trivial-pursuit, wiki-pictionary, wiki-game-boy, wiki-polly-pocket, wiki-i-coloni-di-catan, wiki-tamagotchi, wiki-furby, wiki-dixit, wiki-dobble
+Nomina un gioco in scatola o un giocattolo famoso.
+= Vale una voce di questo elenco di marchi noti. Conta l'anno di uscita del primo modello, in qualunque Paese.
+% evento=arriva nel mondo; ambito=marchi noti, primo anno di produzione o pubblicazione
+1935 Monopoly ~ Monopoli, Monòpoli
+1947 Subbuteo
+1948 Cluedo
+1949 Mattoncini LEGO ~ Lego, mattoncini, costruzioni
+1959 Barbie
+1962 Cicciobello
+1965 L'allegro chirurgo
+1966 Twister
+1967 Sapientino
+1968 Hot Wheels
+1968 RisiKo! ~ Risiko, Risico, Risk
+1971 UNO ~ Uno carte
+1972 Big Jim
+1974 Forza quattro ~ Forza 4
+1974 Playmobil
+1980 Indovina chi?
+1983 Trivial Pursuit ~ Trivial
+1985 Pictionary
+1989 Game Boy ~ Gameboy
+1989 Polly Pocket
+1995 Catan ~ I coloni di Catan
+1996 Tamagotchi ~ Tamagochi
+1998 Furby
+2008 Dixit
+2009 Dobble
+x Scacchi ~ Dama, Gioco dell'oca, Tombola, Trottola, Bambola, Pallone, Carte, Nascondino :: Troppo antico per avere un anno preciso.
+x PlayStation ~ Nintendo Switch, Xbox, Wii, Super Mario, Pokémon :: Qui servono giochi in scatola e giocattoli, non console da salotto.
+* I primi mattoncini LEGO in plastica sono del 1949, più anziani di Barbie di dieci anni.
+@ Barbie | Monopoli > Monopoly | scacchi > escluso | la grondaia
+
+## vincitori-sanremo | timeline | spettacolo | sanremo | 2 | 22212 | wiki-albo-sanremo
+Nomina un cantante o un gruppo che ha vinto il Festival di Sanremo.
+= Vale chi ha vinto la gara principale dal 1951 al 2026, anche in coppia. Conta la prima vittoria.
+% evento=vince Sanremo; ambito=gara principale dal 1951 al 2026, prima vittoria
+1951 Nilla Pizzi
+1953 Carla Boni
+1953 Flo Sandon's
+1954 Giorgio Consolini
+1954 Gino Latilla
+1955 Claudio Villa
+1955 Tullio Pane
+1956 Franca Raimondi
+1957 Nunzio Gallo
+1958 Domenico Modugno ~ Modugno
+1958 Johnny Dorelli
+1960 Tony Dallara
+1960 Renato Rascel
+1961 Betty Curtis
+1961 Luciano Tajoli
+1963 Tony Renis
+1963 Emilio Pericoli
+1964 Gigliola Cinquetti
+1964 Patricia Carli
+1965 Bobby Solo
+1965 The New Christy Minstrels
+1967 Iva Zanicchi ~ Zanicchi
+1968 Sergio Endrigo
+1968 Roberto Carlos
+1970 Adriano Celentano ~ Celentano
+1970 Claudia Mori
+1971 Nada
+1971 Nicola Di Bari
+1973 Peppino di Capri
+1975 Gilda
+1977 Homo Sapiens
+1978 Matia Bazar
+1979 Mino Vergnaghi
+1980 Toto Cutugno ~ Cutugno
+1981 Alice
+1982 Riccardo Fogli ~ Fogli
+1983 Tiziana Rivale
+1984 Al Bano e Romina Power ~ Al Bano, Albano, Romina Power, Albano e Romina, Al Bano e Romina
+1985 Ricchi e Poveri
+1986 Eros Ramazzotti ~ Ramazzotti, Eros
+1987 Gianni Morandi ~ Morandi
+1987 Enrico Ruggeri ~ Ruggeri
+1987 Umberto Tozzi ~ Tozzi
+1988 Massimo Ranieri ~ Ranieri
+1989 Anna Oxa
+1989 Fausto Leali ~ Leali
+1990 Pooh ~ I Pooh
+1991 Riccardo Cocciante ~ Cocciante
+1992 Luca Barbarossa ~ Barbarossa
+1994 Aleandro Baldi
+1995 Giorgia
+1996 Ron
+1996 Tosca
+1997 Jalisse
+1998 Annalisa Minetti
+2000 Piccola Orchestra Avion Travel
+2001 Elisa
+2003 Alexia
+2004 Marco Masini ~ Masini
+2005 Francesco Renga ~ Renga
+2006 Povia
+2007 Simone Cristicchi ~ Cristicchi
+2008 Giò Di Tonno
+2008 Lola Ponce
+2009 Marco Carta
+2010 Valerio Scanu ~ Scanu
+2011 Roberto Vecchioni ~ Vecchioni
+2012 Emma ~ Emma Marrone
+2013 Marco Mengoni ~ Mengoni
+2014 Arisa
+2015 Il Volo
+2016 Stadio ~ Gli Stadio
+2017 Francesco Gabbani ~ Gabbani
+2018 Ermal Meta
+2018 Fabrizio Moro
+2019 Mahmood
+2020 Diodato
+2021 Måneskin ~ Maneskin
+2022 Blanco
+2024 Angelina Mango
+2025 Olly
+2026 Sal Da Vinci
+x Laura Pausini ~ Pausini, Andrea Bocelli, Bocelli :: Ha vinto tra le Nuove proposte, non la gara principale.
+x Vasco Rossi ~ Vasco, Zucchero, Lucio Battisti, Battisti, Mina, Renato Zero, Lucio Dalla, Annalisa, Ultimo, Geolier, Elodie, Achille Lauro, Lazza, Elio e le Storie Tese :: Famosissimo, ma quella gara non l'ha vinta.
+* Domenico Modugno ne ha vinti quattro, Claudio Villa pure: tutto prima del 1968.
+@ Måneskin | Modugno > Domenico Modugno | Vasco Rossi > escluso | il frullatore
+
+## anno-dei-pianeti | target | natura | pianeti | 2 | 22222 | nasa-pianeti
+Su quale pianeta un anno dura circa 700 giorni terrestri?
+= Scrivi il nome di uno degli otto pianeti del Sistema solare.
+% bersaglio=700; metrica=un giro intorno al Sole; unità=giorni; scala=log; tolleranza=3
+88 Mercurio
+224.7 Venere
+365.2 Terra ~ Pianeta Terra
+687 Marte
+4331 Giove
+10747 Saturno
+30589 Urano
+59800 Nettuno
+x Plutone :: Dal 2006 è un pianeta nano: qui valgono gli otto pianeti.
+x Luna ~ Sole, Cerere, Titano, Europa :: Non è un pianeta.
+* Su Marte festeggeresti il compleanno quasi ogni due anni.
+@ Marte | pianeta Terra > Terra | Plutone > escluso | Milano
+
+## diametro-dei-pianeti | target | natura | pianeti | 2 | 22212 | nasa-pianeti
+Quale pianeta ha un diametro di circa 50.000 km?
+= Scrivi il nome di uno degli otto pianeti del Sistema solare.
+% bersaglio=50000; metrica=diametro equatoriale; unità=km; scala=log; tolleranza=2.5
+4879 Mercurio
+12104 Venere
+12756 Terra
+6792 Marte
+142984 Giove
+120536 Saturno
+51118 Urano
+49528 Nettuno
+x Plutone :: Dal 2006 è un pianeta nano: qui valgono gli otto pianeti.
+x Luna ~ Sole, Cerere, Titano, Europa :: Non è un pianeta.
+* Urano e Nettuno sono quasi gemelli: li separano meno di 1.600 km.
+@ Nettuno | Terra > Terra | Luna > escluso | la panchina
+
+## peso-monete | target | storia | monete | 2 | 22222 | bce-monete
+Quale moneta in euro pesa circa 7 grammi?
+= Scrivi una delle otto monete in euro, da 1 centesimo a 2 euro.
+% bersaglio=7; metrica=peso; unità=grammi; scala=linear; tolleranza=5.5
+2.3 1 centesimo ~ un centesimo, 1 cent, 0,01
+3.06 2 centesimi ~ due centesimi, 2 cent
+3.92 5 centesimi ~ cinque centesimi, 5 cent
+4.1 10 centesimi ~ dieci centesimi, 10 cent
+5.74 20 centesimi ~ venti centesimi, 20 cent
+7.8 50 centesimi ~ cinquanta centesimi, 50 cent, mezzo euro
+7.5 1 euro ~ un euro, euro
+8.5 2 euro ~ due euro
+x 5 euro ~ 10 euro, 20 euro, 50 euro, 100 euro :: È una banconota: si chiedeva una moneta.
+* La moneta da 50 centesimi pesa più di quella da un euro.
+@ 1 euro | due euro > 2 euro | 5 euro > escluso | il cane
+
+## regioni-superficie | target | viaggi | regioni | 2 | 22112 | wiki-regioni-d-italia
+Quale regione italiana è grande circa 10.000 km²?
+= Scrivi una delle venti regioni italiane.
+% bersaglio=10000; metrica=superficie; unità=km²; scala=log; tolleranza=1.6
+10829 Abruzzo
+10072 Basilicata
+15213 Calabria
+13668 Campania
+22502 Emilia-Romagna ~ Emilia, Romagna
+7937 Friuli-Venezia Giulia ~ Friuli
+17236 Lazio
+5418 Liguria
+23863 Lombardia
+9345 Marche
+4460 Molise
+25392 Piemonte
+19541 Puglia
+24106 Sardegna
+25824 Sicilia
+22985 Toscana
+13606 Trentino-Alto Adige ~ Trentino, Alto Adige, Sudtirol
+8464 Umbria
+3259 Valle d'Aosta ~ Val d'Aosta, Aosta
+18351 Veneto
+x Roma ~ Milano, Napoli, Torino, Firenze, Bologna :: È una città: qui serve la regione.
+x Salento ~ Maremma, Cilento, Brianza :: È una zona, non una delle venti regioni.
+* La Valle d'Aosta ci starebbe quasi otto volte dentro la Sicilia.
+@ Molise | Friuli > Friuli-Venezia Giulia | Roma > escluso | la caffettiera
+
+## regioni-abitanti | target | citta | regioni | 2 | 22112 | wiki-regioni-d-italia
+Quale regione italiana ha circa un milione e mezzo di abitanti?
+= Scrivi una delle venti regioni italiane.
+% bersaglio=1500000; metrica=popolazione; unità=abitanti; scala=log; tolleranza=2.2
+1269118 Abruzzo
+530004 Basilicata
+1834646 Calabria
+5582337 Campania
+4461998 Emilia-Romagna ~ Emilia, Romagna
+1193284 Friuli-Venezia Giulia ~ Friuli
+5709178 Lazio
+1510143 Liguria
+10033918 Lombardia
+1480545 Marche
+287814 Molise
+4251868 Piemonte
+3877395 Puglia
+1562381 Sardegna
+4787390 Sicilia
+3657716 Toscana
+1086252 Trentino-Alto Adige ~ Trentino, Alto Adige, Sudtirol
+851473 Umbria
+122532 Valle d'Aosta ~ Val d'Aosta, Aosta
+4853472 Veneto
+x Roma ~ Milano, Napoli, Torino, Firenze, Bologna :: È una città: qui serve la regione.
+x Salento ~ Maremma, Cilento, Brianza :: È una zona, non una delle venti regioni.
+* In Molise vive meno gente che nella sola città di Bari.
+@ Liguria | Trentino > Trentino-Alto Adige | Napoli > escluso | il tamburo
+
+## citta-abitanti | target | citta | popolazione-citta | 2 | 22212 | wiki-comuni-d-italia-per-popolazione
+Quale città italiana ha circa 300.000 abitanti?
+= Vale un comune italiano con almeno centomila abitanti.
+% bersaglio=300000; metrica=popolazione del comune; unità=abitanti; scala=log; tolleranza=2
+2744528 Roma
+1363713 Milano
+903998 Napoli
+855948 Torino
+625765 Palermo
+566569 Genova
+391724 Bologna
+361574 Firenze
+316175 Bari
+296855 Catania
+255313 Verona
+249434 Venezia
+216324 Messina
+208360 Padova
+201622 Brescia
+199705 Parma
+198777 Prato
+198552 Trieste
+184840 Taranto
+184445 Modena
+172917 Reggio Emilia ~ Reggio nell'Emilia, Reggio Emilia RE
+167755 Reggio Calabria ~ Reggio di Calabria
+162346 Perugia
+156437 Ravenna
+152277 Livorno
+150781 Rimini
+145901 Cagliari
+145077 Foggia
+128947 Ferrara
+127441 Latina
+125126 Giugliano in Campania
+125041 Salerno
+123844 Monza
+120744 Bergamo
+120185 Sassari
+119453 Trento
+118440 Pescara
+118152 Forlì
+115435 Siracusa
+110789 Vicenza
+107030 Bolzano
+106223 Terni
+103799 Piacenza
+103425 Novara
+100306 Ancona
+x Pisa ~ Lecce, Siena, Lucca, Matera, Aosta, Asti, Como, Varese, Cremona, Pavia, Viterbo, Campobasso, Potenza, Crotone, Caserta, Trapani, Agrigento, Ragusa, Grosseto, Savona, Imperia, La Spezia, L'Aquila, Benevento, Avellino, Brindisi, Cosenza, Catanzaro :: Ha meno di centomila abitanti.
+* Bari e Catania hanno quasi gli stessi abitanti, ai due lati dello Stivale.
+@ Bari | Reggio nell'Emilia > Reggio Emilia | Pisa > escluso | il pinguino
+
+## isole-superficie | target | viaggi | isole | 2 | 22212 | wiki-isole-italiane-per-superficie
+Quale isola italiana è grande circa 50 km²?
+= Vale un'isola italiana di almeno un km².
+% bersaglio=50; metrica=superficie; unità=km²; scala=log; tolleranza=3
+25426.2 Sicilia
+23812.6 Sardegna
+223.5 Elba ~ Isola d'Elba
+108.9 Sant'Antioco ~ Isola di Sant'Antioco
+83.0 Pantelleria
+51.3 San Pietro
+50.9 Asinara
+46.4 Ischia
+37.3 Lipari
+26.1 Salina
+21.2 Giglio ~ Isola del Giglio
+20.9 Vulcano
+20.2 Lampedusa
+20.1 La Maddalena
+19.8 Favignana
+19.3 Capraia
+15.8 Caprera
+12.3 Marettimo
+12.2 Stromboli
+10.4 Capri
+10.4 Montecristo
+10.3 Pianosa
+9.5 Filicudi
+8.1 Ustica
+7.5 Ponza
+5.9 Tavolara
+5.6 Levanzo
+5.4 Linosa
+5.4 Isola Grande dello Stagnone
+5.3 Isola di Albarella
+5.1 Alicudi
+5.1 Venezia
+4.5 Monte Isola
+4.2 Spargi
+3.9 Procida
+3.4 Molara
+3.3 Panarea
+3.26 Sant'Erasmo
+3.1 Santo Stefano
+2.6 Giannutri
+2.23 Gorgona
+2.08 San Domino
+2.0 Isola Santa Maria
+1.89 Palmaria
+1.6 Budelli
+1.54 Ventotene
+1.5 Razzoli
+1.5 Isola di Sant'Andrea
+1.36 Palmarola
+1.17 Isola delle Palme
+1.17 San Pietro di Taranto
+1.17 Murano
+1.03 Isola di Morgo
+1.0 Isola di Ortigia
+x Corsica ~ Malta, Minorca, Creta, Corfù :: Non è italiana.
+* L'Asinara, con i suoi asinelli bianchi, è più grande di Ischia.
+@ Ischia | isola d'Elba > Elba | Corsica > escluso | la valigia
+
+## giocatori-in-campo | target | sport | squadra-in-campo | 1 | 22222 | wiki-calcio-sport, wiki-pallacanestro, wiki-pallavolo, wiki-rugby-a-15, wiki-pallanuoto, wiki-pallamano, wiki-hockey-su-ghiaccio, wiki-baseball, wiki-football-americano, wiki-cricket, wiki-calcio-a-5, wiki-beach-volley, wiki-hockey-su-prato, wiki-rugby-a-7, wiki-softball, wiki-lacrosse, wiki-curling, wiki-calcio-a-7, wiki-pallacanestro-3x3
+In quale sport ogni squadra mette in campo circa 7 giocatori?
+= Vale uno sport di squadra di questo elenco. Si contano i titolari in campo, portiere compreso.
+% bersaglio=7; metrica=giocatori in campo; unità=giocatori; scala=linear; tolleranza=8
+11 Calcio ~ football, pallone
+5 Pallacanestro ~ basket, basketball
+6 Pallavolo ~ volley
+15 Rugby ~ rugby a 15
+7 Pallanuoto
+7 Pallamano ~ handball
+6 Hockey su ghiaccio ~ hockey
+9 Baseball
+11 Football americano
+11 Cricket
+5 Calcio a 5 ~ calcetto, futsal
+2 Beach volley
+11 Hockey su prato
+7 Rugby a 7 ~ rugby sevens
+9 Softball
+10 Lacrosse
+4 Curling
+7 Calcio a 7
+3 Basket 3 contro 3 ~ basket 3x3, 3x3, tre contro tre
+x Tennis ~ Padel, Ping pong, Pugilato, Boxe, Golf, Nuoto, Scacchi, Atletica, Sci, Ciclismo :: Non è uno sport di squadra in campo.
+* La pallanuoto ne schiera sette in vasca e ne tiene sei in panchina: tredici accappatoi.
+@ Pallavolo | basket > Pallacanestro | tennis > escluso | la carbonara
+
+## corde-strumenti | target | spettacolo | strumenti | 2 | 22212 | wiki-violino, wiki-chitarra, wiki-basso-elettrico, wiki-ukulele, wiki-arpa, wiki-mandolino, wiki-contrabbasso, wiki-viola-strumento-musicale, wiki-banjo, wiki-balalaica, wiki-lira-strumento-musicale
+Quale strumento musicale ha circa 6 corde?
+= Vale uno strumento a corde di questo elenco. Si contano le corde del modello più comune.
+% bersaglio=6; metrica=numero di corde; unità=corde; scala=log; tolleranza=2.2
+4 Violino
+6 Chitarra ~ chitarra classica, chitarra elettrica, chitarra acustica
+4 Basso elettrico ~ basso
+4 Ukulele
+47 Arpa ~ arpa da concerto
+8 Mandolino
+4 Contrabbasso
+4 Viola
+5 Banjo
+3 Balalaica ~ balalaika
+7 Lira
+x Pianoforte ~ Piano, Clavicembalo :: Le corde ci sono, più di duecento: ma sono nascoste e qui non le contiamo.
+x Violoncello :: Nella fonte che abbiamo letto il numero non è scritto chiaramente: per onestà resta fuori.
+x Batteria ~ Tromba, Flauto, Sassofono, Tamburo, Fisarmonica, Organo :: Niente corde qui.
+* Il mandolino ha quattro coppie di corde: otto in tutto, accordate a due a due.
+@ Chitarra | ukulele > Ukulele | tromba > escluso | il traghetto
+
+## ricorrenze-calendario | target | amici | calendario | 2 | 22222 | calcolo-calendario
+Quale festa a data fissa cade circa 100 giorni dopo Capodanno?
+= Vale una ricorrenza italiana a data fissa di questo elenco. Si conta il giorno dell'anno, senza anni bisestili.
+% bersaglio=101; metrica=posizione nel calendario; unità=giorno dell'anno; scala=linear; tolleranza=200
+1 Capodanno ~ primo gennaio, 1 gennaio
+6 Epifania ~ Befana, 6 gennaio
+45 San Valentino ~ 14 febbraio, festa degli innamorati
+67 Festa della donna ~ 8 marzo, festa delle donne
+78 Festa del papà ~ 19 marzo, San Giuseppe
+91 Pesce d'aprile ~ primo aprile, 1 aprile
+115 Festa della Liberazione ~ 25 aprile, Liberazione
+121 Festa dei lavoratori ~ primo maggio, 1 maggio, festa del lavoro
+153 Festa della Repubblica ~ 2 giugno
+175 San Giovanni ~ 24 giugno
+222 Notte di San Lorenzo ~ 10 agosto, San Lorenzo
+227 Ferragosto ~ 15 agosto
+304 Halloween ~ 31 ottobre
+305 Ognissanti ~ 1 novembre, tutti i santi, primo novembre
+306 Festa dei morti ~ 2 novembre, giorno dei morti
+315 San Martino ~ 11 novembre
+342 Immacolata ~ 8 dicembre
+358 Vigilia di Natale ~ 24 dicembre, Vigilia
+359 Natale ~ 25 dicembre
+360 Santo Stefano ~ 26 dicembre
+365 San Silvestro ~ 31 dicembre, ultimo dell'anno
+x Pasqua ~ Pasquetta, Carnevale, Festa della mamma, Martedì grasso :: Cambia data ogni anno.
+* Cento giorni dopo Capodanno è l'11 aprile, a metà strada tra gli scherzi e la Liberazione.
+@ 25 aprile | la befana > Epifania | Pasqua > escluso | il cavatappi
+
+## paesi-ue-abitanti | target | storia | unione-europea | 3 | 22112 | banca-mondiale-popolazione
+Quale Paese dell'Unione europea ha circa 10 milioni di abitanti?
+= Valgono i 27 Paesi membri a dicembre 2026. Popolazione stimata del 2025.
+% bersaglio=10000000; metrica=popolazione nel 2025; unità=abitanti; scala=log; tolleranza=2.2
+83491249 Germania ~ Germania Ovest
+68720337 Francia
+58915656 Italia
+49355143 Spagna
+36435861 Polonia
+19020271 Romania
+18087633 Paesi Bassi ~ Olanda
+11941781 Belgio
+10886878 Cechia ~ Repubblica Ceca
+10804871 Portogallo
+10596620 Svezia
+10413962 Grecia
+9514251 Ungheria
+9208163 Austria
+6433302 Bulgaria
+6009169 Danimarca
+5646436 Finlandia
+5484367 Irlanda
+5413813 Slovacchia
+3876200 Croazia
+2888774 Lituania
+2130986 Slovenia
+1847785 Lettonia
+1370754 Cipro
+1366475 Estonia
+686970 Lussemburgo
+579704 Malta
+x Regno Unito ~ Inghilterra, Gran Bretagna :: È uscito nel 2020: qui valgono i Paesi membri a dicembre 2026.
+x Svizzera ~ Norvegia, Islanda, Turchia, Albania, Serbia, Ucraina, San Marino :: Non è nell'Unione europea.
+* Grecia, Portogallo, Svezia e Cechia stanno tutte tra i 10 e gli 11 milioni.
+@ Svezia | Repubblica Ceca > Cechia | Svizzera > escluso | la doccia
+
+## euro-in-tasca | estimate | storia | euro | 1 | 22222 | bce-euro
+In che anno abbiamo iniziato a pagare in Italia con monete e banconote in euro?
+= Scrivi l'anno in cui sono arrivati i contanti.
+% valore=2002; unità=anno; scala=linear; tolleranza=25
+! Dal 1999 l'euro esisteva solo sui conti. Monete e banconote sono arrivate il primo gennaio 2002.
+@ 2002 | nel 2002 > 2002 | 1999 > 1999 | boh
+
+## muro-di-berlino | estimate | storia | muri | 2 | 22112 | wiki-muro-di-berlino
+In che anno è caduto il Muro di Berlino?
+= Scrivi un anno, per esempio 1990.
+% valore=1989; unità=anno; scala=linear; tolleranza=35
+! La notte del 9 novembre 1989, dopo ventotto anni in piedi.
+@ 1989 | nel 1989 > 1989 | 1986 > 1986 | boh
+
+## primo-iphone | estimate | tecnologia | telefoni | 1 | 22222 | wiki-iphone-prima-generazione
+In che anno è arrivato nei negozi il primo iPhone?
+= Scrivi un anno, per esempio 1990.
+% valore=2007; unità=anno; scala=linear; tolleranza=20
+! In vendita dal 29 giugno 2007. La fotocamera era da 2 megapixel.
+@ 2007 | nel 2007 > 2007 | 2004 > 2004 | boh
+
+## prima-telefonata-cellulare | estimate | tecnologia | telefoni | 2 | 22222 | wiki-telefono-cellulare
+In che anno è stata fatta la prima telefonata da un cellulare?
+= Scrivi un anno, per esempio 1990.
+% valore=1973; unità=anno; scala=linear; tolleranza=40
+! Il 3 aprile 1973, con un telefono che pesava circa due chili.
+@ 1973 | nel 1973 > 1973 | 1970 > 1970 | boh
+
+## uomo-sulla-luna | estimate | natura | luna | 1 | 22122 | wiki-apollo-11
+In che anno l'uomo è atterrato sulla Luna per la prima volta?
+= Scrivi un anno, per esempio 1990.
+% valore=1969; unità=anno; scala=linear; tolleranza=30
+! Il 20 luglio 1969. In Italia, per la differenza di fuso, il primo passo fu il 21.
+@ 1969 | nel 1969 > 1969 | 1966 > 1966 | boh
+
+## primo-vasetto-nutella | estimate | cibo | marchi-cibo | 2 | 22222 | wiki-nutella
+In che anno è uscito dalla fabbrica il primo vasetto di Nutella?
+= Scrivi un anno, per esempio 1990.
+% valore=1964; unità=anno; scala=linear; tolleranza=35
+! Il 20 aprile 1964, ad Alba. L'anno dopo era già in Germania.
+@ 1964 | nel 1964 > 1964 | 1961 > 1961 | boh
+
+## nascita-della-moka | estimate | casa | cucina-oggetti | 2 | 22222 | wiki-moka
+In che anno è nata la moka per il caffè?
+= Scrivi un anno, per esempio 1990.
+% valore=1933; unità=anno; scala=linear; tolleranza=45
+! La inventò Alfonso Bialetti nel 1933. Prima, al mattino, si soffriva di più.
+@ 1933 | nel 1933 > 1933 | 1930 > 1930 | boh
+
+## nascita-coca-cola | estimate | cibo | marchi-cibo | 2 | 22122 | wiki-coca-cola
+In che anno è nata la Coca-Cola?
+= Scrivi un anno, per esempio 1990.
+% valore=1886; unità=anno; scala=linear; tolleranza=60
+! Nel 1886, ad Atlanta: la inventò un farmacista.
+@ 1886 | nel 1886 > 1886 | 1883 > 1883 | boh
+
+## nascita-della-vespa | estimate | citta | mezzi | 2 | 22222 | wiki-piaggio-vespa
+In che anno è stata brevettata la Vespa?
+= Scrivi un anno, per esempio 1990.
+% valore=1946; unità=anno; scala=linear; tolleranza=35
+! Il 23 aprile 1946. La progettò un ingegnere che lavorava sugli elicotteri.
+@ 1946 | nel 1946 > 1946 | 1943 > 1943 | boh
+
+## fiat-500 | estimate | citta | mezzi | 2 | 22222 | wiki-fiat-nuova-500
+In che anno è uscita la Fiat 500, quella piccola e tonda?
+= Si intende la Nuova 500, non la Topolino né quella del 2007. Scrivi un anno.
+% valore=1957; unità=anno; scala=linear; tolleranza=35
+! A luglio 1957. Era lunga meno di tre metri.
+@ 1957 | nel 1957 > 1957 | 1954 > 1954 | boh
+
+## primo-sanremo | estimate | spettacolo | sanremo | 2 | 22222 | wiki-festival-di-sanremo
+In che anno si è tenuto il primo Festival di Sanremo?
+= Scrivi un anno, per esempio 1990.
+% valore=1951; unità=anno; scala=linear; tolleranza=35
+! Nel 1951, nel salone delle feste del Casinò.
+@ 1951 | nel 1951 > 1951 | 1948 > 1948 | boh
+
+## autostrada-del-sole | estimate | viaggi | strade | 2 | 22112 | wiki-autostrada-a1-italia
+In che anno è stata completata l'Autostrada del Sole, da Milano a Napoli?
+= Scrivi un anno, per esempio 1990.
+% valore=1964; unità=anno; scala=linear; tolleranza=30
+! Il 4 ottobre 1964, dopo soli otto anni di lavori.
+@ 1964 | nel 1964 > 1964 | 1961 > 1961 | boh
+
+## naufragio-titanic | estimate | viaggi | navi | 2 | 22122 | wiki-rms-titanic
+In che anno è affondato il Titanic?
+= Scrivi un anno, per esempio 1990.
+% valore=1912; unità=anno; scala=linear; tolleranza=35
+! Il 15 aprile 1912, al primo viaggio.
+@ 1912 | nel 1912 > 1912 | 1909 > 1909 | boh
+
+## lunghezza-maratona | estimate | sport | corsa | 2 | 22222 | world-athletics-maratona, wiki-maratona-atletica-leggera
+Quanti metri è lunga una maratona?
+= Scrivi il numero in metri. Se preferisci i chilometri, aggiungi km.
+% valore=42195; unità=metri; scala=log; tolleranza=0.8
+! 42 chilometri e 195 metri. Sono quei 195 metri a fare male.
+@ 42195 | 42,195 km > 42195 | 42.195 > 42195 | tanto
+
+## altezza-torre-eiffel | estimate | viaggi | altezze | 2 | 22112 | wiki-torre-eiffel
+Quanti metri è alta la Torre Eiffel, antenna compresa?
+= Scrivi il numero in metri.
+% valore=330; unità=metri; scala=log; tolleranza=1.1
+! 330 metri con l'antenna: come un palazzo di circa cento piani.
+@ 330 | 330 metri > 330 | 0,33 km > 330 | altissima
+
+## ossa-del-corpo | estimate | natura | corpo | 2 | 22112 | wiki-scheletro-anatomia-umana
+Quante ossa ha un adulto?
+= Scrivi un numero.
+% valore=206; unità=ossa; scala=log; tolleranza=1.4
+! Sono 206. Alla nascita sono circa 270: crescendo, alcune si uniscono.
+@ 206 | duecento > formato | 200 ossa > 200 | nessuna
+
+## tasti-pianoforte | estimate | spettacolo | tastiere | 2 | 22112 | wiki-pianoforte
+Quanti tasti ha di solito un pianoforte, bianchi e neri insieme?
+= Scrivi un numero.
+% valore=88; unità=tasti; scala=log; tolleranza=1.2
+! Di solito 88: 52 bianchi e 36 neri.
+@ 88 | 88 tasti > 88 | 90 > 90 | do re mi
+
+## altezza-canestro | estimate | sport | misure-campo | 2 | 22222 | wiki-pallacanestro
+A quanti centimetri da terra sta il canestro da basket?
+= Scrivi il numero in centimetri. Se preferisci i metri, aggiungi m.
+% valore=305; unità=cm; scala=linear; tolleranza=160
+! 305 centimetri: tre metri e cinque. Saltare aiuta, essere alti di più.
+@ 305 | 3,05 m > 305 | 300 cm > 300 | lontano
+
+## distanza-della-luna | estimate | natura | luna | 2 | 22112 | nasa-pianeti
+Quanti chilometri ci sono in media tra la Terra e la Luna?
+= Scrivi il numero in chilometri.
+% valore=384000; unità=km; scala=log; tolleranza=2
+! In media 384 mila: circa trenta Terre in fila.
+@ 384000 | 384 mila > 384000 | 384.000 km > 384000 | vicina
+
+## caratteri-sms | estimate | tecnologia | messaggi | 2 | 22212 | wiki-sms
+Quanti caratteri entravano in un singolo SMS?
+= Scrivi un numero.
+% valore=160; unità=caratteri; scala=log; tolleranza=1.3
+! 160, spazi compresi. Per questo si scriveva «cmq» e «xké».
+@ 160 | 160 caratteri > 160 | 140 > 140 | pochi
+
+## traforo-monte-bianco | estimate | viaggi | strade | 2 | 22112 | wiki-traforo-del-monte-bianco
+Quanti metri è lungo il traforo del Monte Bianco?
+= Scrivi il numero in metri. Se preferisci i chilometri, aggiungi km.
+% valore=11611; unità=metri; scala=log; tolleranza=1.5
+! 11.611 metri: undici chilometri e mezzo sotto la montagna.
+@ 11611 | 11,6 km > 11600 | 11.611 > 11611 | buio
+
+## cubo-di-rubik | estimate | oggetti | giocattoli | 2 | 22212 | wiki-cubo-di-rubik
+In che anno è stato inventato il cubo di Rubik?
+= Scrivi un anno, per esempio 1990.
+% valore=1974; unità=anno; scala=linear; tolleranza=30
+! Nel 1974, da un professore ungherese di architettura. I negozi lo scoprirono qualche anno dopo.
+@ 1974 | nel 1974 > 1974 | 1971 > 1971 | boh
+
+## penna-a-sfera | estimate | oggetti | scrivere | 2 | 22212 | wiki-penna-a-sfera
+In che anno il signor Bíró ha brevettato la sua penna a sfera?
+= Scrivi un anno, per esempio 1990.
+% valore=1938; unità=anno; scala=linear; tolleranza=45
+! Il 15 giugno 1938. Sì, la biro si chiama così per lui.
+@ 1938 | nel 1938 > 1938 | 1935 > 1935 | boh
+
+## banconota-da-500 | estimate | storia | denaro-conti | 1 | 22212 | calcolo-calendario
+Quante monete da 2 euro servono per arrivare a 500 euro?
+= Scrivi un numero. Niente calcolatrice.
+% valore=250; unità=monete; scala=log; tolleranza=1.2
+! 250. Ognuna pesa 8,5 grammi: in tutto più di due chili in tasca.
+@ 250 | 250 monete > 250 | 200 > 200 | tante
+
+## minuti-in-una-settimana | estimate | lavoro | tempo-conti | 2 | 22212 | calcolo-calendario
+Quanti minuti ci sono in una settimana?
+= Scrivi un numero. A occhio, senza calcolatrice.
+% valore=10080; unità=minuti; scala=log; tolleranza=1.6
+! 10.080: sessanta minuti per ventiquattro ore per sette giorni.
+@ 10080 | 10 mila > 10000 | 168 ore > 10080 | sette
+
+## secondi-in-un-giorno | estimate | lavoro | tempo-conti | 2 | 22212 | calcolo-calendario
+Quanti secondi dura un giorno intero?
+= Scrivi un numero. A occhio, senza calcolatrice.
+% valore=86400; unità=secondi; scala=log; tolleranza=1.8
+! 86.400: sessanta per sessanta per ventiquattro.
+@ 86400 | 86 mila > 86000 | 90.000 > 90000 | tanti

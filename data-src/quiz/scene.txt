@@ -1,0 +1,1144 @@
+// Scene: si risponde con quello che viene in mente. Come si scrivono è spiegato in docs/quiz.md
+//   ## id | tema | famiglia | difficoltà | voti (comprensibile, accessibile, varia, naturale, rivelazione: da 0 a 2)
+//   testo della domanda, poi "= quando una risposta vale"
+//   fascia Nome ~ altri modi di dirlo :: perché        5 = la prima che viene in mente, 1 = sorprendente ma ci sta
+//   x Nome ~ altri modi :: perché qui non vale          ? parola vaga > Nome; Nome         * chicca
+//   @ caso valido | altro modo > Nome | caso limite > Nome, "chiedi" o "escluso" | fuori tema
+// Le fasce sono stime di chi scrive, non percentuali di un sondaggio.
+
+## mezzanotte-aprire | casa | aprire-di-nascosto | 1 | 22222
+È mezzanotte. Cosa cerchi di aprire senza fare rumore?
+= Qualcosa che si apre e che di notte fa rumore.
+5 Porta di casa ~ porta, portone, porta di camera, serratura :: Il classico rientro in punta di piedi.
+5 Frigorifero ~ frigo, porta del frigo, congelatore, freezer :: La luce ti illumina come un ladro.
+4 Pacchetto di patatine ~ patatine, busta di patatine, sacchetto di patatine, chips :: Ogni scrocchio sembra un petardo.
+4 Cassetto ~ cassetti, comodino :: C'è sempre la posata che scivola.
+3 Lattina ~ birra, bibita, coca cola, lattina di birra :: Lo schiocco non si può trattare.
+3 Armadio ~ anta, ante, guardaroba :: Il cigolio aspettava solo te.
+3 Merendina ~ merendine, cioccolata, tavoletta di cioccolata, cioccolato, barretta, caramella :: La carta stagnola non perdona.
+3 Finestra ~ persiana, tapparella, serranda, balcone :: Bella idea, finché non sale la tapparella.
+2 Zaino ~ zip, cerniera, borsa, valigia :: Una zip lenta fa più rumore di una veloce.
+2 Barattolo di biscotti ~ biscotti, scatola di biscotti, barattolo :: Il coperchio canta.
+2 Dispensa ~ credenza, mobile della cucina, sportello, pensile :: Dentro c'è la missione vera.
+1 Scatoletta del gatto ~ scatoletta, umido del gatto, croccantini :: Tu piano, lui arriva comunque.
+1 Regalo ~ regali, pacco, pacco regalo, scatola del regalo :: Curiosità più forte del Natale.
+1 Lavastoviglie ~ sportello della lavastoviglie :: Volevi solo un bicchiere pulito.
+? rumore, qualcosa di rumoroso > Porta di casa; Frigorifero
+* Il nemico è sempre l'imballaggio: più vai piano, più dura.
+@ frigorifero | la busta di patatine > Pacchetto di patatine | la scatola di biscotti > Barattolo di biscotti | un discorso
+
+## pioggia-testa | viaggi | ripararsi | 1 | 22222
+Piove a dirotto. Con cosa ti ripari la testa senza ombrello?
+= Qualcosa che puoi avere a portata di mano e tenere sopra la testa.
+5 Cappuccio ~ cappuccio della felpa, felpa, k-way, kway, impermeabile :: C'è già attaccato, basta tirarlo su.
+5 Giacca ~ giubbotto, giubbino, cappotto, giaccone :: Tesa sopra la testa, stile film.
+4 Borsa ~ borsetta, zaino, cartella :: Fuori si bagna, dentro speriamo.
+4 Giornale ~ rivista, quotidiano :: Dura tre minuti, poi diventa una pappa.
+3 Cappello ~ berretto, cappellino, cuffia :: Funziona, finché non pesa un chilo.
+3 Sacchetto di plastica ~ busta, busta della spesa, sacchetto, shopper, sacco :: La dignità si asciuga dopo.
+3 Mani ~ mano, braccia :: Inutile, ma lo fanno in tanti.
+2 Cartone ~ scatolone, scatola, cartone della pizza :: Quello della pizza ha la misura perfetta.
+2 Sciarpa ~ foulard, scialle :: Elegante per i primi dieci secondi.
+2 Quaderno ~ libro, cartellina, raccoglitore, agenda :: Addio appunti.
+1 Vassoio ~ vassoio del bar :: Rigido, largo, impermeabile. Un genio.
+1 Casco ~ casco della moto :: Hai anche la visiera.
+1 Asciugamano ~ telo, telo mare :: Poi non asciuga più niente.
+1 Tappetino dell'auto ~ tappetino, parasole, parasole della macchina :: Il parasole ha pure il manico, quasi.
+x Ombrello ~ ombrellino :: L'hai lasciato a casa, è tutto lì il problema.
+? vestito, qualcosa di addosso > Giacca; Cappuccio
+* Un cartone della pizza vuoto è l'ombrello più sottovalutato d'Italia.
+@ cappuccio | la busta della spesa > Sacchetto di plastica | ombrello > escluso | il mare
+
+## sto-scendendo | amici | bugie-ritardo | 1 | 22222
+Un amico scrive «sto scendendo». Cosa sta ancora facendo?
+= Un'azione che si fa a casa prima di uscire.
+5 Si veste ~ si sta vestendo, vestirsi, sceglie i vestiti, si cambia :: Con un calzino solo e tanta fiducia.
+5 È sotto la doccia ~ doccia, si lava, si fa la doccia, si sta lavando :: Ti ha scritto con le mani bagnate.
+4 È a letto ~ letto, dorme, dormire, si alza, si sveglia, divano :: Scendere sì, ma dal materasso.
+4 Si pettina ~ capelli, pettinarsi, phon, si asciuga i capelli, piastra :: I capelli hanno un loro fuso orario.
+3 Si trucca ~ trucco, truccarsi :: L'eyeliner non accetta scadenze.
+3 Cerca le chiavi ~ chiavi, cerca il portafoglio, portafoglio :: Le aveva in mano un attimo fa.
+3 Si mette le scarpe ~ scarpe, si allaccia le scarpe, lacci :: Questo almeno è quasi vero.
+3 Guarda il telefono ~ telefono, cellulare, social, video, messaggi :: Scorrere, scendere: stessa cosa.
+2 Mangia ~ mangiare, finisce di mangiare, cena, pranza, merenda :: Una forchettata e arriva.
+2 È in bagno ~ bagno, gabinetto, lavarsi i denti, si lava i denti :: Argomento chiuso, porta anche.
+2 Finisce la partita ~ gioca, videogioco, partita, playstation :: L'ultima, giura.
+1 Porta fuori il cane ~ cane, dà da mangiare al gatto, gatto :: Almeno qualcuno è sceso davvero.
+1 Litiga con qualcuno ~ litiga, discute con la madre, parla con la mamma :: C'è sempre un «dove vai?» prima.
+1 Sceglie la scusa ~ scusa, inventa una scusa :: Il messaggio successivo sarà bellissimo.
+x Scende le scale ~ scale, ascensore, scende, è in ascensore :: Così però starebbe dicendo la verità.
+? si prepara, prepararsi > Si veste; Si trucca; Si pettina
+* «Sto scendendo» descrive un'intenzione, non un movimento.
+@ si veste | si sta vestendo > Si veste | si prepara > chiedi | vola
+
+## macchina-pulita | cibo | cibo-che-sporca | 1 | 22222
+Hai appena pulito la macchina. Quale cibo vieti a bordo?
+= Un cibo che lascia briciole, macchie, unto o un odore che resta.
+5 Patatine ~ chips, sacchetto di patatine :: Le briciole trovano fessure sconosciute alla scienza.
+5 Gelato ~ cono, ghiacciolo :: Cola sempre sul lato sbagliato.
+4 Pizza ~ trancio di pizza, pizzetta :: Il sugo punta al sedile.
+4 Cornetto ~ brioche, croissant, sfoglia, sfogliatella :: Sfoglie ovunque fino al prossimo tagliando.
+4 Kebab ~ kebap, piadina kebab :: Salsa, cipolla e un profumo che firma il contratto.
+3 Panino ~ hamburger, tramezzino, focaccia, piadina :: Quello che c'è dentro vuole uscire.
+3 Biscotti ~ cracker, grissini, fette biscottate :: Una briciola tira l'altra.
+3 Cioccolato ~ cioccolata, cioccolatini, nutella :: D'estate diventa vernice.
+2 Pesce ~ tonno, sushi, gamberi :: L'arbre magique si arrende.
+2 Formaggio ~ gorgonzola, taleggio :: Con il sole diventa un passeggero.
+2 Frutta ~ anguria, melone, arancia, mandarino :: Succo appiccicoso garantito.
+2 Zucchero filato :: Si attacca a tutto, compreso il guidatore.
+1 Zeppole ~ bombolone, krapfen, ciambella, castagnole :: Lo zucchero a velo nevica sul cruscotto.
+1 Melagrana ~ melograno :: Sembra la scena di un delitto.
+1 Semi di girasole ~ semi, pistacchi, arachidi, noccioline :: Tra un anno troverai ancora un guscio.
+? dolce, dolci > Cornetto; Zeppole; Biscotti
+* La regola non scritta: chi guida mangia, chi sta dietro raccoglie le briciole.
+@ gelato | un sacchetto di patatine > Patatine | dolce > chiedi | il volante
+
+## vicino-rumori | casa | rumori | 1 | 22221
+Che rumore del vicino riconosci a occhi chiusi?
+= Un suono che arriva da un altro appartamento.
+5 Passi ~ camminata, tacchi, zoccoli, ciabatte, cammina :: Sai anche se è di cattivo umore.
+5 Televisione ~ tv, tele, televisore :: Segui la stessa serie senza volerlo.
+4 Musica ~ stereo, canzoni, radio :: Stessa canzone, da tre anni.
+4 Cane che abbaia ~ cane, abbaia, abbaiare :: Saluta anche il postino del palazzo accanto.
+4 Trapano ~ martello, lavori, martellate, bricolage :: Sabato mattina, ore otto.
+4 Litigio ~ litigi, urla, grida, discussione :: Ormai hai un'opinione su chi ha ragione.
+3 Bambini ~ bambino che piange, pianto, bambini che corrono, neonato, corsa :: La pallina rimbalza alle sette.
+3 Sedia trascinata ~ sedie, sedia, mobili, spostano i mobili :: Ma quante volte si può spostare una sedia?
+3 Porta che sbatte ~ porta, portone, chiavi :: Buongiorno a tutta la scala.
+2 Aspirapolvere ~ folletto, pulizie :: Passa anche sopra i tuoi pensieri.
+2 Lavatrice ~ centrifuga, asciugatrice :: Alla centrifuga trema pure il tuo lampadario.
+2 Sciacquone ~ water, scarico, doccia, tubi :: Un'intimità che nessuno ha chiesto.
+2 Pianoforte ~ chitarra, strumento, violino, flauto, batteria :: Sbaglia sempre la stessa nota.
+1 Starnuto ~ starnuti, tosse, russare, russa :: Quasi quasi gli dici salute.
+1 Moka ~ caffè, macchinetta del caffè, macinacaffè :: Borbotta sempre alla stessa ora.
+1 Risata ~ risate, ride :: Contagiosa anche attraverso il muro.
+* Una biglia che rimbalza di notte al piano di sopra: la sentono tutti, non la trova nessuno.
+@ la tv | i tacchi > Passi | la porta > Porta che sbatte | il mare calmo
+
+## telefono-un-percento | tecnologia | batteria-scarica | 1 | 22212
+Batteria all'1%. Qual è l'ultima cosa che fai col telefono?
+= Un gesto che si fa davvero con un telefono.
+5 Chiamo casa ~ chiamare, telefonata, chiamo mamma, chiamo qualcuno, chiamata :: «Se non rispondo è scarico.»
+5 Mando un messaggio ~ messaggio, messaggi, whatsapp, avviso, scrivo :: Tre parole, nessuna virgola.
+4 Guardo la strada ~ mappa, mappe, navigatore, google maps, indicazioni :: Impari a memoria due svolte su sette.
+3 Mando la posizione ~ posizione, invio la posizione :: Così almeno sanno dove cercarti.
+3 Risparmio energetico ~ modalità risparmio, abbasso la luminosità, luminosità :: Lo schermo è nero, ma tu ci credi.
+3 Cerco il caricatore ~ caricatore, caricabatterie, carico, lo metto in carica, presa :: Tecnicamente lo fai col telefono in mano.
+2 Foto ~ faccio una foto, selfie, fotografia :: Il tramonto sceglie sempre l'1%.
+2 Guardo l'ora ~ ora, orario, orologio :: Uno sguardo costato carissimo.
+2 Guardo i social ~ instagram, tiktok, social, video :: Priorità chiarissime.
+2 Mostro il biglietto ~ biglietto, biglietto del treno, qr code, carta d'imbarco :: Il controllore arriva sempre dopo.
+1 Spengo tutto ~ spengo, modalità aereo, lo spengo :: Conservare l'ultimo respiro: strategia da film.
+1 Copio un numero ~ numero, segno un numero, scrivo il numero sulla mano :: Carta e penna, che nostalgia.
+1 Metto una canzone ~ musica, canzone, ascolto una canzone :: L'orchestra del Titanic approva.
+* C'è chi controlla la percentuale ogni dieci secondi. È quello che la finisce.
+@ chiamo casa | un messaggino a mamma > Mando un messaggio | il caricatore > Cerco il caricatore | cucino la pasta
+
+## ospiti-in-anticipo | amici | cose-nascoste | 2 | 22212
+Suonano gli ospiti in anticipo. Cosa nascondi al volo?
+= Una cosa di casa che non vuoi far vedere.
+5 Panni sporchi ~ vestiti, bucato, biancheria, calzini, mutande :: Dentro l'armadio e che nessuno lo apra.
+5 Piatti sporchi ~ piatti, stoviglie, pentole :: C'è chi usa il forno. Poi se lo dimentica.
+4 Stendino ~ stendibiancheria, panni stesi :: Il monumento più ingombrante della casa.
+4 Polvere ~ briciole, sporco, polvere sotto il tappeto :: Sotto il tappeto c'è un altro appartamento.
+3 Spazzatura ~ immondizia, sacco della spazzatura, umido :: Sul balcone, come tutti.
+3 Bollette ~ posta, documenti, carte, scontrini :: Un mucchio di carta diventa un cassetto.
+3 Cibo buono ~ dolci, cioccolatini, biscotti buoni, patatine :: L'ospitalità ha dei limiti.
+3 Pigiama ~ mi cambio il pigiama, tuta, ciabatte :: Il difficile è sfilarselo in corsa.
+2 Giocattoli ~ giochi, giochi dei bambini, lego :: Almeno quelli che si pestano.
+2 Medicine ~ farmaci, creme, pomata :: Il bagno racconta troppo.
+2 Aspirapolvere ~ scopa, mocio, secchio :: La prova che stavi pulendo solo adesso.
+1 Regalo riciclato ~ regalo, il loro regalo, regalo brutto :: O al contrario: lo tiri fuori in fretta.
+1 Bilancia ~ pesapersone :: Nessuno deve sapere, soprattutto tu.
+1 Il gatto ~ gatto, cane :: Collabora poco.
+1 Diario ~ libro, agenda, foto, vecchie foto :: Con quella pettinatura, poi.
+* La vasca da bagno con la tenda chiusa è il miglior ripostiglio del mondo.
+@ i piatti sporchi | le mutande > Panni sporchi | i biscotti buoni > Cibo buono | il tetto
+
+## valigia-dimenticata | viaggi | valigia | 1 | 22221
+Arrivi in vacanza, apri la valigia e manca sempre... cosa?
+= Un oggetto che si mette in valigia.
+5 Caricabatterie ~ caricatore, cavo del telefono, carica batterie :: È ancora attaccato alla presa di casa.
+5 Spazzolino ~ spazzolino da denti, dentifricio :: L'ultima cosa usata è la prima scordata.
+4 Mutande ~ biancheria, slip, intimo, calzini, calze :: Ne avevi contate sette. Per dieci giorni.
+4 Costume ~ costume da bagno, bikini :: In montagna invece c'era.
+3 Pigiama :: Una maglietta vecchia e via.
+3 Crema solare ~ protezione solare, crema, doposole :: Te ne accorgi alle sei di sera, rosso.
+3 Ciabatte ~ infradito, sandali, scarpe :: Doccia in punta di piedi.
+3 Medicine ~ farmaci, aspirina, cerotti :: Al loro posto hai tre felpe.
+2 Occhiali ~ occhiali da sole, lenti a contatto :: Li avevi sulla testa.
+2 Felpa ~ maglione, giacca, golfino :: «Tanto fa caldo.» Prima sera: dodici gradi.
+2 Phon ~ asciugacapelli, spazzola, pettine, shampoo :: Quello dell'albergo soffia sospiri.
+2 Documenti ~ carta d'identità, passaporto, patente :: Qui non fa più tanto ridere.
+1 Adattatore ~ spina, presa, ciabatta elettrica :: Le prese degli altri hanno sempre un dente in più.
+1 Tappi per le orecchie ~ tappi, mascherina per dormire, cuscino :: La camera dà sul bar.
+1 Forbicine ~ tagliaunghie, pinzette, filo da cucire, ago :: Ti servono solo quando non le hai.
+* Dieci magliette e zero mutande: il bagaglio medio dell'ottimista.
+@ lo spazzolino | il cavo del telefono > Caricabatterie | la ciabatta elettrica > Adattatore | il vulcano
+
+## spiaggia-vento | natura | oggetti-che-volano | 1 | 22222
+Folata di vento in spiaggia. Cosa vedi volare via?
+= Una cosa leggera o larga che si trova in spiaggia.
+5 Ombrellone ~ ombrelloni, ombrello :: Rotola, prende velocità, sceglie una vittima.
+5 Cappello ~ cappellino, cappello di paglia, berretto :: Lo insegui e lui accelera.
+4 Asciugamano ~ telo, telo mare, asciugamani :: Atterra sempre sui vicini.
+4 Pallone ~ palla, pallone gonfiabile :: Direzione Croazia.
+4 Materassino ~ gonfiabile, canotto, ciambella, salvagente, fenicottero :: Vuoto e leggero: un aquilone.
+3 Sabbia ~ granelli, polvere :: Dritta nella tua pesca.
+3 Sacchetto ~ busta, sacchetto di plastica, cartacce, carta :: Rincorrilo: il mare ringrazia.
+3 Giornale ~ rivista, cruciverba, pagine, settimana enigmistica :: Ogni pagina prende la sua strada.
+2 Pareo ~ vestito, copricostume, maglietta :: Molto cinematografico.
+2 Tenda ~ tendina, gazebo :: Quella che avevi appena finito di montare.
+2 Piatti di plastica ~ piatti, bicchieri, tovaglioli, bicchiere :: Il pranzo ha deciso di viaggiare.
+2 Aquilone :: Finalmente, dopo due ore di tentativi.
+1 Parrucchino ~ parrucca, toupet, capelli finti :: Nessuno ha visto niente.
+1 Gabbiano ~ gabbiani, uccello :: Fermo in aria con la tua focaccia.
+1 Scontrino del bar ~ scontrino, soldi, banconota, banconote :: Cinquanta euro che imparano a volare.
+* La base dell'ombrellone resta sempre lì, fedele, senza ombrellone.
+@ l'ombrellone | il fenicottero gonfiabile > Materassino | la busta > Sacchetto | la montagna
+
+## ascensore-fermo | citta | attesa-insieme | 2 | 22221
+L'ascensore si blocca con uno sconosciuto. Cosa fai per primo?
+= Una reazione possibile dentro un ascensore fermo.
+5 Premo l'allarme ~ allarme, campanella, tasto dell'allarme, suono l'allarme :: L'unico tasto che nessuno aveva mai toccato.
+5 Schiaccio tutti i tasti ~ tasti, pulsanti, bottoni, premo i pulsanti :: Funziona zero volte su mille, si fa lo stesso.
+4 Prendo il telefono ~ telefono, cellulare, chiamo aiuto, chiamo i pompieri, chiamo :: Una tacca. Anzi, nessuna.
+4 Vado nel panico ~ panico, urlo, grido, ansia, piango :: Dignitosamente, all'inizio.
+3 Sorrido imbarazzato ~ sorrido, sorriso, rido, risata :: Il sorriso con le labbra strette.
+3 Faccio conversazione ~ parlo, chiacchiero, mi presento, parlo del tempo, faccio amicizia :: «E lei a che piano...?»
+3 Aspetto ~ aspettare, sto fermo, niente, resto calmo, respiro :: Fissando i numeri come se servisse.
+2 Do la colpa a qualcuno ~ colpa, mi lamento, protesto, amministratore :: L'amministratore, sempre lui.
+2 Mi siedo ~ mi siedo a terra, sedersi :: Hai già accettato il tuo destino.
+2 Busso alla porta ~ busso, forzo la porta, apro le porte :: Visto in un film, mai riuscito.
+1 Leggo la targhetta ~ targhetta, quante persone tiene, portata, capienza :: Sei persone, 480 chili. Fai due conti.
+1 Salto ~ saltare, saltello :: Il contrario di quello che serve.
+1 Condivido le merendine ~ merendine, cibo, divido il cibo, spesa :: Con la spesa in mano sei il re dell'ascensore.
+1 Mi guardo allo specchio ~ specchio, selfie, mi sistemo i capelli :: Se vengono i pompieri, almeno.
+* Il pulsante per chiudere le porte dà una soddisfazione che spesso non ha effetti.
+@ suono l'allarme | chiamo i pompieri > Prendo il telefono | sto zitto e aspetto > Aspetto | vado al mare
+
+## riunione-video | lavoro | videochiamata | 1 | 22222
+Riunione in video, telecamera spenta. Cosa stai facendo davvero?
+= Qualcosa che si fa di nascosto durante una riunione.
+5 Cucino ~ cucina, preparo il pranzo, sugo, pasta :: Il soffritto si sente dal microfono.
+5 Guardo il telefono ~ telefono, cellulare, social, instagram, messaggi :: Due schermi, zero attenzione.
+4 Mangio ~ mangiare, colazione, pranzo, merenda, spuntino :: Patatine a microfono spento, si spera.
+4 Dormo ~ dormire, pisolino, a letto, letto, riposo :: «Scusate, problemi di connessione.»
+3 Lavo i piatti ~ piatti, pulizie, pulisco, riordino, sistemo casa :: Mai avuta una casa così pulita.
+3 Stendo i panni ~ panni, bucato, lavatrice, stiro :: Con le cuffie sembri un pilota.
+3 Gioco ~ videogioco, solitario, giochino, partita :: Il solitario è nato per questo.
+3 Lavoro ad altro ~ lavoro, rispondo alle mail, mail, altro lavoro :: Quello vero, dicono.
+3 Guardo una serie ~ serie, film, netflix, televisione, tv, video :: Annuisci nei momenti sbagliati.
+2 Sono in bagno ~ bagno, doccia, mi lavo, mi vesto :: Attenzione estrema al tasto muto.
+2 Faccio la spesa ~ spesa, supermercato, compro online, shopping, acquisti :: «Vi sento un po' lontani.»
+2 Passeggio ~ cammino, porto fuori il cane, cane, passeggiata :: Riunione in movimento, molto moderno.
+1 Mi depilo ~ ceretta, barba, mi faccio la barba, unghie, smalto, trucco :: Tanto parla sempre lui.
+1 Ginnastica ~ sport, esercizi, yoga, cyclette :: Il fiatone è entusiasmo per il progetto.
+1 Cerco un altro lavoro ~ annunci, curriculum, colloquio, altro lavoro online :: Alla fine sei ispirato.
+* La frase più detta in riunione resta «sei in muto».
+@ cucino | porto a spasso il cane > Passeggio | un film > Guardo una serie | l'eclissi
+
+## compito-scusa | lavoro | scuse-scuola | 1 | 22222
+Non hai fatto i compiti. Quale scusa tiri fuori?
+= Una scusa che si può dire a un insegnante.
+5 L'ho lasciato a casa ~ dimenticato a casa, quaderno a casa, a casa, dimenticato il quaderno :: Sempre al sicuro, sul tavolo.
+5 Stavo male ~ malato, febbre, mal di testa, mal di pancia, influenza :: Guarito esattamente stamattina.
+4 Il cane l'ha mangiato ~ cane, mangiato dal cane, gatto :: Anche chi non ha un cane.
+4 Non ho capito ~ non sapevo farli, troppo difficili, non li ho capiti :: Vera, quindi la meno creduta.
+3 Non lo sapevo ~ non li avevo segnati, ero assente, assente, diario :: Nessuno l'aveva scritto sul gruppo. Nessuno.
+3 Problemi di famiglia ~ famiglia, parenti, nonna, impegni familiari, visita :: Una nonna può stare male sei volte l'anno.
+3 Internet non andava ~ internet, wifi, connessione, computer rotto, computer, stampante :: La stampante, eterna colpevole.
+2 Avevo allenamento ~ allenamento, sport, partita, calcio, danza, palestra :: Lo sport insegna la disciplina.
+2 È andata via la luce ~ luce, corrente, blackout :: Solo nella tua via, solo nella tua stanza.
+2 Ho perso il libro ~ libro, perso il quaderno, perso lo zaino :: Lo ritrovi a giugno.
+1 Li ho fatti ma sbagliati ~ altra pagina, pagina sbagliata, esercizi sbagliati, esercizio sbagliato :: Pagina 48 invece di 84. Mossa da maestro.
+1 Mio fratello ci ha scritto sopra ~ fratello, fratellino, sorella, sorellina :: Un colpevole che non può difendersi.
+1 Sciopero ~ protesta, sono contrario ai compiti :: Coraggioso, dura poco.
+* La scusa migliore è corta. Alla terza frase il cane ha già cambiato razza due volte.
+@ avevo la febbre | è colpa del wifi > Internet non andava | non ho capito > Non ho capito | un tramonto
+
+## pizza-ultima | cibo | dividere-il-cibo | 2 | 22222
+Resta l'ultima fetta. Cosa dici per prenderla senza sembrare ingordo?
+= Una frase o una mossa per avere l'ultima fetta.
+5 La volete voi? ~ la vuole qualcuno, qualcuno la vuole, chi la vuole :: La mano è già a metà strada.
+4 Facciamo a metà ~ metà, dividiamo, la dividiamo :: Metà di una fetta, poi metà della metà.
+4 È un peccato buttarla ~ peccato, non si butta, spreco, non sprechiamo il cibo :: Ecologia applicata.
+4 Tanto si raffredda ~ si raffredda, fredda poi è cattiva, fredda :: Un atto di pietà verso la pizza.
+3 Se nessuno la vuole ~ nessuno la vuole, se non la vuole nessuno, la prendo io :: Pausa di mezzo secondo, legale.
+3 Ho mangiato poco ~ poco, non ho pranzato, ho fame, sono a digiuno, digiuno :: Con sette bordi nel piatto.
+3 Ce la giochiamo ~ morra cinese, sasso carta forbici, pari o dispari, sorteggio, gara :: Sport nazionale a tavola.
+2 Guarda là ~ distrazione, guarda dietro di te, distraggo :: Infantile. Funziona.
+2 Ho pagato io ~ pago io, offro io, conto :: Argomento pesante, usare con cura.
+2 È per il cane ~ cane, la porto a casa, la porto a mia madre :: Il cane non la vedrà mai.
+1 La assaggio soltanto ~ assaggio, un morso, solo un morso :: Un morso strategico e nessuno la vuole più.
+1 È il mio compleanno ~ compleanno :: Tre volte l'anno, secondo i calcoli.
+1 Ci starnutisco sopra ~ starnuto, starnutisco, la lecco, leccata :: La strategia definitiva. Non fatelo.
+* Chi dice «la volete voi?» vuole soltanto un no.
+@ facciamo a metà | sasso carta forbici > Ce la giochiamo | la prendo io > Se nessuno la vuole | quarantadue
+
+## bancone-bar | cibo | colazione | 1 | 22212
+Al bar, di prima mattina. Cosa ordina quello con molta fretta?
+= Qualcosa che si ordina al banco di un bar.
+5 Caffè ~ espresso, caffè al volo, caffè normale :: Tre sorsi, scottatura compresa.
+4 Cornetto ~ brioche, croissant, cornetto vuoto :: Mangiato già camminando.
+4 Cappuccino ~ cappuccio, cappuccio tiepido :: Tiepido, se la fretta è vera.
+3 Caffè macchiato ~ macchiato, macchiato caldo, marocchino :: Un cappuccino che non ha tempo.
+3 Caffè ristretto ~ ristretto, caffè corto :: Meno gocce, meno secondi.
+3 Caffè da portar via ~ asporto, take away, bicchierino di carta, da portar via :: Il coperchio che scotta le dita.
+3 Spremuta ~ spremuta d'arancia, succo, succo di frutta :: E lì la fretta si ferma: tre arance da tagliare.
+2 Bicchiere d'acqua ~ acqua, acqua del rubinetto :: Gratis e velocissimo.
+2 Caffè doppio ~ doppio espresso, doppio, due caffè :: Dormito male, si vede.
+2 Panino ~ toast, tramezzino, pizzetta :: Colazione e pranzo in un colpo solo.
+2 Decaffeinato ~ orzo, ginseng, caffè d'orzo, caffè al ginseng, tè :: Fretta sì, tachicardia no.
+1 Il conto ~ scontrino, lo scontrino prima, conto :: Paga prima, beve dopo, scappa in mezzo.
+1 Caffè freddo ~ shakerato, caffè shakerato, granita :: Non c'è da aspettare che si raffreddi. Logico.
+1 Caramella ~ caramelle, gomma, cicca, chewing gum, mentina :: Il pasto di chi è già in ritardo.
+* Il caffè più veloce è quello bevuto in piedi con la moneta già sul banco.
+@ un caffè | doppio espresso > Caffè doppio | un orzo > Decaffeinato | la bicicletta
+
+## matrimonio-noia | amici | feste | 2 | 22222
+Al matrimonio qualcuno rovina il momento. Che cosa è successo?
+= Un incidente che può capitare a un matrimonio.
+5 Squilla un telefono ~ telefono, cellulare, suoneria :: Proprio sul sì.
+4 Mancano gli anelli ~ anelli, fedi, dimenticato le fedi, perso gli anelli :: Il testimone si tocca tutte le tasche.
+4 Un ubriaco parla ~ ubriaco, discorso dell'ubriaco, zio ubriaco, zio :: Lo zio ha preso il microfono.
+4 Un bambino piange ~ bambino, pianto, bambino urla, neonato :: Acustica della chiesa: eccellente.
+4 Lo sposo non arriva ~ sposo in ritardo, sposa in ritardo, ritardo, sposa scappa, fuga :: Venti minuti sono tradizione, quaranta no.
+3 Piove ~ pioggia, temporale, diluvio, vento :: «Sposa bagnata», ripetuto da duecento persone.
+3 L'ex si presenta ~ ex, arriva l'ex, ex fidanzato, ex fidanzata :: Invitato da chi? Silenzio.
+3 Cade la torta ~ torta, la torta crolla :: Tre piani, un secondo.
+3 Qualcuno cade ~ inciampa, caduta, sposa inciampa, scivola :: Il velo lungo era un'idea magnifica.
+2 Si strappa il vestito ~ vestito strappato, vestito macchiato, macchia, vino sul vestito :: Vino rosso, bersaglio bianco.
+2 Qualcuno sviene ~ svenimento, sviene la sposa, svenuto :: Caldo, tacchi e digiuno.
+2 Una dice di no ~ dice no, no all'altare, si oppone, qualcuno si oppone :: Si è sentito anche in sacrestia.
+1 Un'invitata in bianco ~ invitata vestita di bianco, vestito bianco, ospite in bianco :: La sposa sorride. Troppo.
+1 Il cane mangia il bouquet ~ cane, cane degli sposi, gatto, piccioni, piccione :: Portava gli anelli. Portava.
+1 Manca la musica ~ musica sbagliata, canzone sbagliata, salta la corrente, microfono fischia :: Parte la sigla di un cartone.
+* Tutti ricorderanno solo quello, tra vent'anni. Quindi in fondo è un regalo.
+@ squilla un cellulare | lo zio ubriaco > Un ubriaco parla | vestito macchiato > Si strappa il vestito | il fuorigioco
+
+## cinema-fastidio | spettacolo | rumori | 1 | 22221
+Al cinema c'è sempre quello che dà fastidio. Cosa fa?
+= Un comportamento che disturba chi guarda il film.
+5 Usa il telefono ~ telefono, cellulare, schermo acceso, messaggi :: Un faro da stadio in terza fila.
+5 Parla ~ parlare, chiacchiera, commenta, parla ad alta voce :: «Secondo me è stato lui.» Era lui.
+4 Mastica i popcorn ~ popcorn, mangia, mangia rumorosamente, mastica :: Solo nelle scene silenziose.
+4 Dà calci al sedile ~ calci, calcia la poltrona, sedile :: Massaggio non richiesto.
+3 Racconta il finale ~ spoiler, spoilera, finale, dice come finisce :: Reato morale.
+3 Scarta le caramelle ~ caramelle, carta delle caramelle, scarta, sacchetto :: Una caramella, quattro minuti di carta.
+3 Si alza sempre ~ si alza, va in bagno, bagno, passa davanti :: Dal posto più centrale di tutti.
+2 Arriva in ritardo ~ ritardo, entra dopo, entra tardi :: E cerca il posto con la torcia.
+2 Ride nel momento sbagliato ~ ride, risate, ride forte :: La scena era un funerale.
+2 È altissimo ~ testa alta, cappello, si siede davanti, capelli :: Non è colpa sua. Però.
+2 Si bacia ~ si baciano, pomicia, coppia che si bacia :: C'è più trama in ottava fila.
+1 Russa ~ dorme, russare, si addormenta :: Almeno il film gli concilia il sonno.
+1 Si toglie le scarpe ~ scarpe, piedi, piedi sul sedile :: L'effetto speciale non previsto.
+1 Tossisce ~ tosse, starnutisce, starnuti :: Una colonna sonora tutta sua.
+1 Fa domande ~ domande, chiede chi è quello, chiede cosa succede :: «Ma quello chi è?» Il protagonista.
+* Il pacchetto di caramelle si apre piano per rispetto. È la cosa peggiore che si possa fare.
+@ parla | commenta ad alta voce > Parla | dorme > Russa | pianta un albero
+
+## frigo-ufficio | lavoro | cibo-altrui | 1 | 22221
+Frigo dell'ufficio: cosa sparisce anche con il nome scritto sopra?
+= Qualcosa da mangiare o da bere che si tiene in un frigo comune.
+5 Yogurt ~ yoghurt, vasetto di yogurt :: Il più rubato, in assoluto silenzio.
+4 Pranzo ~ schiscetta, vaschetta, contenitore, pasta fredda, insalata di riso :: Il contenitore torna vuoto. Lavato, a volte.
+4 Acqua ~ bottiglia d'acqua, bottiglietta d'acqua, bottiglietta :: «Pensavo fosse di tutti.»
+4 Bibita ~ coca cola, aranciata, lattina, succo, tè freddo :: Lattina aperta, colpevole ignoto.
+3 Dolce ~ torta, tiramisù, fetta di torta, budino, crostata :: Resta un angolino, per educazione.
+3 Cioccolato ~ cioccolata, cioccolatini, barretta, merendina :: Un quadretto al giorno, da tutti.
+3 Panino ~ tramezzino, piadina, toast :: Serve coraggio. C'è chi ce l'ha.
+3 Latte ~ latte per il caffè, panna :: Un goccio a testa per dodici teste.
+2 Frutta ~ mela, banana, fragole, uva :: Un chicco d'uva non è furto. Quaranta sì.
+2 Birra ~ birre, vino, spumante, prosecco :: Quella del compleanno di marzo.
+2 Formaggio ~ mozzarella, formaggini, parmigiano :: Il profumo faceva da guardia.
+2 Salsa ~ maionese, ketchup, senape, condimento, olio :: Condimento in comune, per consuetudine.
+1 Il biglietto col nome ~ etichetta, biglietto, post-it, nome :: Via la prova, via il problema.
+1 Medicina ~ medicine, collirio, fermenti lattici, sciroppo :: Qualcuno oggi ha avuto una sorpresa.
+1 Gelato ~ gelati, ghiaccio, ghiaccioli :: Dal congelatore non è mai tornato nessuno.
+* Un foglietto con «ci ho sputato dentro» riceve quasi sempre risposta: «anch'io».
+@ lo yogurt | la mia schiscetta > Pranzo | i cubetti di ghiaccio > Gelato | la stampante
+
+## entri-per-il-latte | citta | comprare-per-sbaglio | 1 | 22222
+Entri per comprare il latte. Con cosa esci?
+= Qualcosa che si compra al supermercato.
+5 Patatine ~ chips, schifezze, snack, salatini :: Erano proprio lì.
+5 Biscotti ~ merendine, merendina, wafer :: Il corridoio ti ha guardato.
+4 Cioccolato ~ cioccolata, tavoletta, cioccolatini, nutella :: Alla cassa, all'altezza degli occhi.
+4 Birra ~ birre, vino, bottiglia di vino, alcolici :: Era in offerta, dici.
+3 Pane ~ focaccia, pizza bianca, grissini :: Il profumo è un trucco. Funziona.
+3 Gelato ~ gelati, vaschetta di gelato :: Adesso devi correre a casa.
+3 Affettati ~ prosciutto, salame, salumi, formaggio, mozzarella :: «Un etto.» Diventa due e mezzo.
+3 Detersivo ~ detersivi, carta igienica, sapone, tre per due, offerta :: Scorta fino al prossimo millennio.
+2 Frutta ~ mele, banane, verdura, insalata :: Per bilanciare il carrello.
+2 Pizza surgelata ~ surgelati, pizza, bastoncini, sofficini :: La cena si è decisa da sola.
+2 Gomme ~ caramelle, chewing gum, cicche, mentine :: L'ultima trappola prima dell'uscita.
+2 Una pianta ~ pianta, fiori, basilico, piantina :: Il basilico dura cinque giorni, lo sai anche tu.
+1 Un paio di calzini ~ calzini, ciabatte, mutande, pigiama :: Corsia misteriosa in mezzo ai surgelati.
+1 Un trapano ~ trapano, attrezzi, gonfiabile, tenda, muta da sub :: Le offerte del giovedì sono così.
+1 Niente ~ a mani vuote, senza latte, senza niente :: Il latte lo hai scordato, ovviamente.
+x Il latte ~ latte, latte fresco :: Magari. Quello è l'unico che hai dimenticato.
+* Senza lista e con la fame: la combinazione che paga gli stipendi.
+@ patatine | una bottiglia di vino > Birra | il latte > escluso | una cascata
+
+## salta-la-luce | casa | al-buio | 1 | 22222
+Salta la luce. Contro cosa sbatti andando al contatore?
+= Qualcosa che si trova in casa e che può essere sulla strada.
+5 Spigolo del letto ~ letto, gamba del letto, mignolo, spigolo :: Il mignolo lo trova sempre.
+5 Tavolino ~ tavolo, tavolino basso, spigolo del tavolo :: Altezza stinco, progettato apposta.
+4 Sedia ~ sedie, sgabello, poltrona :: Chi l'ha spostata? Tu.
+4 Porta ~ stipite, porta socchiusa, anta :: Di taglio, sul naso.
+3 Muro ~ parete, angolo, spigolo del muro :: Eppure ci abiti da dieci anni.
+3 Giocattolo ~ mattoncino, lego, giocattoli, giochi :: Un mattoncino sotto il piede nudo. Silenzio, prego.
+3 Comodino ~ comò, cassettiera, mobiletto, armadio :: Cade anche il bicchiere d'acqua.
+3 Divano ~ schienale del divano, bracciolo :: Almeno questo è morbido.
+2 Scarpe ~ scarpa, ciabatta, ciabatte :: Quelle che dovevi mettere a posto.
+2 Gatto ~ cane, coda del gatto :: Lui ci vedeva benissimo.
+2 Un'altra persona ~ persona, qualcuno, mamma, marito, moglie, coinquilino :: Due urli, stesso istante.
+2 Stendino ~ stendibiancheria, secchio, asse da stiro :: Crolla con un certo stile.
+1 Lampada ~ lampadario, piantana, abat-jour :: L'ironia non sfugge a nessuno.
+1 Pianta ~ vaso, vaso di fiori, albero di natale :: Terra ovunque, ma al buio non si vede.
+1 Aspirapolvere ~ robot, robot aspirapolvere, scopa :: Fermo lì in mezzo, senza corrente anche lui.
+? mobile qualsiasi, mobili > Comodino; Tavolino
+* Il telefono con la torcia lo avevi in tasca. Se ne accorgono tutti dopo.
+@ il tavolino | la gamba del letto > Spigolo del letto | il cane > Gatto | la nebbia
+
+## tifoso-scaramantico | sport | tifosi | 1 | 22212
+Finale in TV: cosa fa il tifoso scaramantico per non perdere?
+= Un rito o una fissazione da tifoso.
+5 Mette la stessa maglia ~ maglia, stessa maglietta, maglietta fortunata, sciarpa, sciarpa della squadra :: Mai lavata da aprile.
+5 Si siede allo stesso posto ~ stesso posto, posto, stesso divano, non si muove, sedia :: Alzarsi a prendere l'acqua costa un gol.
+4 Tocca ferro ~ ferro, fa le corna, si tocca :: Discretamente, come tutti.
+4 Non guarda i rigori ~ non guarda, si gira, chiude gli occhi, rigori, esce dalla stanza :: Li sente dal vicino, mezzo secondo prima.
+3 Tiene un oggetto portafortuna ~ portafortuna, amuleto, cornetto rosso, cornetto, quadrifoglio :: Il corno deve essere regalato, sia chiaro.
+3 Prega ~ preghiera, segno della croce, santino, santo :: Anche chi non entra in chiesa dal battesimo.
+3 Vieta di dire che si vince ~ non lo dice, non dice che si vince, non parla, silenzio, zitto :: Guai a chi dice «è fatta».
+2 Mangia sempre la stessa cosa ~ stesso cibo, stessa pizza, mangia, stessa birra :: La margherita della semifinale, identica.
+2 Incrocia le dita ~ dita incrociate, dita :: Per novanta minuti: crampi.
+2 Caccia l'ospite che porta male ~ caccia l'amico, porta male, iettatore, amico che porta sfortuna :: Con affetto, sul pianerottolo.
+1 Spegne la televisione ~ spegne la tv, spegne, toglie il volume, volume, audio :: Se non la guardo, vinciamo.
+1 Si rade la testa ~ promessa, voto, capelli, tinge i capelli, si rasa :: Promessa fatta al settantesimo, rimpianta il lunedì.
+1 Indossa i calzini spaiati ~ calzini, calzino, mutande, stesse mutande, mutande fortunate :: Meglio non chiedere quali.
+* Quando si vince è stato il rito. Quando si perde, qualcuno si è mosso.
+@ la maglia fortunata | stessi posti sul divano > Si siede allo stesso posto | non parla > Vieta di dire che si vince | il teorema
+
+## palestra-prima | sport | propositi | 1 | 22222
+Primo giorno di palestra. Cosa fai pur di sembrare esperto?
+= Un gesto che si fa o si finge in palestra.
+5 Mi guardo allo specchio ~ specchio, posa, muscoli, mostro i muscoli :: Con aria critica.
+4 Copio gli altri ~ copio, imito, guardo gli altri, osservo :: Con tre secondi di ritardo.
+4 Carico troppi pesi ~ pesi, troppo peso, manubri, bilanciere :: Il domani arriva, e si siede con te.
+4 Faccio stretching ~ stretching, riscaldamento, allungamento, mi riscaldo :: Dura mezz'ora. È tutto l'allenamento.
+3 Metto le cuffie ~ cuffie, musica, auricolari :: Non parte niente, ma fa concentrazione.
+3 Tapis roulant ~ corro, corsa, cyclette, tappeto :: L'unica macchina che si capisce.
+3 Bevo dalla borraccia ~ borraccia, acqua, bevo, integratore, proteine :: Ogni quaranta secondi.
+3 Mi vesto da atleta ~ vestiti nuovi, completo, tuta, scarpe nuove, abbigliamento :: Il cartellino spunta da dietro.
+2 Annuisco ~ faccio finta di capire, annuire, dico di sì, sì all'istruttore :: «Certo, i dorsali.» Quali?
+2 Metto l'asciugamano sul collo ~ asciugamano, asciugamano al collo :: Accessorio che dice: vengo da anni.
+2 Faccio un selfie ~ selfie, foto, storia :: Prova depositata, si può tornare a casa.
+2 Trattengo la pancia ~ pancia, tiro dentro la pancia, petto in fuori :: L'esercizio più lungo della giornata.
+1 Regolo un attrezzo a caso ~ regolo, sistemo l'attrezzo, attrezzo, leva :: Alzi, abbassi, fai no con la testa.
+1 Faccio versi ~ gemiti, urlo, sbuffo, soffio, verso :: Con due chili per mano.
+1 Do consigli ~ consigli, spiego, correggo qualcuno :: A quello che lo fa di mestiere.
+* L'attrezzo che stai usando al contrario è quasi sempre quello per le gambe.
+@ mi guardo allo specchio | una foto > Faccio un selfie | corro > Tapis roulant | cuocio il pane
+
+## password | tecnologia | password | 2 | 22222
+Password nuova da inventare in fretta. Da cosa parti?
+= Un dato o un'idea da cui nasce una password.
+5 Data di nascita ~ compleanno, anno di nascita, nascita :: La indovina chiunque ti faccia gli auguri.
+5 Il mio nome ~ nome, cognome, nome e cognome, iniziali :: Con un uno in fondo, per sicurezza.
+4 Nome del cane ~ cane, gatto, nome del gatto, animale domestico :: Tre anni fa era un segreto.
+4 123456 ~ 1234, uno due tre, 12345, numeri in fila :: Accetta anche i ladri.
+3 Nome dei figli ~ figlio, figlia, figli, fidanzato, fidanzata, moglie, marito, persona amata :: Romantico, finché dura.
+3 La vecchia password ~ vecchia, stessa password, quella di prima, solita password :: Con un punto esclamativo nuovo.
+3 Squadra del cuore ~ squadra, calcio, calciatore :: Più l'anno dell'ultimo scudetto. Quindi vecchia.
+2 Città ~ paese, città natale, luogo, vacanza :: Il paese dei nonni, tutto minuscolo.
+2 Password ~ la parola password, parola password :: Così non la dimentichi. Nemmeno gli altri.
+2 Tasti a caso ~ caso, a caso, tasti vicini, qwerty :: Ottima. Mai più ricordata.
+2 Cibo preferito ~ cibo, pizza, piatto preferito :: Carbonara2024 è già presa.
+1 Una canzone ~ canzone, titolo di una canzone, cantante, verso di una canzone :: La canti mentre la scrivi. In ufficio.
+1 Quello che vedo sul tavolo ~ oggetto sul tavolo, oggetto, tavolo, scrivania, penna :: Graffetta!Tazza7 è meglio di quanto sembri.
+1 Una parolaccia ~ parolaccia, insulto, imprecazione :: È già il quinto tentativo.
+1 Targa della macchina ~ targa, macchina, auto :: Facile da copiare, difficile da sbagliare.
+* Tre parole a caso messe in fila resistono molto meglio del cane con un uno in fondo.
+@ il compleanno | la mia squadra > Squadra del cuore | qwerty > Tasti a caso | il bucato
+
+## gruppo-famiglia | tecnologia | chat | 1 | 22222
+Cosa arriva ogni mattina nella chat di famiglia?
+= Qualcosa che si manda in una chat.
+5 Buongiorno ~ buongiornissimo, immagine del buongiorno, saluto, buona giornata :: Con caffè, fiore e tramonto. Insieme.
+4 Foto dei nipoti ~ nipoti, foto dei bambini, foto, bambini, nipotino :: Sfocata, bellissima.
+4 Messaggio vocale ~ vocale, audio, nota vocale :: Quattro minuti, trenta secondi di respiro.
+4 Notizia falsa ~ bufala, notizia, catena, fake news, articolo :: «Inoltrato molte volte.»
+4 Faccina ~ faccine, emoji, cuore, pollice, cuoricino :: Il pollice in su che chiude ogni discorso.
+3 Meteo ~ tempo, allerta meteo, che tempo fa, pioggia :: Porta l'ombrello, che qui piove. A 600 chilometri.
+3 Cosa si mangia ~ pranzo, menù, chi viene a pranzo, domenica, cosa cucino :: Organizzazione da vertice internazionale.
+3 Adesivo ~ sticker, gif, meme, video divertente, vignetta :: Uno spiritoso c'è in ogni famiglia.
+2 Preghiera ~ santo del giorno, santo, santino, frase religiosa :: Oggi è San Qualcuno, auguri.
+2 Messaggio per sbaglio ~ sbagliato, messaggio sbagliato, lista della spesa, spesa :: «Compra il prezzemolo.» Era per lui.
+2 Foto del cane ~ cane, gatto, foto del gatto :: Il parente preferito.
+2 Domanda sul telefono ~ aiuto col telefono, come si fa, password, problema al telefono :: Risponde sempre lo stesso.
+1 Domanda «chi sei?» ~ chi sei, chi è questo numero, numero nuovo :: È lì da due anni.
+1 Oroscopo ~ segno, stelle, oroscopo del giorno :: Venere non risponde ai vocali.
+1 Uno che esce dal gruppo ~ abbandona il gruppo, esce, è uscito, lascia il gruppo :: Se ne parlerà a Natale.
+* Il «buongiornissimo» è un genere letterario tutto nostro.
+@ il buongiorno | un audio di cinque minuti > Messaggio vocale | le foto > Foto dei nipoti | un camion
+
+## notte-campeggio | natura | rumori | 2 | 22222
+In tenda, di notte, senti un rumore. Cosa speri che sia?
+= Qualcosa di innocuo che può fare rumore vicino a una tenda.
+5 Vento ~ aria, brezza :: Il vento non ha mai avuto unghie. Giusto?
+4 Un amico ~ amico, compagno di tenda, qualcuno che va in bagno, vicino di tenda :: Con le ciabatte a chilometro zero.
+4 Gatto ~ gatto randagio, gattino :: Cerca il tonno. Lo troverà.
+4 Pioggia ~ gocce, goccia, acqua :: Meglio bagnati che sbranati.
+3 Foglie ~ foglia, rami, ramo, ramoscello, albero :: Quel passo... era un ramo. Un ramo.
+3 Riccio ~ ricci :: Piccolissimo, rumorosissimo.
+3 Uccello ~ gufo, civetta, uccellino :: Il gufo fa solo il suo lavoro.
+3 Il mio stomaco ~ stomaco, pancia, fame :: La cena era un wurstel freddo.
+2 Topo ~ topolino, scoiattolo, ghiro :: Speranza al ribasso.
+2 Cane ~ cane del vicino, cagnolino, cane del campeggio :: Se ha il collare, si respira.
+2 Rana ~ rane, rospo, grilli, grillo, cicala :: Orchestra completa, niente assoli.
+2 Uno che russa ~ russa, russare, qualcuno russa :: Pericolo solo per il sonno.
+1 Il telo della tenda ~ telo, tenda, cerniera, corda della tenda :: Sbatteva da ieri, ma ieri c'era il sole.
+1 La mia immaginazione ~ immaginazione, niente, sogno, un sogno, fantasia :: La risposta che ti ripeti fino all'alba.
+1 Mucca ~ mucche, pecora, pecore, capra, asino :: Sei accampato in casa sua.
+x Lupo ~ orso, cinghiale, lupi, serpente :: Chiedevamo cosa speri, non cosa temi.
+* Al buio ogni rumore cresce di tre taglie. La mattina dopo era quasi sempre una foglia.
+@ il vento | gocce di pioggia > Pioggia | un cinghiale > escluso | il divano
+
+## animale-appena-sveglio | natura | animali-paragoni | 1 | 22222
+Quale animale ti ricorda qualcuno appena sveglio?
+= Un animale che si può paragonare a una persona assonnata.
+5 Orso ~ orsa, orso in letargo, grizzly :: Grugnisce e cerca zucchero.
+5 Bradipo ~ bradipi :: Una mano verso la sveglia, arrivo previsto giovedì.
+4 Gatto ~ gatta, gattino, micio :: Si stira, ti guarda male, torna a dormire.
+3 Marmotta ~ ghiro, tasso :: Il ghiro in realtà si è già riaddormentato.
+3 Leone ~ leonessa, criniera :: Per i capelli, non per il coraggio.
+3 Panda ~ koala :: Occhiaie comprese nel prezzo.
+3 Gufo ~ civetta, pipistrello, barbagianni :: Alle sette vorrebbe andare a letto.
+2 Cane ~ cagnolino, cane bagnato, bulldog, carlino :: Le pieghe del cuscino sono identiche.
+2 Tartaruga ~ lumaca, testuggine, chiocciola :: Esce dal piumone un pezzo alla volta.
+2 Riccio ~ istrice, porcospino :: Non toccare prima del caffè.
+2 Elefante ~ ippopotamo, rinoceronte :: Lo senti arrivare in cucina.
+1 Talpa ~ talpe :: Occhi chiusi, mani avanti.
+1 Alpaca ~ lama, cammello :: Ciuffo storto e sguardo offeso.
+1 Fenicottero ~ cicogna, struzzo :: In equilibrio su una gamba, cercando i pantaloni.
+1 Gallo ~ gallina, uccellino, allodola :: Esistono anche quelli allegri. Attenzione.
+* Il ghiro può passare più di metà dell'anno in letargo: nessuno di noi è a quel livello.
+@ un orso | sembra un panda > Panda | porcospino > Riccio | il tostapane
+
+## treno-vicino | viaggi | vicino-di-posto | 1 | 22221
+Quattro ore di treno. Cosa fa il vicino di posto peggiore?
+= Un comportamento fastidioso in viaggio.
+5 Parla al telefono ~ telefona, telefono, telefonata, vivavoce, parla in vivavoce :: Ormai sai tutto del divorzio di Carla.
+5 Mangia cose puzzolenti ~ mangia, cibo che puzza, panino alla mortadella, frittata, uovo sodo :: L'uovo sodo delle nove del mattino.
+4 Chiacchiera ~ parla, attacca bottone, parla sempre, racconta la sua vita :: Tu hai le cuffie. Lui no.
+4 Russa ~ dorme, dorme e russa, si addormenta :: Regolare come i binari.
+4 Occupa il bracciolo ~ bracciolo, gomito, si allarga, occupa spazio, gambe larghe :: Conquista territoriale silenziosa.
+3 Si toglie le scarpe ~ scarpe, piedi, piedi scalzi, puzza di piedi :: Quattro ore diventano otto.
+3 Musica senza cuffie ~ musica, video senza cuffie, volume alto, video :: Bella canzone. Ora basta.
+3 Si addormenta sulla mia spalla ~ spalla, testa sulla spalla, si appoggia :: Imbarazzante, ma caldo.
+3 Si alza di continuo ~ si alza, bagno, va in bagno, si muove :: Tu sei sul lato corridoio, chiaramente.
+2 Sbircia il mio schermo ~ sbircia, legge il mio telefono, guarda il mio telefono, spia :: Ha riso alla tua battuta.
+2 Tossisce ~ tosse, starnutisce, raffreddore, starnuti :: Fazzoletto: assente.
+2 È seduto al mio posto ~ posto sbagliato, posto mio, ruba il posto :: «Ah, ma lei ha il biglietto?»
+1 Si taglia le unghie ~ unghie, si depila, si trucca :: È successo. A qualcuno è successo.
+1 Fa domande ~ domande, chiede dove siamo, chiede che fermata è :: «È questa Bologna?» Siamo a Roma.
+1 Apre il tavolino di colpo ~ tavolino, picchia sul tavolino, computer, tastiera :: Batte sulla tastiera come fosse un tamburo.
+* Il viaggio finisce, il racconto del vicino no: ti accompagna fino al taxi.
+@ russa | parla in vivavoce > Parla al telefono | si trucca > Si taglia le unghie | un arcobaleno
+
+## regalo-orribile | amici | regali | 1 | 22222
+Regalo orribile. Cosa dici mentre sorridi?
+= Una frase per nascondere la delusione.
+5 Bellissimo ~ che bello, stupendo, meraviglioso, bello :: Con la vocale un po' troppo lunga.
+5 Non dovevi ~ non dovevate, non era necessario, non serviva :: Finalmente una frase sincera.
+4 Grazie ~ grazie mille, grazie davvero, ti ringrazio :: Ripetuto tre volte, sempre più piano.
+4 Mi serviva proprio ~ mi serviva, proprio quello che mi serviva, proprio quello che volevo, ne avevo bisogno :: Un terzo portacandele, finalmente.
+3 Che pensiero carino ~ pensiero, basta il pensiero, conta il pensiero, gentile :: Il pensiero, infatti. Il resto no.
+3 Che originale ~ originale, particolare, interessante, diverso dal solito :: «Particolare» è una sentenza.
+3 Lo metto subito ~ lo provo, lo uso subito, lo indosso, domani lo metto :: Subito in fondo all'armadio.
+3 C'è lo scontrino? ~ scontrino, posso cambiarlo, lo cambio, taglia :: «Solo per la taglia, eh.»
+2 Che bel colore ~ colore, bei colori :: Almeno su quello non si mente.
+2 Dove l'hai trovato? ~ dove l'hai preso, trovato, dove l'hai comprato :: Così si sa dove non andare.
+2 So già dove metterlo ~ dove metterlo, so dove metterlo, lo metto in salotto :: Lo sai benissimo.
+2 Ce l'ho già ~ già ce l'ho, ne ho già uno, doppione :: Ottima scusa, se è credibile.
+1 Mi commuovo ~ piango, mi viene da piangere, sono senza parole, senza parole :: Tecnicamente è vero.
+1 Ti assomiglia ~ è proprio da te, tipico tuo, lo hai scelto tu :: Il complimento con la botola sotto.
+1 Lo regalerò con piacere ~ regalo riciclato, lo riciclo, lo regalo a un altro, riciclare :: Oddio, l'hai detto ad alta voce.
+* Più lunga è la «i» di «bellìììssimo», più in fretta finirà in cantina.
+@ non dovevi | posso cambiarlo? > C'è lo scontrino? | piango > Mi commuovo | la tangenziale
+
+## pranzo-dalla-nonna | cibo | pranzo-famiglia | 1 | 22222
+Pranzo dalla nonna: hai detto «sono pieno». Cosa ti mette nel piatto?
+= Qualcosa da mangiare che può arrivare dopo un pranzo lungo.
+5 Lasagne ~ lasagna, pasta al forno, bis di lasagne, altra pasta :: «Un quadratino.» È un mattone.
+5 Dolce ~ torta, tiramisù, crostata, biscotti fatti in casa :: Per il dolce c'è un altro stomaco.
+4 Polpette ~ polpetta, polpette al sugo :: Piccole. Quindi non contano.
+4 Frutta ~ mandarini, arancia, mela, clementine, uva :: «Mangia, che sgrassa.»
+3 Arrosto ~ carne, secondo, pollo, coniglio, bistecca :: Hai mangiato solo tre fette, sei sciupato.
+3 Patate al forno ~ patate, patatine, contorno :: Erano per tuo cugino. Tuo cugino si è arreso.
+3 Melanzane alla parmigiana ~ melanzane :: È verdura, dice.
+3 Frutta secca ~ noci, nocciole, mandorle, castagne :: Con lo schiaccianoci, si va per le lunghe.
+2 Formaggio ~ mozzarella, pecorino, scamorza :: Per pulire la bocca.
+2 Insalata ~ verdura, finocchio, finocchi, verdure :: L'unico finocchio che ha senso.
+2 Pane ~ scarpetta, pane per la scarpetta, pane e sugo :: Il sugo non si lascia, si offende.
+2 Un altro giro di tutto ~ bis, tutto, il bis, altro piatto :: Non era una domanda.
+1 Vaschetta da portare via ~ vaschetta, avanzi, contenitore, pacco per casa :: Tre chili. Per stasera, se ti viene fame.
+1 Brodo ~ brodino, minestra, minestrina, tortellini :: Leggero, per digerire il resto.
+1 Panettone ~ pandoro, colomba, uovo di pasqua :: È agosto.
+? parmigiana, parmigiano > Melanzane alla parmigiana; Formaggio
+? antipasto, primo > Lasagne; Un altro giro di tutto
+* In certe case «no, grazie» vuol dire «mezza porzione».
+@ le lasagne | il bis > Un altro giro di tutto | pandoro > Panettone | il cacciavite
+
+## fondo-borsa | oggetti | contenitori | 1 | 22222
+Cosa c'è in fondo alla borsa da almeno un anno?
+= Un oggetto che può stare e restare in una borsa.
+5 Fazzoletti ~ fazzoletto, fazzolettini, fazzoletti usati :: Uno sciolto, di età incerta.
+5 Scontrini ~ scontrino, ricevuta, ricevute :: Sbiaditi: non sai più cosa hai comprato.
+4 Caramelle ~ caramella, mentina, gomma, cicca :: Fusa con la sua stessa carta.
+4 Monete ~ monetina, spiccioli, soldi, centesimi :: Tutti rame, nessuna gioia.
+4 Penna ~ matita, biro, penna senza tappo, pennarello :: Non scrive. Ma dipinge la fodera.
+3 Rossetto ~ burrocacao, trucco, lucidalabbra, mascara :: Quello buono, quello cercato ovunque.
+3 Chiavi ~ chiave, chiave vecchia, portachiavi :: Di quale porta, resta un mistero.
+3 Briciole ~ polvere, cracker, biscotto, biscotti :: Un intero pacchetto di cracker, ridotto in farina.
+2 Forcine ~ elastico, elastici, forcina, molletta, pinza per capelli :: Si riproducono al buio.
+2 Medicine ~ pastiglia, cerotto, cerotti, aspirina, assorbente :: Scadute con discrezione.
+2 Biglietto dell'autobus ~ biglietto, biglietti, biglietto del treno, biglietto del cinema :: Timbrato nel secolo giusto, si spera.
+2 Cavo ~ cuffie, caricatore, auricolari, cuffiette, batteria esterna :: Annodato con impegno.
+1 Lista della spesa ~ lista, foglietto, appunti, bigliettino :: Pane, latte, pile. Mai comprate, le pile.
+1 Giocattolo ~ macchinina, sorpresina, ciuccio, pupazzetto :: I figli hanno vent'anni.
+1 Conchiglia ~ sasso, sabbia, conchiglie, sassolino :: Un agosto che non vuole finire.
+* La borsa si svuota solo quando si rompe. E allora parte l'archeologia.
+@ gli scontrini | una gomma > Caramelle | un sassolino > Conchiglia | il tuono
+
+## cassetto-cucina | oggetti | cianfrusaglie | 1 | 22222
+Il cassetto di casa dove finisce di tutto. Cosa ci trovi?
+= Un piccolo oggetto domestico.
+5 Pile ~ batterie, pila, batteria, pile scariche :: Cariche o scariche? Si va a fiducia.
+5 Nastro adesivo ~ scotch, rotolo di scotch :: L'inizio non si trova più.
+4 Forbici ~ forbice, taglierino, cutter :: Ci sono solo quando non le cerchi.
+4 Chiavi ~ chiave, chiave misteriosa, mazzo di chiavi, lucchetto :: Aprono qualcosa. Forse un'altra casa.
+4 Penne ~ penna, matita, matite, pennarelli, biro :: Dodici, ne scrive una.
+3 Elastici ~ elastico, spago, corda, laccetti :: Quelli dell'insalata, salvati per il futuro.
+3 Candele ~ candela, candeline, accendino, fiammiferi :: Un tre e un sette, per i trentasette.
+3 Cavi ~ cavo, caricatore, vecchio caricabatterie, cavetti :: Del telefono di due telefoni fa.
+3 Cacciavite ~ cacciaviti, metro, brugola, martello, chiodi, viti, vite :: Avanza sempre una vite. Preoccupante.
+2 Bollette ~ istruzioni, manuale, garanzia, libretto di istruzioni, scontrini :: Garanzia scaduta nel 2011.
+2 Menù della pizzeria ~ menù, volantino, menù da asporto, volantini :: Ha chiuso da anni.
+2 Bustine di ketchup ~ ketchup, maionese, bustine, bustina di zucchero, salsa di soia :: Una riserva per l'apocalisse.
+2 Colla ~ attaccatutto, tubetto di colla, puntine, graffette :: Il tappo ormai è un tutt'uno.
+1 Telecomando ~ telecomandi, telecomando vecchio :: La televisione non c'è più.
+1 Vecchio telefono ~ telefono, cellulare vecchio, telefonino :: «Magari serve.» Dal 2009.
+1 Un pezzo di qualcosa ~ pezzo rotto, pezzo misterioso, tappo, tappi, bottone, bottoni :: Se lo butti, domani capisci cos'era.
+* Ogni casa ha quel cassetto. Chi dice di no ne ha due.
+@ le pile | lo scotch > Nastro adesivo | bustine di soia > Bustine di ketchup | la luna
+
+## tasca-lavatrice | oggetti | lavatrice | 1 | 22221
+Cosa trovi in lavatrice dopo aver scordato di svuotare le tasche?
+= Qualcosa che sta in una tasca.
+5 Fazzoletto ~ fazzoletti, fazzoletto di carta, fazzolettino :: Nevica su tutto il bucato nero.
+5 Monete ~ moneta, spiccioli, monetine, centesimi :: Riciclaggio di denaro, ma pulito.
+4 Banconota ~ soldi, banconote, dieci euro, cinquanta euro :: Stropicciata, valida, bellissima.
+4 Scontrino ~ scontrini, carta, biglietto, foglietto, biglietto dell'autobus :: Diventato un coriandolo.
+3 Chiavi ~ chiave, portachiavi, telecomando del cancello :: Ecco cos'era quel rumore.
+3 Caramella ~ caramelle, gomma, cicca, chewing gum :: La gomma ha scelto una nuova famiglia.
+3 Penna ~ biro, pennarello, matita :: E addio camicie.
+3 Telefono ~ cellulare, auricolari, cuffie, cuffiette :: Lindo. Muto.
+2 Accendino ~ sigarette, sigaretta, pacchetto di sigarette, tabacco :: Profumo nuovo per tutti.
+2 Mascherina ~ mascherine, guanti, guanto :: Reperto storico.
+2 Rossetto ~ burrocacao, lucidalabbra :: Il rosa non era previsto.
+2 Documenti ~ tessera, carta d'identità, patente, bancomat, carta di credito :: Nella foto sorridi ancora.
+1 Chiavetta ~ chiavetta usb, pennetta :: Ora i tuoi file sono in ammollo.
+1 Sabbia ~ sassolini, conchiglia, sassi, sasso :: Souvenir delle vacanze per il filtro.
+1 Vite ~ bullone, chiodo, viti, bottone :: Il cestello suona la batteria.
+* Molte banconote in euro sopravvivono al lavaggio: sono di fibra di cotone, non di carta da giornale.
+@ un fazzoletto | dieci euro > Banconota | la carta di credito > Documenti | il nonno
+
+## sosta-in-viaggio | viaggi | sosta | 1 | 22221
+Lungo viaggio in auto. Cosa fa fermare tutti dopo mezz'ora?
+= Un motivo per fermarsi lungo la strada.
+5 La pipì ~ pipì, bagno, gabinetto, scappa la pipì :: «Vi avevo chiesto prima di partire!»
+5 Un caffè ~ caffè, bar, autogrill, colazione :: Il primo di sette.
+4 Fame ~ panino, mangiare, cibo, rustichella, merenda :: Alle nove e un quarto del mattino.
+4 Benzina ~ carburante, rifornimento, gasolio, ricarica, fare benzina :: La spia era accesa da ieri.
+3 Mal d'auto ~ nausea, vomito, vomita, stomaco :: Accostare. Subito. Adesso.
+3 Qualcosa dimenticato a casa ~ dimenticato, il gas, tornare indietro, documenti, chiavi di casa :: «Ma il gas l'hai chiuso?»
+3 Traffico ~ coda, coda in autostrada, incidente, lavori in corso, casello :: Tecnicamente ci si ferma, sì.
+2 Una sigaretta ~ sigaretta, fumare, fumatore :: Due minuti. Undici.
+2 Litigio ~ litigio per la strada, litigio sul navigatore, navigatore, strada sbagliata, uscita sbagliata :: Il navigatore era l'unico calmo.
+2 Il cane ~ cane, gatto, cane che piange :: Lui voleva solo vedere le macchine.
+2 Sonno ~ colpo di sonno, stanchezza, cambio guida, stanco :: L'unico motivo su cui non si discute.
+1 Una spia sul cruscotto ~ spia, gomma, gomma bucata, foratura, guasto :: Gialla è un consiglio, rossa è un ordine.
+1 Un panorama ~ panorama, foto, vista, belvedere :: Qualcuno vuole la foto. Con il sole contro.
+1 I piedi del passeggero ~ gambe, sgranchirsi, sgranchirsi le gambe, aria :: Aprire tutto e respirare.
+? necessità, bisogno > La pipì; Fame
+* La frase «chi deve andare in bagno?» riceve la risposta giusta solo dopo il casello.
+@ il bagno | un panino > Fame | la gomma bucata > Una spia sul cruscotto | un teorema
+
+## karaoke | spettacolo | musica-dal-vivo | 1 | 22222
+Al karaoke tocca a te. Come cerchi di salvarti?
+= Una mossa per non cantare o per sopravvivere mentre canti.
+5 Trascino un amico ~ amico, duetto, canto con qualcuno, in gruppo, coro :: Affondare in due è spettacolo.
+5 Scappo in bagno ~ bagno, scappo, fuga, vado via :: Tre canzoni di durata.
+4 Bevo prima ~ bevo, alcol, birra, un bicchiere :: Il coraggio arriva, l'intonazione no.
+4 Mal di gola ~ gola, sono senza voce, raucedine, senza voce, malato :: Colpo di tosse, mano sul collo, Oscar.
+3 Passo il microfono al pubblico ~ microfono, faccio cantare il pubblico, pubblico :: Da vera star, per dodici righe.
+3 Canto una canzone facile ~ canzone facile, canzone corta, canzone famosa, facile :: La sanno tutti: nessuno ti sente.
+3 Muovo solo le labbra ~ playback, labbra, faccio finta, fingo :: Tradito dalla parte strumentale.
+3 Urlo ~ grido, urlare, stono apposta :: Se non puoi essere bravo, sii forte.
+2 Ballo ~ ballare, balletto, coreografia, mossa :: Chi guarda i piedi non ascolta.
+2 Faccio ridere ~ rido, comico, scherzo, faccio il buffone, parodia :: Il fallimento diventa un numero.
+2 Offro da bere a tutti ~ offro, pago da bere, corrompo, pago :: Giuria comprata.
+1 Stacco la spina ~ spina, stacco la corrente, spengo, salta la corrente :: Un blackout molto localizzato.
+1 Canto in una lingua inventata ~ lingua inventata, inglese inventato, inventato, parole a caso :: Con sicurezza sembra portoghese.
+1 Racconto la storia della canzone ~ racconto, parlo, introduzione, presentazione :: Quattro minuti di introduzione, fine del tempo.
+* Le canzoni con un «na na na» sono state scritte per noi.
+@ scappo in bagno | faccio il playback > Muovo solo le labbra | sono raffreddato e senza voce > Mal di gola | il frigorifero vuoto
+
+## vista-palco | spettacolo | ostacoli-visivi | 2 | 22212
+Finalmente il concerto. Cosa vedi invece del palco?
+= Qualcosa che può coprire la vista a un concerto.
+5 Una testa ~ testa, teste, nuca, uno alto, persona alta, spilungone :: Due metri, sempre davanti a te.
+5 Telefoni ~ telefono, telefonini, cellulari, telefono in alto :: Guardi il concerto sul suo schermo.
+4 Braccia alzate ~ braccia, mani, mani alzate :: Che bella energia. Che ascelle.
+3 Uno sulle spalle ~ spalle, ragazza sulle spalle, persona sulle spalle :: Un condominio umano.
+3 Maxischermo ~ schermo gigante, megaschermo :: Come a casa, ma in piedi.
+3 Fumo ~ nebbia, fumo di scena, macchina del fumo, luci, faro :: Là dentro qualcuno canta.
+3 Cartellone ~ striscione, cartelli, bandiera, bandiere, cartello :: «TI AMO» visto dal retro.
+2 Un palo ~ palo, colonna, pilastro, traliccio :: Biglietto a visibilità ridotta, scoperto ora.
+2 Cappello ~ cappelli, capelli, capelli lunghi, coda di cavallo :: Un cappello da cowboy in prima fila.
+2 Il cielo ~ cielo, stelle, luna, tetto :: Se alzi la testa, almeno, è libero.
+2 Un buttafuori ~ buttafuori, sicurezza, addetto alla sicurezza, transenna, transenne :: L'unico che guarda te.
+1 Una coppia che si bacia ~ coppia, bacio, coppia, innamorati :: Era la nostra canzone. Anche la loro.
+1 La fila del bagno ~ bagno, fila, coda, fila del bar, bar :: Il brano più bello sentito da qui.
+1 Ombrelli ~ ombrello, impermeabili, poncho :: Piove, e qualcuno l'ha aperto.
+? schermo > Telefoni; Maxischermo
+* Le persone alte dicono di non accorgersene. Mentono dal primo concerto.
+@ uno alto davanti | i cellulari > Telefoni | la coda di cavallo > Cappello | la forchetta
+
+## film-di-paura | spettacolo | film-horror | 1 | 22222
+Film dell'orrore: qual è la cosa più stupida che fa il protagonista?
+= Una scelta sciocca tipica dei film di paura.
+5 Scende in cantina ~ cantina, va in cantina, seminterrato, soffitta :: Lampadina rotta, ovviamente.
+5 Si divide dal gruppo ~ si separa, dividersi, separarsi, resta solo, va da solo :: «Dividiamoci, faremo prima.» A morire.
+4 Chiede chi c'è ~ c'è qualcuno, chi è là, chiede, chi va là :: E se rispondono «sì»?
+4 Inciampa ~ cade, inciampa mentre scappa :: Su un prato piatto.
+4 Va a controllare il rumore ~ controlla il rumore, rumore, va a vedere, controlla :: Il divano era così comodo.
+3 Scappa di sopra ~ piano di sopra, scale, sale le scale, corre di sopra :: La porta d'ingresso era a due metri.
+3 Non accende la luce ~ luce, buio, al buio, torcia :: L'interruttore è un accessorio.
+3 Entra nella casa abbandonata ~ casa abbandonata, entra in casa, casa, villa :: Prezzo ottimo, poche domande.
+3 La macchina non parte ~ macchina, auto, chiavi della macchina, chiavi :: Funzionava dal concessionario fino a ieri.
+2 Non chiama la polizia ~ polizia, non telefona, telefono, telefono scarico :: Non c'è campo. Mai.
+2 Lascia cadere l'arma ~ arma, butta il coltello, coltello, pistola :: Un colpo solo e poi la posa a terra.
+2 Si volta a guardare ~ si gira, guarda indietro, si volta :: Rallentando.
+2 Si nasconde male ~ si nasconde, sotto il letto, armadio, nasconde :: Dietro una tenda. Con le scarpe fuori.
+1 Si fa la doccia ~ doccia, bagno, vasca :: Momento ideale per rilassarsi.
+1 Legge la formula ad alta voce ~ legge il libro, libro, formula, legge ad alta voce, latino :: Il latino scolastico che non serviva a niente.
+1 Prende in giro la leggenda ~ leggenda, non ci crede, ride, scherza :: «Ma dai, il mostro!» Dodici minuti di vita.
+* Nessuno in un film dell'orrore ha mai visto un film dell'orrore.
+@ va in cantina | chi va là > Chiede chi c'è | si nasconde nell'armadio > Si nasconde male | paga le tasse
+
+## sala-attesa | citta | attesa-sala | 2 | 22212
+Sala d'attesa del medico. Cosa fanno tutti per passare il tempo?
+= Qualcosa che si fa davvero aspettando il proprio turno.
+5 Guardano il telefono ~ telefono, cellulare, social, messaggi, giocano al telefono :: Quindici teste chinate.
+4 Leggono riviste vecchie ~ riviste, giornale, leggono, giornali, rivista :: Nozze di uno che ha già divorziato.
+4 Chiacchierano ~ parlano, chiacchiere, parlano tra loro, conversazione :: Dal tempo alla colecisti in tre minuti.
+4 Parlano delle malattie ~ malattie, sintomi, dolori, raccontano i malanni, operazioni :: Gara di operazioni. Vince la signora.
+3 Chiedono chi è l'ultimo ~ chi è l'ultimo, ultimo, turno, chiedono il turno :: Il rito che regge la civiltà.
+3 Si lamentano ~ lamentarsi, lamentele, protestano, ritardo, sbuffano :: Sospiro generale ogni sette minuti.
+3 Fissano il vuoto ~ vuoto, muro, guardano il muro, pavimento, niente :: Quel quadro con la barca, ormai lo sai a memoria.
+3 Dormono ~ dormire, si addormentano, pisolino :: Il primo che chiude gli occhi perde il turno.
+2 Controllano la porta ~ porta, guardano la porta, guardano chi esce :: Si apre. Esce un'infermiera. Falso allarme.
+2 Guardano gli altri ~ osservano gli altri, osservano, persone, fissano gli altri :: E indovinano che cos'hanno.
+2 Leggono i cartelli ~ cartelli, manifesti, poster, cartelloni, poster del corpo umano :: Adesso sai tutto sulle zecche.
+1 Tossiscono ~ tosse, starnutiscono, starnuti :: Uno comincia, gli altri si allontanano.
+1 Cercano i sintomi su internet ~ internet, sintomi su internet, google :: Entri per un raffreddore, ti sei già salutato.
+1 Contano le persone ~ contano, conti, calcolano il tempo, orologio, guardano l'orologio :: Otto persone per dodici minuti...
+1 Provano a passare avanti ~ passare avanti, saltano la fila, solo una ricetta, ricetta :: «Devo solo chiedere una cosa.» Un classico.
+* «Devo solo farmi fare una ricetta» è la frase più pericolosa d'Italia.
+@ guardano il cellulare | il quotidiano o le riviste > Leggono riviste vecchie | una ricetta > Provano a passare avanti | sciano
+
+## parcheggio | citta | guida | 1 | 22222
+Quinto tentativo di parcheggio. A chi dai la colpa?
+= Qualcuno o qualcosa a cui dare la colpa per un parcheggio difficile.
+5 Quello che ha parcheggiato male ~ parcheggiato male, macchina accanto, altra macchina, quello accanto, macchina davanti :: Occupa due posti e un marciapiede.
+5 Il posto è stretto ~ posto stretto, stretto, spazio, posto piccolo, parcheggio stretto :: Ci sta un pullman, ma va bene.
+4 Chi guarda ~ passante, pubblico, gente che guarda, quello che guarda, vecchietto :: Con le mani dietro la schiena.
+4 Chi mi sta suonando ~ clacson, quello dietro, chi suona, macchina dietro :: Suonare allarga il posto, è noto.
+4 Il passeggero ~ passeggero, moglie, marito, chi mi dà indicazioni, indicazioni :: «Vieni, vieni, vieni... stop.» Tardi.
+3 La macchina ~ macchina, auto, macchina troppo grande, volante, sterzo :: È nuova. È vecchia. È lunga.
+3 Il sensore ~ sensore, sensori, telecamera, bip, retrocamera :: Bip per una foglia, silenzio per il palo.
+3 Il palo ~ palo, paletto, lampione, albero, muretto :: Ieri non c'era.
+2 Il comune ~ comune, sindaco, vigili, strisce blu :: Tre posti per ottomila abitanti.
+2 Lo specchietto ~ specchietto, specchietti, retrovisore :: Regolato per qualcun altro.
+2 Il buio ~ buio, sole, pioggia, vetri appannati, sole negli occhi :: Il cielo è contro di te.
+2 Il SUV ~ suv, furgone, camion, camioncino :: Ombra perfetta, posto finito.
+1 La scuola guida ~ scuola guida, istruttore, patente, esame di guida :: All'esame c'erano i birilli.
+1 La luna piena ~ luna, sfortuna, destino, oroscopo, mercurio :: Mercurio retrogrado, notoriamente.
+1 Le scarpe ~ scarpe, tacchi, infradito, frizione :: La frizione non parla la lingua dei tacchi.
+1 Me stesso ~ io, me, sono io, colpa mia, mia :: Un caso rarissimo in natura.
+* Il parcheggio perfetto riesce solo quando non ti vede nessuno.
+@ il passeggero | il clacson di dietro > Chi mi sta suonando | tutta colpa mia > Me stesso | una frittata
+
+## sveglia | casa | alzarsi | 1 | 22222
+Suona la sveglia. Cosa ti inventi per restare a letto?
+= Una scusa o un trucco per non alzarsi.
+5 Altri cinque minuti ~ cinque minuti, dieci minuti, rimando la sveglia, posticipo, rimando :: Il numero magico che dura mezz'ora.
+5 Sono malato ~ malato, febbre, mal di testa, raffreddore, sto male, influenza :: Colpetto di tosse per crederci.
+4 Fuori fa freddo ~ freddo, pioggia, piove, fuori piove, inverno :: Il piumone è d'accordo.
+4 Salto la colazione ~ colazione, mangio dopo, senza colazione :: Dodici minuti guadagnati.
+3 È sabato ~ domenica, weekend, festa, è festa, vacanza :: Lo speri con tutta la forza.
+3 Mi lavo dopo ~ doccia, salto la doccia, mi lavo stasera, capelli domani :: Un cappello risolve.
+3 Lavoro da casa ~ smart working, da casa, lavoro da remoto :: Dal letto, per essere precisi.
+2 La sveglia è sbagliata ~ orologio avanti, sveglia sbagliata, orologio, ora legale :: È avanti di dieci minuti. L'hai messa tu.
+2 Il gatto è comodo ~ gatto, cane, gatto sulle gambe :: Dorme sulle gambe: legalmente non puoi.
+2 Non ho dormito ~ dormito male, ho dormito poco, insonnia, sonno, notte insonne :: Quattro episodi, per la precisione.
+2 Sciopero dei mezzi ~ sciopero, traffico, treno, treno in ritardo, autobus :: Il venerdì funziona quasi sempre.
+1 Preparo i vestiti con la mente ~ vestiti, penso ai vestiti, scelgo i vestiti :: Un lavoro serio, richiede immobilità.
+1 Finisco il sogno ~ sogno, devo finire il sogno, sogno bello :: Stavi per scoprire chi era.
+1 Rispettare i ritmi del corpo ~ ritmi, salute, fa bene, corpo, consiglio medico :: L'hai letto da qualche parte. Alle tre di notte.
+* Nessuno ha mai detto «per fortuna l'ho rimandata sei volte».
+@ altri cinque minuti | ho la febbre > Sono malato | oggi è domenica > È sabato | il citofono
+
+## candeline | amici | desideri | 2 | 22222
+Spegni le candeline. Cosa pensi un secondo prima di soffiare?
+= Un desiderio o un pensiero da compleanno.
+5 Un amore ~ amore, fidanzata, fidanzato, innamorarmi, ragazza, ragazzo :: Guardando tutti e nessuno.
+5 Soldi ~ ricchezza, vincere alla lotteria, lotteria, superenalotto, milioni :: Con una certa precisione sulla cifra.
+4 Salute ~ stare bene, salute per tutti, salute della famiglia :: Il desiderio di chi ha compiuto gli anni sul serio.
+4 Un viaggio ~ viaggio, vacanza, vacanze, partire :: Senza gli invitati, magari.
+4 Lavoro ~ promozione, nuovo lavoro, successo, carriera, esame, laurea :: O smettere di averne uno.
+3 Felicità ~ essere felice, serenità, pace :: Larga, così ci sta tutto.
+3 Che ansia la foto ~ foto, video, sorridere, foto brutta :: Guance gonfie, occhi storti, eterna.
+3 Sono vecchio ~ vecchio, invecchio, età, anni, un anno in più :: Quante candeline, che calore.
+2 Non ho desideri pronti ~ non so cosa desiderare, cosa desidero, non lo so, niente :: Un anno per pensarci, e siamo qui.
+2 La torta ~ torta, mangiare la torta, fetta grande, dolce :: Soprattutto la fetta con la fragola.
+2 Non sputare ~ sputare, saliva, igiene, capelli, capelli nelle candele :: Pensiero nobile verso chi mangia dopo.
+2 Lo stesso dell'anno scorso ~ stesso desiderio, anno scorso, solito desiderio :: Insistere paga. Forse.
+1 Pace nel mondo ~ mondo, pace del mondo :: Da premiazione, bravo.
+1 Che finisca la canzone ~ canzone, tanti auguri, che smettano di cantare, finisca :: Non sai mai dove guardare.
+1 Che spariscano tutti ~ sparire, andare a dormire, dormire, che vadano a casa, stare solo :: Con affetto, entro mezzanotte.
+* Se lo dici non si avvera. Però nessuno ha mai controllato.
+@ un viaggio | che bello l'amore > Un amore | la fetta grande > La torta | l'idraulico
+
+## zanzara-alle-tre | natura | insetti | 1 | 22222
+Zanzara in camera alle tre. Con cosa le dai la caccia?
+= Qualcosa che si può afferrare in una camera da letto.
+5 Ciabatta ~ ciabatte, scarpa, pantofola, infradito :: Mirino incorporato.
+5 Mani ~ mano, applauso, battendo le mani :: Applausi. Lei ringrazia e riparte.
+4 Cuscino ~ guanciale, federa :: Morbido per te, neutro per lei.
+4 Spray ~ insetticida, zampirone, repellente, piastrina, fornelletto :: Ora non respira nessuno dei due.
+3 Giornale ~ rivista, giornale arrotolato :: Arma tradizionale di famiglia.
+3 Libro ~ quaderno, romanzo :: Lascia un segno anche nella trama.
+3 Maglietta ~ asciugamano, maglia, canottiera, lenzuolo, pigiama :: Tecnica della frusta.
+3 Racchetta elettrica ~ racchetta, racchetta fulmina insetti :: Un tennis molto personale.
+2 Ventilatore ~ aria condizionata, vento, aria :: Vola male nel vento: idea furba.
+2 Aspirapolvere ~ aspiratore :: Alle tre. I vicini capiranno.
+2 Scopa ~ scopa sul soffitto, paletta :: Per quando si piazza sul soffitto.
+2 Telefono ~ cellulare, torcia, torcia del telefono, luce :: Per trovarla. Lei spegne il motore.
+1 Bicchiere ~ barattolo, bicchiere e foglio :: Cattura con rilascio. Sei una brava persona.
+1 Calzino ~ calza, calzini, mutande :: Leggero, veloce, umiliante.
+1 Il partner ~ marito, moglie, fidanzato, fidanzata, compagno :: «Ce l'hai sulla fronte. Fermo.»
+* Pungono solo le zanzare femmine: il maschio si accontenta del nettare.
+@ una ciabatta | battendo le mani > Mani | il ventilatore > Ventilatore | la Costituzione
+
+## cane-che-fissa | natura | pensieri-del-cane | 2 | 22212
+Il cane ti fissa per dieci minuti. Cosa vuole dirti?
+= Un messaggio che un cane può voler dare al padrone.
+5 Ho fame ~ fame, cibo, mangiare, pappa, crocchette :: Ha mangiato venti minuti fa.
+5 Usciamo ~ uscire, passeggiata, portami fuori, fuori, pipì :: Il guinzaglio è là. Lo sta indicando con l'anima.
+4 Giochiamo ~ gioca, giocare, pallina, lanciami la palla, palla :: La pallina è sotto il divano da martedì.
+4 Dammi quello che mangi ~ tuo panino, assaggiare, dammi un pezzo, prosciutto, biscotto :: Non sbatte nemmeno le palpebre.
+3 Coccole ~ carezze, coccolami, accarezzami, grattami, pancia :: Una zampa sul ginocchio, contratto firmato.
+3 Ti voglio bene ~ bene, amore, ti amo, affetto :: A volte è solo questo.
+3 Ho combinato un guaio ~ guaio, disastro, ho rotto qualcosa, scusa, sono stato io :: Controlla subito le scarpe.
+3 Ho sete ~ sete, acqua, ciotola vuota, ciotola :: La ciotola è vuota, umano distratto.
+2 Quello è il mio posto ~ posto, divano, spostati, letto, scendi dal divano :: Tu sei l'ospite.
+2 C'è qualcuno alla porta ~ porta, postino, ladro, campanello, qualcuno :: Il postino, il nemico di sempre.
+2 Quando torna l'altro ~ torna mamma, chi manca, dov'è papà :: Tu vai bene, ma non sei lei.
+2 Sono annoiato ~ noia, annoiato, noioso, metti via il telefono :: Dieci minuti di scorrimento: vi ha contati.
+1 Hai qualcosa in faccia ~ faccia, denti, capelli, sei spettinato :: L'unico amico sincero.
+1 C'è un fantasma ~ fantasma, fantasmi, spirito, dietro di te :: Non guarda te. Guarda dietro.
+1 Niente ~ nulla, niente, sta dormendo, si è incantato :: Schermata di attesa.
+* I cani hanno imparato che fissarci funziona. Siamo noi quelli addestrati.
+@ ho fame | portami fuori a passeggiare > Usciamo | il postino > C'è qualcuno alla porta | la radice quadrata
+
+## isola-deserta | viaggi | sopravvivere | 1 | 22221
+Isola deserta, una settimana. Cosa ti manca già il primo giorno?
+= Una cosa della vita di tutti i giorni che su un'isola non c'è.
+5 Telefono ~ cellulare, internet, wifi, social, caricatore :: Fotografi il tramonto con gli occhi, che fatica.
+5 Cibo ~ pizza, pasta, cucina, un piatto di pasta, frigorifero :: Il cocco è buono. Il primo.
+4 Letto ~ cuscino, materasso, coperta, tenda :: La sabbia è romantica fino alle due.
+4 Acqua fresca ~ acqua, acqua potabile, acqua dolce, bibita, rubinetto :: Mare ovunque, sete lo stesso.
+4 Bagno ~ carta igienica, gabinetto, water :: Le foglie vanno scelte con cura.
+3 Doccia ~ sapone, shampoo, acqua calda, lavarmi :: Il sale fa croccare tutto.
+3 Compagnia ~ amici, famiglia, qualcuno con cui parlare, persone, fidanzata, fidanzato :: Il sasso non risponde. Per ora.
+3 Caffè ~ moka, caffè del mattino, bar :: Mal di testa entro le undici.
+2 Musica ~ canzoni, radio, chitarra :: Fischietti la stessa pubblicità da ore.
+2 Crema solare ~ crema, protezione solare, ombrellone, ombra, cappello :: Sei già color aragosta.
+2 Accendino ~ fuoco, fiammiferi, coltello :: Sfregare i legnetti: un'ora, zero scintille.
+2 Televisione ~ tv, serie, film, netflix, libro, libri :: Proprio prima dell'ultima puntata.
+1 Vestiti puliti ~ vestiti, mutande pulite, mutande, calzini, scarpe :: Il bucato si fa col sorriso. E l'acqua salata.
+1 Zanzariera ~ repellente, spray per zanzare, insetticida :: Isola deserta di umani. Solo di umani.
+1 Il mio cane ~ cane, gatto, il gatto :: Lui a quest'ora avrebbe trovato da mangiare.
+1 Qualcosa da fare ~ lavoro, fare qualcosa, noia, impegni, orologio :: Sembrava questo il bello.
+* Dopo tre giorni si parla con le cose. Dopo sette, rispondono.
+@ il cellulare | la carta igienica > Bagno | un libro > Televisione | il semaforo
+
+## intervista-lavoro | lavoro | colloquio | 2 | 22222
+«Il suo peggior difetto?» Cosa rispondi al colloquio?
+= Un difetto che si può confessare, sincero o furbo.
+5 Sono perfezionista ~ perfezionista, troppo preciso, preciso, pignolo, perfezionismo :: Il difetto più provato allo specchio.
+4 Lavoro troppo ~ lavoro, stacanovista, non stacco mai, troppo impegno :: Detto alle dieci di mattina, sbadigliando.
+4 Sono testardo ~ testardo, cocciuto, testa dura, ostinato, testardaggine :: E non cambierai idea.
+4 Sono ritardatario ~ ritardo, ritardi, arrivo in ritardo, puntualità, ritardatario :: Arrivato con venti minuti di prove.
+3 Sono timido ~ timido, timidezza, insicuro, riservato, introverso :: Sussurrato. «Come, scusi?»
+3 Sono impaziente ~ impaziente, impazienza, fretta, impulsivo :: Quanto manca alla prossima domanda?
+3 Sono disordinato ~ disordinato, disordine, confusionario :: La scrivania ha gli strati geologici.
+3 Sono permaloso ~ permaloso, me la prendo, suscettibile, sensibile :: In che senso difetto, scusi?
+2 Sono troppo buono ~ troppo buono, buono, non so dire di no, generoso, troppo disponibile :: Quindi sì, anche il sabato.
+2 Sono pigro ~ pigro, pigrizia, svogliato :: Troppo pigro per inventarne uno.
+2 Parlo troppo ~ chiacchierone, logorroico, parlo, chiacchiero :: E infatti il colloquio dura due ore.
+2 Mi distraggo ~ distratto, distrazione, sbadato, dimentico le cose, smemorato :: Mi può ripetere la domanda?
+1 Sono troppo sincero ~ sincero, sincerità, dico quello che penso, schietto :: Quella cravatta, per esempio.
+1 Non ho difetti ~ nessuno, nessun difetto, perfetto, sono perfetto :: Ecco, trovato: la modestia.
+1 Dico bugie ~ bugie, bugiardo, mento, esagero nel curriculum :: Compreso il livello di inglese.
+* «Sono perfezionista» ha un piccolo difetto: l'ha già detto quello prima di te.
+@ sono perfezionista | non so dire di no > Sono troppo buono | nessuno > Non ho difetti | la parmigiana
+
+## neve-citta | citta | imprevisto-meteo | 1 | 22221
+Tre centimetri di neve in città. Cosa succede subito?
+= Una conseguenza credibile di una nevicata in città.
+5 Traffico bloccato ~ traffico, strade bloccate, code, ingorgo, macchine ferme :: Una freccia, due gomme estive, il caos.
+5 Scuole chiuse ~ scuola, scuole, niente scuola, chiudono le scuole :: L'unica preghiera esaudita dell'anno.
+4 Pupazzi di neve ~ pupazzo, pupazzo di neve, pupazzetti :: Alto venti centimetri, metà fango.
+4 Tutti fotografano ~ foto, storie, video, fotografie, social :: Stesso balcone, stessa foto, tremila persone.
+4 Palle di neve ~ battaglia di neve, palla di neve, battaglia :: Il più anziano comincia sempre.
+3 Autobus e treni fermi ~ treni, autobus, mezzi fermi, metro, treni in ritardo, ritardi :: Il tabellone fa coriandoli.
+3 Qualcuno scivola ~ scivolare, scivolate, cadute, cadono, ghiaccio :: Con la dignità per ultima.
+3 Assalto ai supermercati ~ supermercato, supermercati, spesa, scorte, pane finito :: Tre centimetri, dodici pacchi di farina.
+2 Sale sulle strade ~ sale, spargisale, spazzaneve, spalare, pala :: Arriva quando si scioglie.
+2 Nonno racconta ~ nonno, nevicata dell'85, una volta, anziani, ricordi :: «Questa la chiami neve?»
+2 Bambini in strada ~ bambini, slitta, slitte, slittino, slittini :: Slittino uguale coperchio della pattumiera.
+2 Silenzio ~ pace, tutto tace, calma :: Il minuto più bello, prima dei clacson.
+1 Uno con gli sci ~ sci, sciatore, snowboard, sciare in centro :: C'è sempre. Aspettava questo giorno.
+1 Il cane impazzisce ~ cane, cani, gatto, gatti :: Primo giorno di vita, di nuovo.
+1 Poltiglia ~ fango, fanghiglia, acqua sporca, pozzanghere :: Magia finita alle undici e venti.
+* Le gomme da neve sono sempre in garage. Di un'altra casa.
+@ scuole chiuse | i treni in ritardo > Autobus e treni fermi | un nonno che racconta > Nonno racconta | lo scontrino
+
+## vecchia-foto | storia | come-eravamo | 1 | 22222
+Vecchia foto di famiglia degli anni Ottanta. Cosa fa ridere?
+= Un particolare che si può vedere in una foto di quegli anni.
+5 Capelli ~ pettinatura, permanente, ciuffo, acconciatura, cotonatura :: La lacca teneva su anche il lampadario.
+5 Vestiti ~ abbigliamento, maglione, vestito, maglioni :: Fantasia geometrica per occhi forti.
+4 Baffi ~ baffo, barba, baffoni, basette :: Papà sembrava un investigatore.
+4 Spalline ~ giacca con le spalline, spalle larghe, giacca :: Dalla porta si passava di lato.
+3 Occhiali ~ occhialoni, occhiali enormi, montatura :: Due televisori con le stanghette.
+3 Carta da parati ~ tappezzeria, arredamento, mobili, piastrelle, divano :: Fiori marroni su fondo arancione.
+3 Pose serie ~ posa, tutti in posa, facce serie, espressioni, occhi chiusi :: Uno con gli occhi chiusi c'era sempre.
+3 Pantaloni ~ pantaloni a vita alta, jeans, pantaloncini, pantaloni corti, zampa :: La cintura era all'altezza del cuore.
+2 Io da piccolo ~ io, bambini, io bambino, me da piccolo, neonato :: Con quel completo, senza colpa.
+2 Televisione ~ tv, televisore, tubo catodico, videoregistratore :: Pesava quanto lo zio.
+2 Automobile ~ macchina, auto, panda, macchina di papà :: In sei dentro, più il canotto.
+2 Costume da bagno ~ costume, costumi, slip, mare :: Molto alto o molto poco.
+1 Qualcuno che fuma ~ sigaretta, sigarette, fumo, posacenere :: Accanto alla culla, tranquillo.
+1 Il dito davanti all'obiettivo ~ dito, foto storta, teste tagliate, foto mossa, testa tagliata :: Ventiquattro foto, si vedeva dopo un mese.
+1 Un ospite sconosciuto ~ sconosciuto, chi è quello, ex, ex fidanzato, estraneo :: Nessuno sa chi sia. È in tutte le foto.
+? stile, moda > Vestiti; Capelli
+* Tra trent'anni rideranno delle nostre. È già tutto pronto.
+@ i capelli | giacca con le spalline > Spalline | una sigaretta > Qualcuno che fuma | la password
+
+## soldi-trovati | storia | denaro | 1 | 22222
+Trovi 50 euro in una vecchia giacca. In cosa li spendi?
+= Qualcosa che si può comprare o fare con 50 euro.
+5 Cena fuori ~ cena, ristorante, pizza, mangiare fuori, sushi :: Soldi gratis, calorie pure.
+4 Vestiti ~ maglietta, scarpe, vestito, maglione, giacca nuova :: Una giacca con altre tasche.
+4 Li metto da parte ~ risparmio, salvadanaio, conservo, banca, li metto via, metto via :: Dentro un'altra giacca.
+4 Benzina ~ pieno, carburante, pieno di benzina, fare benzina :: Sparita la gioia in due minuti.
+3 Spesa ~ supermercato, fare la spesa, cibo :: Adulto dentro.
+3 Aperitivo con gli amici ~ aperitivo, bere, birra, birre, offro da bere, amici :: Al secondo giro erano già finiti.
+3 Un regalo ~ regalo, fiori, regalo a qualcuno, giocattolo :: Generosità con soldi del te di prima.
+3 Un gioco ~ videogioco, gioco da tavolo, videogiochi :: Meglio se si gioca in tanti, eh.
+2 Gratta e vinci ~ lotteria, biglietto della lotteria, scommessa, superenalotto :: La fortuna chiama fortuna. Di solito non risponde.
+2 Bollette ~ bolletta, debiti, multa, tasse, affitto :: Il finale triste.
+2 Parrucchiere ~ capelli, estetista, massaggio, unghie, barbiere :: Un'ora in cui nessuno ti parla. Forse.
+2 Libri ~ libro, fumetti, disco, vinile :: Tre libri, uno letto.
+1 Concerto ~ biglietto del concerto, cinema, teatro, museo, partita :: Più altri cinquanta di prevendita.
+1 Gita ~ treno, viaggio, biglietto del treno, volo, vacanza :: Al ritorno si pensa dopo.
+1 Lavanderia ~ lavare la giacca, lavasecco, sarto, sistemare la giacca :: Alla giacca un premio lo devi.
+1 Beneficenza ~ donazione, elemosina, li regalo, offerta :: Trovati e ripartiti. Bel gesto.
+* I soldi trovati si spendono in cose che con lo stipendio non si comprerebbero mai.
+@ una pizza | metto via i soldi > Li metto da parte | i fumetti > Libri | il fulmine
+
+## chiavi-perse | oggetti | cercare | 1 | 22221
+Non trovi le chiavi di casa. Dove erano fin dall'inizio?
+= Un posto dove si possono lasciare delle chiavi.
+5 In tasca ~ tasca, tasca della giacca, giacca, tasca dei pantaloni, cappotto :: Quella controllata tre volte.
+5 Nella porta ~ porta, serratura, nella toppa, toppa :: Fuori. Tutta la notte.
+4 Nella borsa ~ borsa, zaino, borsetta :: Sotto i fazzoletti, i cracker e il 2019.
+4 In mano ~ mano, mani, le avevo in mano :: Mentre dicevi parolacce.
+3 In macchina ~ macchina, auto, cruscotto, sedile :: E le chiavi della macchina?
+3 Sul tavolo ~ tavolo, tavolo della cucina, mobile all'ingresso, ingresso, scrivania :: Sotto una lettera della banca.
+3 Sul divano ~ divano, tra i cuscini, cuscini :: Insieme a due euro e un popcorn.
+3 In bagno ~ bagno, lavandino, sul lavandino :: Momenti concitati, si capisce.
+2 In frigorifero ~ frigo, frigorifero, freezer :: Accanto al latte. Che sera è stata?
+2 Dal vicino ~ vicino, vicina, amico, da un amico, dai miei :: Le hai date a lui apposta per queste occasioni.
+2 In un'altra giacca ~ altra giacca, altra borsa, altri pantaloni, altro zaino :: Quella blu. Le trovi domani.
+2 In lavatrice ~ lavatrice, cesto dei panni, panni sporchi, bucato :: Senti che bel ritmo.
+1 Nella spazzatura ~ spazzatura, cestino, bidone, immondizia :: Buttate con le cartacce. Guanti, prego.
+1 Al collo del cane ~ cane, cuccia, gatto, cuccia del cane :: Il bottino sta nella cuccia.
+1 In ufficio ~ ufficio, lavoro, sulla scrivania dell'ufficio, scuola, palestra :: A quaranta minuti di distanza.
+* Le trovi sempre nell'ultimo posto in cui guardi. Per forza: poi smetti di cercare.
+@ in tasca | nella serratura > Nella porta | nella giacca blu dell'altro giorno > In un'altra giacca | nel tramonto
+
+## superpotere-inutile | amici | fantasia-potere | 2 | 22222
+Un superpotere per un giorno in ufficio. Quale scegli?
+= Un potere impossibile utile o buffo al lavoro.
+5 Invisibilità ~ invisibile, sparire, diventare invisibile :: Qualcuno ce l'ha già, dalle quattro in poi.
+5 Leggere nel pensiero ~ leggere la mente, telepatia, leggere i pensieri, pensiero, mente :: Te ne penti alla prima riunione.
+4 Teletrasporto ~ teletrasportarmi, spostarmi all'istante :: Dal letto alla scrivania in zero secondi.
+4 Fermare il tempo ~ bloccare il tempo, fermare l'orologio, tempo fermo :: Per dormire, siamo onesti.
+4 Volare ~ volo, ali :: Addio tangenziale.
+3 Supervelocità ~ velocità, veloce, superveloce, fare tutto in un minuto :: Finisci alle nove e cinque. Ti danno altro.
+3 Tornare indietro nel tempo ~ viaggio nel tempo, viaggiare nel tempo, tornare indietro, indietro nel tempo :: Un attimo prima di quel «rispondi a tutti».
+3 Vedere il futuro ~ futuro, prevedere il futuro, preveggenza :: Così sai già che la riunione poteva essere una mail.
+3 Superforza ~ forza, forza sovrumana, forte, essere fortissimo :: Per il boccione dell'acqua.
+2 Sdoppiarmi ~ sdoppiamento, clone, clonarmi, cloni, duplicarmi :: Uno lavora. L'altro indovina.
+2 Zittire le persone ~ silenzio, togliere la voce, zittire, muto, tasto muto :: Un telecomando con un solo tasto.
+2 Controllare le menti ~ ipnosi, controllo della mente, controllo mentale, persuasione, ipnotizzare :: «Lei vuole darmi un aumento.»
+1 Riparare la stampante ~ stampante, aggiustare la stampante, parlare alle macchine :: Non esageriamo: chiedevamo un potere, non un miracolo.
+1 Trasformare l'acqua in caffè ~ caffè, creare caffè, cibo dal nulla, creare cibo :: Eletto capo all'unanimità.
+1 Non sentire la noia ~ immunità, noia, pazienza infinita, pazienza :: Sei ore di riunione, sorriso intatto.
+* La supervelocità è una trappola: chi finisce prima riceve il lavoro degli altri.
+@ essere invisibile | leggere la mente > Leggere nel pensiero | un clone > Sdoppiarmi | il mandarino
+
+## salita-in-bici | sport | bicicletta | 1 | 22221
+Giro in bici con gli amici. Quale scusa usi in salita?
+= Una scusa per rallentare o fermarsi.
+5 Aspetto gli altri ~ aspetto, aspetto chi è dietro, altri, aspettare :: Dietro non c'è nessuno.
+4 Devo bere ~ bere, acqua, borraccia, sete :: La borraccia è vuota dal secondo chilometro.
+4 Foto al panorama ~ foto, panorama, guardo il panorama, vista, paesaggio :: Un muro. Che bel muro, però.
+4 Gomma a terra ~ gomma, gomma sgonfia, foratura, ho bucato, ruota :: La ruota sta benissimo. Tu no.
+4 La catena ~ catena, è caduta la catena, cambio, marcia, il cambio non funziona, freni :: «Senti che rumore strano?»
+3 Mi chiama qualcuno ~ telefono, telefonata, chiamata, messaggio :: «Pronto? Sì. Sì. Dimmi tutto.»
+3 Un crampo ~ crampo, crampi, gamba, ginocchio, mal di gamba, dolore :: Sposta la gamba giusta, almeno.
+3 Il sellino ~ sellino, sella, sella troppo bassa, male al sedere, sedere :: Questa di solito è verissima.
+2 Ho mangiato troppo ~ mangiato, pranzo, digestione, pasta :: La carbonara pedala contro.
+2 La bici è pesante ~ bici, bici vecchia, bicicletta, bicicletta pesante :: Era di mio nonno. Pesa come lui.
+2 Fa troppo caldo ~ caldo, sole, vento, vento contro :: Il vento contro vale anche se non c'è.
+2 Mi allaccio la scarpa ~ scarpa, lacci, scarpe, casco :: Doppio nodo, tre minuti.
+1 È più salutare a piedi ~ a piedi, camminare, spingo la bici, salute :: Così si gode meglio la natura.
+1 C'è un animale ~ animale, cerbiatto, scoiattolo, cane, gatto, farfalla :: «Shhh, non muovetevi. Zitti. Ancora.»
+1 Lascio vincere voi ~ faccio vincere gli altri, sono buono, risparmio energie, energie :: Un gesto sportivo altissimo.
+* Con la bici elettrica le scuse finiscono: resta solo la batteria.
+@ aspetto gli altri | ho bucato > Gomma a terra | la scarpa slacciata > Mi allaccio la scarpa | la fotosintesi
+
+## partitella | sport | partitella | 1 | 22221
+Partitella tra amici: cosa si sente urlare più spesso?
+= Una frase o una parola che si grida giocando.
+5 Passala ~ passa, passa la palla, passami la palla, sono libero :: Detto da chi non la passa mai.
+5 Tira ~ tira in porta, calcia, tiro :: Da metà campo, tutti insieme.
+4 Era fallo ~ fallo, rigore, punizione :: L'arbitro non c'è, l'avvocato sì.
+4 Gol ~ goal, rete :: Con corsa a braccia aperte verso il parcheggio.
+4 Chi sta in porta? ~ porta, portiere, tocca a te in porta, in porta ci vai tu :: Silenzio. Tutti guardano le scarpe.
+3 Era fuori ~ fuori, palla fuori, era dentro, alta :: Senza linee per terra è filosofia.
+3 Torna in difesa ~ difesa, torna, tornate, copri, marca :: Risposta: «Tornaci tu.»
+3 Chi segna vince ~ ultimo gol, segna vince, chi fa gol vince :: Sul dodici a quattro.
+2 Mia ~ è mia, la palla è mia, lascia, lasciala :: Poi la guardano cadere in due.
+2 Cambio ~ sostituzione, sono stanco, non ce la faccio, fiato, pausa :: Al sesto minuto.
+2 Mano ~ fallo di mano, era mano :: «Era attaccata al corpo!»
+2 Uomo ~ occhio, alle spalle, uomo dietro, attento :: L'avviso arriva insieme all'uomo.
+1 Chi va a prendere la palla? ~ prendere la palla, palla nel giardino, pallone nel giardino, prendi il pallone :: Di là c'è il cane. Il solito cane.
+1 Scusa ~ scusami, tutto bene, ti sei fatto male, ahia :: Dopo l'entrata più dura della serata.
+1 È mio il pallone ~ me ne vado, porto via il pallone, pallone mio :: L'arma finale di ogni infanzia.
+* Con due zaini per terra la porta è larga quanto decide chi para.
+@ passa la palla | rigore > Era fallo | me ne vado a casa > È mio il pallone | la grammatica
+
+## computer-lento | tecnologia | riparare | 1 | 22222
+Il computer si blocca. Qual è il tuo primo rimedio?
+= Una cosa che si fa quando un apparecchio non risponde.
+5 Lo spengo e lo riaccendo ~ spegnere e riaccendere, riavvio, riavviare, spengo, riaccendo :: Funziona. Nessuno sa bene perché.
+4 Clicco a caso ~ clicco, clic, click, premo i tasti, tasti a caso :: Venti clic, che poi eseguirà tutti.
+4 Aspetto ~ aspettare, attendo, pazienza, guardo la rotellina, rotellina :: La rotellina gira. Anche i pianeti.
+4 Gli do un colpo ~ colpo, pugno, botta, schiaffo, lo picchio :: Tecnica tramandata dai televisori.
+4 Impreco ~ parolacce, parolaccia, insulto, lo insulto, urlo :: Non accelera, ma aiuta.
+3 Chiudo tutto ~ chiudere i programmi, chiudo i programmi, chiudo le finestre, schede :: Ventisette schede. Una suona.
+3 Chiamo l'esperto ~ esperto, tecnico, chiamo mio nipote, assistenza, nipote, amico esperto :: Il nipote di dodici anni.
+3 Controllo internet ~ wifi, connessione, modem, internet, router :: È sempre colpa sua. O del modem.
+3 Stacco la spina ~ spina, batteria, stacco la corrente, cavo :: Trattativa finita.
+2 Cerco la soluzione al telefono ~ google, cerco online, cerco su google, guida, telefono :: Primo risultato: «riavvia».
+2 Mi alzo a fare altro ~ caffè, pausa, faccio altro, vado a prendere un caffè :: Il miglior rimedio per entrambi.
+2 Aggiorno ~ aggiornamento, antivirus, aggiornare :: Ore 9 e 10. Fine prevista: 14 e 40.
+1 Gli parlo con dolcezza ~ gli parlo, dolcezza, supplico, preghiera, prego, carezza :: «Dai, bello, solo questo file.»
+1 Soffio dentro ~ soffio, pulisco, polvere, aria compressa :: Ricordo delle cartucce di una volta.
+1 Ne compro uno nuovo ~ compro, nuovo computer, lo cambio, lo butto, dalla finestra :: L'altro ti ha sentito e riparte.
+* «Hai provato a spegnerlo e riaccenderlo?» risolve anche parecchie litigate.
+@ lo riavvio | un pugno > Gli do un colpo | mio nipote > Chiamo l'esperto | il deserto
+
+## vivere-insieme | casa | convivenza | 1 | 22222
+Cosa fa litigare chi vive insieme?
+= Un motivo di discussione domestica.
+5 Pulizie ~ pulire, sporco, disordine, ordine, faccende :: «Ho pulito io l'ultima volta.» Era marzo.
+5 Piatti da lavare ~ piatti, lavastoviglie, stoviglie, lavare i piatti :: Esiste un solo modo di caricarla. Il tuo.
+4 Telecomando ~ televisione, cosa guardare, film, canale, tv :: Quaranta minuti a scegliere, dieci a dormire.
+4 Soldi ~ bollette, spese, affitto, bolletta, conti :: Chi ha usato la doccia per un'ora?
+4 Temperatura ~ riscaldamento, termosifone, aria condizionata, finestra aperta, caldo e freddo :: Uno in felpa, l'altra in canottiera. Stessa stanza.
+3 Bagno occupato ~ bagno, tempo in bagno, doccia, tavoletta, tavoletta del water :: «Hai finito?» No.
+3 Spazzatura ~ immondizia, differenziata, umido, buttare la spazzatura :: Il sacco pieno, con la torre in equilibrio.
+3 Cosa mangiare ~ cena, cibo, cosa si mangia, cucina, cucinare :: «Quello che vuoi.» Trappola.
+3 Rumore ~ musica, musica alta, volume, russare, russa :: Alle undici di sera il frullatore, serio?
+2 Parenti ~ suocera, suoceri, ospiti, amici, invitati :: «Domani vengono i miei.» Domani quando?
+2 Vestiti in giro ~ vestiti, calzini, calzini per terra, panni, sedia dei vestiti :: La sedia non è un armadio. Lo è.
+2 Cibo sparito ~ hai mangiato il mio, yogurt, ultimo biscotto, ultimo pezzo, biscotti finiti :: C'era il nome sopra.
+1 Il rotolo di carta igienica ~ carta igienica, rotolo finito, rotolo :: Il cartoncino vuoto grida vendetta.
+1 Come si spreme il dentifricio ~ dentifricio, tubetto, tappo del dentifricio :: Dal fondo. Non se ne discute.
+1 Il gatto ~ gatto, cane, chi porta fuori il cane, animale :: Lui sta dalla parte di chi ha il tonno.
+* La lavastoviglie la ricarica sempre qualcuno dopo di te. In silenzio. Con rabbia.
+@ i piatti | la suocera > Parenti | la tavoletta alzata > Bagno occupato | il delfino
+
+## mago-sul-palco | spettacolo | teatro | 2 | 22222
+Il mago ti chiama sul palco. Di cosa hai paura?
+= Qualcosa che può succedere durante uno spettacolo di magia.
+5 Essere tagliato in due ~ tagliato, sega, segato, tagliarmi, taglio in due :: Le gambe di là, la giacca di qua.
+5 Fare una figuraccia ~ figuraccia, brutta figura, vergogna, tutti mi guardano, imbarazzo :: Trecento persone e il tuo ombelico.
+4 Sparire ~ sparizione, scomparire, mi fa sparire, non tornare :: Dove vanno, dopo?
+4 I coltelli ~ coltello, coltelli, spade, spada, lanciatore di coltelli :: «Resti immobile.» Certo.
+3 Ipnosi ~ essere ipnotizzato, ipnotizzato, fare la gallina, gallina :: E tuo cugino filma.
+3 L'orologio rubato ~ orologio, portafoglio, rubano il portafoglio, telefono, soldi :: Te lo restituisce. Dopo l'applauso.
+3 Il coniglio ~ coniglio, colomba, colombe, cilindro, animali :: Morde. Nessuno lo dice mai.
+3 Rovinare il trucco ~ trucco, scoprire il trucco, sbagliare, rovinare lo spettacolo :: Hai visto il filo. Hai detto «ho visto il filo».
+2 Pescare la carta sbagliata ~ carta, carte, dimenticare la carta, scegli una carta :: Era il sette. O il nove. Panico.
+2 Il fuoco ~ fuoco, fiamme, bruciarmi, esplosione, fumo :: Con tutta la lacca che hai.
+2 Restare chiuso nella scatola ~ scatola, cassa, baule, chiuso, claustrofobia :: E il mago esce per l'intervallo.
+2 Inciampare sulle scale ~ scale, cadere, caduta, inciampare, gradini :: Finito prima di cominciare.
+1 Si vedono i calzini bucati ~ calzini, calzini bucati, scarpe, scarpe slacciate :: Levitare ha i suoi rischi.
+1 Diventare l'assistente ~ assistente, costume, lustrini, paillettes, vestito :: Con le piume. Ti stanno benissimo.
+1 Che la magia sia vera ~ magia vera, vera, sortilegio, maledizione, rana :: Quello non era un trucco.
+* Chi si siede in fondo è al sicuro. Chi si siede in fondo viene sempre chiamato.
+@ che mi tagli in due | mi ruba il portafoglio > L'orologio rubato | una rana > Che la magia sia vera | la dogana
+
+## gita-sulla-luna | natura | luoghi-lontani | 2 | 22222
+Torni da una gita sulla Luna. Cosa porti a chi è rimasto?
+= Un ricordo che si può portare o raccontare da un viaggio sulla Luna.
+5 Un sasso ~ sasso, roccia, pietra, pezzo di luna, sassolino :: Classico, grigio, gratuito.
+5 Polvere ~ polvere lunare, sabbia, terra :: Ne torna a casa comunque, nelle scarpe.
+4 Foto ~ foto della terra, selfie, fotografie, video :: Tutte con il casco. Chi è chi?
+3 Calamita ~ calamite, calamita da frigo, souvenir :: Sul frigo, tra Praga e Rimini.
+3 Cartolina ~ cartoline, lettera :: Arriva dopo di te, come da tradizione.
+3 Maglietta ~ maglia, cappellino, felpa, t-shirt :: «Mio zio è stato sulla Luna» e la taglia è sbagliata.
+3 Bandiera ~ bandiera americana, bandierina :: Forse quella era meglio lasciarla.
+2 Formaggio ~ groviera, pezzo di formaggio :: Allora è vero.
+2 Un cratere ~ cratere, buco, crateri, buca :: Dove lo mettiamo? In giardino.
+2 Cibo da astronauta ~ cibo, cibo liofilizzato, astronauta, tubetto :: Tiramisù in polvere. Che pensiero.
+2 Racconti ~ storie, racconto, noia, diapositive, le storie :: Tre ore, con le diapositive.
+2 Impronta ~ impronte, calco dell'impronta, orma :: La tua, numero 43, per l'eternità.
+1 Niente ~ nulla, a mani vuote, non c'erano negozi :: «Non c'era un negozio aperto.»
+1 Un pallina da golf ~ golf, pallina, palline da golf, pallina da golf :: Ce n'è davvero qualcuna: ci hanno giocato.
+1 Silenzio ~ barattolo di silenzio, vuoto, silenzio in barattolo, aria :: Il regalo più bello per chi ha figli.
+* Nel 1971 l'astronauta Alan Shepard ha davvero colpito due palline da golf sulla Luna.
+@ una pietra | una foto della Terra > Foto | il vuoto in barattolo > Silenzio | l'autobus

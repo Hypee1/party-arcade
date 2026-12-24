@@ -241,11 +241,12 @@ const packs = Object.groupBy(prompts, (p) => p.pack);
 console.log('domande', prompts.length, Object.entries(packs).map(([k, v]) => `${k} ${v.length}`).join(', '), '| con anno', prompts.filter((p) => p.yearPhrase).length);
 
 // ---- Stime dirette (Jetish) e giochi (Gamedle) ----
-const estimates = lines('estimates.txt').map((l, i) => {
-  const [text, value, unit] = l.split(';');
-  if (!text.endsWith('?') || !(Number(value) > 0) || !unit) throw new Error(`Stima non valida: ${l}`);
-  return { id: `stima-${i + 1}`, text, value: Number(value), unit };
+const estimates = lines('estimates.txt').map((l) => {
+  const [id, pack, text, value, unit] = l.split(';');
+  if (!/^[a-z0-9-]+$/.test(id) || !pack || !text?.endsWith('?') || !(Number(value) > 0) || !unit) throw new Error(`Stima non valida: ${l}`);
+  return { id: `stima-${id}`, pack, text, value: Number(value), unit };
 });
+if (new Set(estimates.map((e) => e.id)).size !== estimates.length) throw new Error('Id di stima ripetuto');
 writeFileSync(new URL('src/data/estimates.json', root), `[\n${estimates.map((e) => JSON.stringify(e)).join(',\n')}\n]\n`);
 const games = lines('gamedle.txt').map((l) => {
   const [names, year, genres, platforms, developer, score, hints, emoji] = l.split(';');

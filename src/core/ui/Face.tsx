@@ -10,7 +10,7 @@ const MOUTHS = ['M20 41q12 9 24 0', 'M22 43h20', 'M24 42q8 5 16-2', 'M25 40q7 10
 export function Face({ index, color, sly = false, size = 44, className = '' }: {
   index: number; color?: string; sly?: boolean; size?: number; className?: string;
 }) {
-  const ink = '#17120f';
+  const ink = '#201c24';
   const dx = sly ? 3 : 0;
   return (
     <svg viewBox="0 0 64 64" width={size} height={size} aria-hidden="true" className={`shrink-0 ${className}`}>

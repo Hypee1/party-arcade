@@ -1,6 +1,6 @@
 # Party Arcade
 
-Party game e trivia senza limiti, pensati per il telefono. Funziona offline.
+Giochi da fare in compagnia e quiz da fare da soli, pensati per il telefono. Funziona offline, senza account.
 
 - `npm run dev` avvia in locale, `npm test` lancia i test, `npm run build` crea il sito in `dist/`
 - `npm run apk` crea l'app Android in `android/app/build/outputs/apk/debug/` (serve l'Android SDK)
@@ -10,22 +10,25 @@ Party game e trivia senza limiti, pensati per il telefono. Funziona offline.
 - `src/games/registry.ts`: elenco, nomi e descrizioni dei giochi
 - `src/games/<gioco>/logic.ts`: regole pure, testate senza interfaccia
 - `src/core/matcher`: riconosce le risposte scritte a mano, refusi compresi
-- `src/core/questions/types.ts`: schema dei dati e `QuestionProvider`
-- `src/core/trivia`: ciclo domanda e risposta comune a Krillion e Wonderhop, con il calcolo della rarità
+- `src/core/quiz`: il motore dei quiz, senza interfaccia. Regole di idoneità, scelta delle domande, riconoscimento, punteggi, partita, sfide
+- `src/games/quiz`: le schermate, una sola per tutti i quiz
+- `server/giudice.ts`: giudice facoltativo, spento e non pubblicato
 - `src/core/party`: nomi condivisi, passaggio del telefono, classifica, partita salvata a ogni mossa
-- `data-src/`: testi da cui nascono i dati, con fonti e licenze. Dopo una modifica: `npm run data`
+- `data-src/`: testi da cui nascono i dati, con fonti e licenze. Dopo una modifica: `npm run data`. Come si scrive una domanda: [docs/quiz.md](docs/quiz.md)
 - `src/data`: file generati, da non toccare a mano (tranne `impostor/pairs.json`)
 
 ## Giochi
 
-- In gruppo: Chi è l'Impostore, Quanti di Noi, Bomba, Asta, Falso d'Autore, Sintonia, Tribunale
-- Da soli: Krillion, Jetish, Wonderhop, Gamedle
+- In gruppo: Chi è l'Impostore, Quanti di Noi, Bomba, Asta, Falso d'Autore, Sintonia, Tribunale, Il nostro tavolo
+- Da soli: Mix della sera (con la sfida del giorno), Coro, Fuori coro, A un soffio, Riavvolgi, Gioco Misterioso
+
+I collegamenti alle vecchie rotte portano ai giochi nuovi, e i record di prima restano nelle statistiche come storici.
 
 ## Perché non si ripete
 
-- Le domande di trivia sono 543: una parte scritta a mano (`prompts.txt`), il resto generato incrociando gli attributi in `scripts/build-data.mjs`. Le combinazioni quasi uguali vengono scartate.
-- `choosePrompts` preferisce le domande mai viste e limita ogni pacchetto a un terzo della partita.
-- Krillion dimezza i punti di una risposta usata di recente.
+- Il mazzo per tutti ha 104 domande scritte una per una, in 12 temi. Il selettore non ripropone le ultime 35 finché ci sono alternative, e nella stessa partita non mette mai due volte la stessa idea.
+- I pacchetti per appassionati (Pokémon, anime, lettere, dischi...) sono spenti finché non li accendi, e in un mix prendono al massimo tre turni su sette.
+- I conti, prima e dopo: [docs/confronto.md](docs/confronto.md).
 - I mazzi dei party game (`useDeck`) non ripetono finché ci sono carte nuove e accettano quelle scritte dal gruppo.
 - Bomba e Tribunale pescano a parte imprevisti, parole e modi di parlare.
 
@@ -48,6 +51,7 @@ Niente APK: si pubblica la build come sito (GitHub Pages) e si aggiunge alla sch
 
 ## Da sapere
 
-- La rarità di una risposta è una stima (popolarità, popolazione, notorietà), non un sondaggio su giocatori veri.
-- Gamedle non ha la modalità copertina: le immagini sono protette da copyright e non funzionerebbero offline. Al suo posto c'è Emoji. Per usare RAWG basta produrre lo stesso formato di `gamedle.json`.
+- La popolarità di una risposta è una stima di chi ha scritto la domanda, non un sondaggio su giocatori veri.
+- Gioco Misterioso non usa copertine: le immagini sono protette da copyright e non funzionerebbero offline.
+- Gemini non serve per giocare. Gli strumenti facoltativi per scrivere bozze sono spiegati in [docs/quiz.md](docs/quiz.md).
 - Statistiche e partite restano sul telefono.
