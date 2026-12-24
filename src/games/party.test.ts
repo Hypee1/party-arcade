@@ -4,6 +4,7 @@ import { addResult, dayStreak, EMPTY } from '../core/storage/stats';
 import { shouldIgnore } from '../core/ui/doubleTap';
 import * as asta from './asta/logic';
 import * as bomba from './bomba/logic';
+import * as buco from './buco/logic';
 import * as falso from './falso/logic';
 import { clues, scoreFor, statusOf, type Game } from './gamedle/logic';
 import * as quanti from './quanti/logic';
@@ -117,7 +118,7 @@ it('statistiche: record, serie di vittorie e giorni di fila', () => {
 });
 
 it('i mazzi non hanno doppioni e bastano per molte serate', async () => {
-  const size = { quanti: 120, bomba: 120, sintonia: 90, falso: 110, tribunale: 90, 'tribunale-parole': 85, 'tribunale-stili': 25, 'bomba-imprevisti': 20 };
+  const size = { quanti: 120, bomba: 120, sintonia: 90, falso: 110, tribunale: 90, 'tribunale-parole': 85, 'tribunale-stili': 25, 'bomba-imprevisti': 20, buco: 70, 'buco-nero': 70, 'buco-banco': 95 };
   for (const [name, min] of Object.entries(size)) {
     const deck = ((await import(`../data/party/${name}.json`)) as { default: unknown[] }).default.map((x) => String(x).toLowerCase());
     expect(deck.length, name).toBeGreaterThanOrEqual(min);
@@ -127,6 +128,58 @@ it('i mazzi non hanno doppioni e bastano per molte serate', async () => {
 it('Falso d\'Autore: la definizione non nomina la lingua, sennò si riconosce subito', async () => {
   const deck = (await import('../data/party/falso.json')).default as string[][];
   for (const [w, d] of deck) expect(d, w).not.toMatch(/^(In |A )[A-Z]|giapponese|tedesco|svedese|spagnolo|veneto/i);
+});
+
+describe('Buco nero', () => {
+  const zero = () => 0;
+  const write = (s: buco.State, texts: string[]) => texts.reduce((x, text) => buco.reduce(buco.reduce(x, { type: 'open' }), { type: 'answer', text, rng: zero }), buco.reduce(s, { type: 'open' }));
+  const judge = (s: buco.State, text: string) => {
+    let x = buco.reduce(s, { type: 'open' });
+    for (let i = 0; i < s.entries.length; i++) x = buco.reduce(x, { type: 'nextRead' });
+    return buco.reduce(x, { type: 'pick', entry: x.entries.findIndex((e) => e.text === text) });
+  };
+  it('il giudice non scrive, gira a ogni frase e il punto va a chi ha vinto', () => {
+    let s = write(buco.start(P, 'Ho visto ___.', 2), ['il gatto.', 'la zia']);
+    expect(s.phase).toBe('judgePass');
+    expect(s.entries.flatMap((e) => e.who).sort()).toEqual([1, 2]);
+    s = judge(s, 'il gatto');
+    expect(s).toMatchObject({ phase: 'result', scores: [0, 1, 0] });
+    expect(buco.fill(s.card, s.wins[0]!.text)).toBe('Ho visto il gatto.');
+    s = buco.reduce(s, { type: 'next', card: 'Ecco ___.' });
+    expect(s).toMatchObject({ judge: 1, phase: 'card', scores: [0, 1, 0], answers: [], entries: [] });
+    expect(buco.writersOf(s)).toEqual([2, 0]);
+  });
+  it('risposte uguali: una sola carta e un punto a tutti e due', () => {
+    const s = judge(write(buco.start(P, 'x ___', 5), ['La zia', 'la zia!']), 'La zia');
+    expect(s.entries).toHaveLength(1);
+    expect(s.points).toEqual([0, 1, 1]);
+  });
+  it('se vince il telefono nessuno prende punti, ma chi scrive la stessa cosa si tiene il merito', () => {
+    expect(judge(write(buco.start(P, 'x ___', 5, 'il ficus'), ['a', 'b']), 'il ficus').points).toEqual([0, 0, 0]);
+    expect(judge(write(buco.start(P, 'x ___', 5, 'il ficus'), ['Il ficus', 'b']), 'Il ficus').points).toEqual([0, 1, 0]);
+  });
+  it('al traguardo si vince, e chi vuole va avanti senza limite', () => {
+    const s = judge(write(buco.start(P, 'x ___', 1), ['a', 'b']), 'b');
+    expect(buco.isOver(s)).toBe(true);
+    expect(buco.reduce(s, { type: 'next', card: 'y ___' }).goal).toBe(0);
+  });
+  it('riaprendo non si vedono risposte segrete', () => {
+    const s = buco.reduce(buco.reduce(buco.start(P, 'x ___', 5), { type: 'open' }), { type: 'open' });
+    expect(s.phase).toBe('write');
+    expect(buco.safe(s).phase).toBe('pass');
+    const j = buco.reduce(write(buco.start(P, 'x ___', 5), ['a', 'b']), { type: 'open' });
+    expect(j.phase).toBe('read');
+    expect(buco.safe(j)).toMatchObject({ phase: 'judgePass', reading: 0 });
+  });
+  it('ogni frase ha un buco solo e l\'articolo resta da scrivere', async () => {
+    for (const name of ['buco', 'buco-nero']) {
+      for (const card of (await import(`../data/party/${name}.json`)).default as string[]) {
+        expect(card.match(/_+/g), card).toEqual(['___']);
+        expect(card, card).not.toMatch(/(^|\s)(il|lo|la|i|gli|le|un|uno|una|del|dello|della|dei|al|allo|alla|dal|dalla|nel|nella|sul|sulla|col|di|da|a|in|su) ___/i);
+      }
+    }
+    expect(buco.withBlank('Odio')).toBe('Odio ___.');
+  });
 });
 
 describe('telefono che gira', () => {

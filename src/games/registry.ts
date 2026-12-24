@@ -48,6 +48,12 @@ export const GAMES: GameModule[] = [
     load: () => import('./tribunale/View'),
   },
   {
+    id: 'buco-nero', section: 'party', title: 'Buco nero', players: { min: 3, max: 12 },
+    tagline: 'Riempi il buco nella frase. Il giudice premia la più bastarda.', modes: { classica: 'Classica' },
+    theme: { night: '#15111d', coal: '#231c30', ash: '#3b3050', dust: '#b6a8cc', hot: '#ff9ad5', ember: '#3d0528' },
+    load: () => import('./buco/View'),
+  },
+  {
     id: 'tavolo', section: 'party', title: 'Stessa idea', players: { min: 3, max: 12 },
     tagline: 'Scrivete in segreto. Un punto per ogni amico che ha dato la tua risposta.', modes: { classica: 'Classica' },
     theme: { night: '#1c1a10', coal: '#2c2919', ash: '#464127', dust: '#c5bd98', hot: '#c9dc5a', ember: '#2a3000' },

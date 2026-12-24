@@ -1,4 +1,4 @@
-# Party Arcade 0.8.1
+# Party Arcade 0.9.0
 
 Quiz italiani e giochi da fare passandosi il telefono. Il mazzo principale funziona senza Gemini. La versione privata richiede l’accesso all’account del proprietario. La versione statica si può installare anche da Safari.
 
@@ -17,6 +17,7 @@ Per la versione con server e per sapere dove impostare una chiave, leggi la [gui
 | La più rara | Cerca una risposta originale e pertinente. |
 | A occhio | Fai una stima oppure scegli tra quattro alternative. |
 | Prima o dopo? | Cerca l’evento più antico o quello più recente tra i quattro proposti. |
+| Buco nero | Gioco di gruppo: ognuno riempie in segreto il buco di una frase e il giudice di turno premia la più divertente. 75 frasi leggere e 75 di umorismo nero in `data-src/party.txt`, scritte per questo gioco. |
 | In compagnia | I giochi di gruppo includono Stessa idea, che usa le nuove domande a risposta libera. |
 
 Il mazzo principale comprende 170 domande aperte e 50 domande con fonti, distribuite in 12 temi. Le fasce di popolarità sono stime degli autori. Ogni domanda aperta ha un criterio di validità e una serie di modi diversi di esprimere la stessa risposta. L’app chiede conferma quando trova più interpretazioni.
